@@ -10,4 +10,10 @@
 
 toc::[] 
 
-Welcome to the knowledge wiki!
+---
+== Data Management
+
+* *link:Batch-Management-When-Data-Quality-Issues-Occur[]*
+
+---
+
