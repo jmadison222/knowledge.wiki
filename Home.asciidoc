@@ -25,5 +25,9 @@ toc::[]
 
 * *Pick One Sample Database and Build It Until You Retire*.
 
+* *Hacking Code is 10 Times Easier Than Enterprise Code*.
+
+* *Data Science Isn't Math, It's Gambling*.
+
 ---
 
