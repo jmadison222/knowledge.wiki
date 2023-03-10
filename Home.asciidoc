@@ -13,7 +13,7 @@ toc::[]
 ---
 == Data Management
 
-* *link:Your-Only-4 Options-When-Data-Quality-Issues-Occur[Your Only 4 Options When Data Quality Issues Occur]* - When a batch of data is being processed and a data error occurs, there are only four courses of action.  They all have down sides, so the question is not whether you like or dislike a particular course of action, but do you dislike it better than the other three alternatives.  
+* *link:Your-Only-4-Options-When-Data-Quality-Issues-Occur[Your Only 4 Options When Data Quality Issues Occur]* - When a batch of data is being processed and a data error occurs, there are only four courses of action.  They all have down sides, so the question is not whether you like or dislike a particular course of action, but do you dislike it better than the other three alternatives.  
 
 == Knowledge Management
 
