@@ -10,7 +10,9 @@
 
 toc::[] 
 
-When a batch of data is being processed and a data error occurs, there are only four courses of action.  They all have down sides, so the question is not whether you like or dislike a particular course of action, but do you dislike it better than the other three alternatives.  Your options are:
+When a batch of data is being processed and a data error occurs, there are only four courses of action.  They all have down sides, so the question is not whether you like or dislike a particular course of action, but do you dislike it better than the other three alternatives.  
+
+Your options are:
 
 . *Reject the batch until the quality issues are fixed.* - __Recommended__.
 
