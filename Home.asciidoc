@@ -17,7 +17,7 @@ toc::[]
 
 == Knowledge Management
 
-* *link:Knowledge-Management-in-21-Not-So-Easy-Steps[Knowledge-Management-in-21-Not-So-Easy-Steps]* - Under review.
+* *link:Knowledge-Management-in-21-Not-So-Easy-Steps[Knowledge Management in 21 Not So Easy Steps]* - Under review.
 
 ---
 
