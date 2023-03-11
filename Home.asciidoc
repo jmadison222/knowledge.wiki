@@ -18,7 +18,7 @@ toc::[]
 ---
 == Knowledge Management
 
-* *link:Knowledge-Management-in-21-Not-So-Easy-Steps[Knowledge Management in 21 Not So Easy Steps]* - We live in a knowledge economy, yet most people and organizations are terrible at knowledge management (KM). Here are the top themes I’ve learned from decades of KM work in the technology domain in the financial services sector.
+* *link:Knowledge Management in 24 Not-So-Easy Steps[Knowledge Management in 24 Not-So-Easy Steps]* - We live in a knowledge economy, yet most people and organizations are terrible at knowledge management (KM). Here are the top themes I’ve learned from decades of KM work in the technology domain in the financial services sector.
 
 ---
 == Work in Progress
