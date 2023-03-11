@@ -10,27 +10,42 @@
 
 toc::[] 
 
-Under review.
+We live in a knowledge economy, yet most people and organizations are terrible at knowledge management (KM).  Here are the top themes I've learned from decades of KM work in the technology domain in the financial services sector.
 
-. *Publish a single, well-defined entry point.* - Under review.
-. *Define your dominate taxonomy and make it your physical storage structure.* - Under review.
-. *Define one to three secondary taxonomies and implement them as views.* - Under review.
-. *Say anyone one piece of information exactly once then reuse it.* - Under review.
-. *Don't hyperlink excessively.* - Under review.
-. *Keep links stable across the draft/publish/history lifecycle.* - Under review.
-. *Tell a story.* - Under review.
-. *Write in the pyramid style.* - Under review.
-. *Allow community editing.* - Under review.
-. *Tell people what to do, including strong verbs and second person pronouns.* - Under review.
-. *Standardize and provide a recommendation level.* - Under review.
-. *Bullet and enumerate liberally.* - Under review.
-. *Format consistently and beautifully.* - Under review.
+---
+== Major Themes
+
 . *Allocate serious time to doing knowledge management right.* - Under review.
-. *Put yourself out of a job.* - Under review.
 . *Favor flat structures rather than nested.* - Under review.
 . *Know your customer and what they need.* - Under review.
-. *Make both a picture AND a thousand words.* - Under review.
-. *Fight junk constantly.* - Under review.
 . *Provide a view on recent changes.* - Under review.
+. *Fight junk constantly.* - Under review.
+
+---
+== Navigation
+
+. *Publish a single, well-defined entry point.* - Under review.
+
+---
+== Structure
+
+. *Standardize and provide a recommendation level.* - Under review.
+. *Define your dominate taxonomy and make it your physical storage structure.* - Under review.
+. *Define one to three secondary taxonomies and implement them as views.* - Under review.
+. *Keep links stable across the draft/publish/history lifecycle.* - Under review.
+
+---
+== Authoring
+
+. *Allow community editing.* - Under review.
+. *Tell a story.* - Under review.
+. *Say any one piece of information exactly once then reuse it.* - Under review.
+. *Don't hyperlink excessively.* - Under review.
+. *Write in the pyramid style.* - Under review.
+. *Tell people what to do, including strong verbs and second person pronouns.* - Under review.
+. *Bullet and enumerate liberally.* - Under review.
+. *Format consistently and beautifully.* - Under review.
+. *Make both a picture AND a thousand words.* - Under review.
+. *Put yourself out of a job.* - Under review.
 
 ---
