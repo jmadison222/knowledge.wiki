@@ -82,23 +82,45 @@ link:#top[Top]
 
 === Define your dominate taxonomy and make it your physical storage structure
 Under review.
+
 link:#top[Top]
 
-=== Define one to three secondary taxonomies and implement them as views.* - Under review.
-=== Keep links stable across the draft/publish/history lifecycle.* - Under review.
+=== Define one to three secondary taxonomies and implement them as views
+Under review.
 
+link:#top[Top]
+
+=== Keep links stable across the draft/publish/history lifecycle
+Under review.
+
+link:#top[Top]
 
 ---
 == Authoring Content
 
-. *Allow community editing.* - Under review.
-. *Say any one piece of information exactly once then reuse it.* - Under review.
-. *Write in the pyramid style.* - Under review.
-. *Boss people around.* - Writing in the context of KM is not the same as writing a novel.  It's not even like writing a technical book.  Most KM work is for the purpose of making people productive in some context, typically a business environment.  Your reader is trying to get something done and is short on time.  They generally appreciate just being told what to do, so tell them.  If you're chosen to author KM content, it's because you're a trusted expert.  As the expert, get bossy.  Tell people what to do.  They will appreciate it.  The next two points are specific ways to do this.
-. *Use strong verbs.* - Under review.
-. *Write in the second person.* - Under review.
-. *Tell a story.* - Under review.
-. *Put yourself out of a job.* - Under review.
+=== Allow community editing
+Under review.
+
+=== Say any one piece of information exactly once then reuse it
+Under review.
+
+=== Write in the pyramid style
+Under review.
+
+=== Boss people around
+Writing in the context of KM is not the same as writing a novel.  It's not even like writing a technical book.  Most KM work is for the purpose of making people productive in some context, typically a business environment.  Your reader is trying to get something done and is short on time.  They generally appreciate just being told what to do, so tell them.  If you're chosen to author KM content, it's because you're a trusted expert.  As the expert, get bossy.  Tell people what to do.  They will appreciate it.  The next two points are specific ways to do this.
+
+=== Use strong verbs
+Under review.
+
+=== Write in the second person
+Under review.
+
+=== Tell a story
+Under review.
+
+=== Put yourself out of a job
+Under review.
 
 ---
 == Authoring Mechanics
