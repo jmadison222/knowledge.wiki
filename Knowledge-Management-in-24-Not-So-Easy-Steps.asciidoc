@@ -15,12 +15,21 @@ We live in a knowledge economy, yet most people and organizations are terrible a
 ---
 == Global Themes
 
-. *Allocate serious time to doing knowledge management right.* - Under review.
+. *Make knowledge management part of the definition of "done". - In a knowledge economy, applying knowledge __is__ the work.  But often, the delivery of the core knowledge event is what it means to be done with the task.  For example, if an accountant gets the financials in monthly, it's "done".  But if that account leaves the company and now one knows how to do the filings, you're in trouble.  The process around doing the filings is also part of the job.  The higher-level knowledge is the core of knowledge management work.  Don't let any knowledge work be "done" unless that process knowledge is captured.  Within any given knowledge artifact, there are lower-level details that are critical but can get lost.  Again with the accounting example, what are the formulas that generated those numbers?  Don't let knowledge work be "done" unless that lower-level knowledge is also captured.  This higher-level and lower-level knowledge is 80% of the knowledge you're missing without a serious knowledge management process.  Only 20% of knowledge is embedded in the core knowledge artifacts.
+
+. *Allocate serious time to doing knowledge management right.* - The capturing of that higher-level and lower-level knowledge is not trivial.  It will take some serious work, and needs to be called out as a deliverable.  Don't ask people to bury the work in their day job without making time in their day job.
+
+. *Capture knowledge as it happens because it evaporates quickly.*
 . *Favor flat structures rather than nested.* - Under review.
 . *Know your customer and what they need.* - Under review.
-. *Provide a view on recent changes.* - Under review.
+
+. *Provide a view on recent changes.* - When your knowledge platform is new and exciting, you'll show the whole thing off and everyone will have an ocean to explore.  Once consumers become stable and know the content, they won't want to wade through an ocean to see what changed.  Provide a mechanism to summarized what changed on some recurring basis such as monthly or quarterly.  It doesn't have to be fancy.  Just links to the new or changed thing and a brief description.
+
+. *Require communications and operations through the knowledge platform.* - Under review.
 . *Fight junk constantly.* - Under review.
 . *Standardize and provide a recommendation level.* - Under review.
+. *Be aware of the knowledge producer/consumer paradox.* - Under review.
+. *Make knowledge management an explicit objective.* - Under review.
 
 ---
 == Navigation
