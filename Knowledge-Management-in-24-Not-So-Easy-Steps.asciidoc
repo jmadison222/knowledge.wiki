@@ -32,11 +32,6 @@ Under review.
 
 link:#top[Top]
 
-=== Favor flat structures rather than nested
-Under review.
-
-link:#top[Top]
-
 === Know your customer and what they need
 Under review.
 
@@ -90,6 +85,11 @@ Under review.
 
 link:#top[Top]
 
+=== Favor flat structures rather than nested
+Under review.
+
+link:#top[Top]
+
 === Keep links stable across the draft/publish/history lifecycle
 Under review.
 
@@ -107,20 +107,32 @@ Under review.
 === Write in the pyramid style
 Under review.
 
+link:#top[Top]
+
 === Boss people around
 Writing in the context of KM is not the same as writing a novel.  It's not even like writing a technical book.  Most KM work is for the purpose of making people productive in some context, typically a business environment.  Your reader is trying to get something done and is short on time.  They generally appreciate just being told what to do, so tell them.  If you're chosen to author KM content, it's because you're a trusted expert.  As the expert, get bossy.  Tell people what to do.  They will appreciate it.  The next two points are specific ways to do this.
+
+link:#top[Top]
 
 === Use strong verbs
 Under review.
 
+link:#top[Top]
+
 === Write in the second person
 Under review.
+
+link:#top[Top]
 
 === Tell a story
 Under review.
 
+link:#top[Top]
+
 === Put yourself out of a job
 Under review.
+
+link:#top[Top]
 
 ---
 == Authoring Mechanics
@@ -128,22 +140,36 @@ Under review.
 === Make the table of contents a natural summary
 Under review.
 
+link:#top[Top]
+
 === Explain every link so newbies don't have to guess
 Under review.
+
+link:#top[Top]
 
 === Add hot links at the top of the page so the experienced don't have to scroll
 Under review.
 
+link:#top[Top]
+
 === Make both a picture AND a thousand words
 Under review.
+
+link:#top[Top]
 
 === Don't hyperlink excessively
 Under review.
 
+link:#top[Top]
+
 === Bullet and enumerate liberally
 Under review.
 
+link:#top[Top]
+
 === Format consistently and beautifully
 Under review.
+
+link:#top[Top]
 
 ---
