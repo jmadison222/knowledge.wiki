@@ -47,27 +47,27 @@ When your knowledge platform is new and exciting, you'll show the whole thing of
 
 link:#top[Top]
 
-== Require communications and operations through the knowledge platform
+=== Require communications and operations through the knowledge platform
 Under review.
 
 link:#top[Top]
 
-== Fight junk constantly
+=== Fight junk constantly
 Under review.
 
 link:#top[Top]
 
-== Standardize and provide a recommendation level
+=== Standardize and provide a recommendation level
 Under review.
 
 link:#top[Top]
 
-== Be aware of the knowledge producer/consumer paradox
+=== Be aware of the knowledge producer/consumer paradox
 Under review.
 
 link:#top[Top]
 
-== Make knowledge management an explicit objective
+=== Make knowledge management an explicit objective
 Under review.
 
 link:#top[Top]
@@ -125,12 +125,25 @@ Under review.
 ---
 == Authoring Mechanics
 
-. *Make the table of contents a natural summary* - Under review.
-. *Explain every link so newbies don't have to guess.* - Under review.
-. *Add hot links at the top of the page so the experienced don't have to scroll.* - Under review.
-. *Make both a picture AND a thousand words.* - Under review.
-. *Don't hyperlink excessively.* - Under review.
-. *Bullet and enumerate liberally.* - Under review.
-. *Format consistently and beautifully.* - Under review.
+=== Make the table of contents a natural summary
+Under review.
+
+=== Explain every link so newbies don't have to guess
+Under review.
+
+=== Add hot links at the top of the page so the experienced don't have to scroll
+Under review.
+
+=== Make both a picture AND a thousand words
+Under review.
+
+=== Don't hyperlink excessively
+Under review.
+
+=== Bullet and enumerate liberally
+Under review.
+
+=== Format consistently and beautifully
+Under review.
 
 ---
