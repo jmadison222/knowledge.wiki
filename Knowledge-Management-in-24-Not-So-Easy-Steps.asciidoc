@@ -8,6 +8,8 @@
 :caution-caption: :warning:
 :warning-caption: :fire:
 
+[[top]]
+
 toc::[] 
 
 We live in a knowledge economy, yet most people and organizations are terrible at knowledge management (KM).  Here are the top themes I've learned from decades of KM work in the technology domain in the financial services sector.
