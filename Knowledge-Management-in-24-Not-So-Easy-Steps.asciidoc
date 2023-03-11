@@ -101,8 +101,12 @@ link:#top[Top]
 === Allow community comments, rating, and editing.
 Under review.
 
+link:#top[Top]
+
 === Say any one piece of information exactly once then reuse it
 Under review.
+
+link:#top[Top]
 
 === Write in the pyramid style, put the most important things first
 Under review.
