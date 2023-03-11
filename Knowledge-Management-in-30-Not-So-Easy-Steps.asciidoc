@@ -33,7 +33,9 @@ Under review.
 link:#top[Top]
 
 === Know your customer and what they need
-Under review.
+Who will be using this environment, and what does success look like for them?  This will often define who you assign to the effort and how you pitch the value to the consuming areas when you're done.  This will also feed directly into the persona conversation later.  This customer work is directional, where the personas will be much more specific.  The thing you will deliver them, in the loosest sense, is knowledge.  But what will they do with that knowledge?  And then one step beyond that, how does that action make them more successful in their work?  That is where you'll be deriving value from all this work, so you need it as an anchor point early on.
+
+*What is a "widget"* - For the remainder of this discussion, we're going to use the term "widget" to mean the thing that your KM environment is about.  You don't build a KM environment as an end it itself.  You build it because it addresses some topic.  You build an accounting KM environment to do accounting--accounting is your widget.  You build a technology KM environment to build technology platforms--technology is your widget.  The thing your customer needs in the rest of the discussion is that "widget", where for your environment, it's whatever business you understand them to be in.
 
 link:#top[Top]
 
@@ -72,6 +74,17 @@ link:#top[Top]
 
 === Publish a single, well-defined entry point
 Under review.
+
+link:#top[Top]
+
+=== Define personas and build user experiences around them
+Under review.  If nothing else, these are the three most common personas, so start here:
+
+* *User* - The person who uses the widgets defined by the KM environment.  
+* *Builder* - The person who builds the widgets used by the user.  
+* *Operator* - The person who takes over the widgets once the builder builds them, then keeps them working.
+
+You will pretty much always want the first one.  The second one is common.  The third one only happens when your widgets are big enough to be built and operated by different people or groups.
 
 link:#top[Top]
 
