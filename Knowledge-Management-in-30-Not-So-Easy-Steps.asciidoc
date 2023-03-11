@@ -37,6 +37,16 @@ Who will be using this environment, and what does success look like for them?  T
 
 *What is a "widget"* - For the remainder of this discussion, we're going to use the term "widget" to mean the thing that your KM environment is about.  You don't build a KM environment as an end it itself.  You build it because it addresses some topic.  You build an accounting KM environment to do accounting--accounting is your widget.  You build a technology KM environment to build technology platforms--technology is your widget.  The thing your customer needs in the rest of the discussion is that "widget", where for your environment, it's whatever business you understand them to be in.
 
+```
+(
+(
+(
+(  TODO: Diagram here.  This lends itself nicely to a simple picture.
+(
+(
+(
+```
+
 link:#top[Top]
 
 === Provide a view on recent changes
