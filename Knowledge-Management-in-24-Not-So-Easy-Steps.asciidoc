@@ -1,7 +1,7 @@
 :sectnums:
 :toc: macro
 :toc-title:
-:toclevels: 1
+:toclevels: 2
 :tip-caption: :bulb:
 :note-caption: :information_source:
 :important-caption: :heavy_exclamation_mark:
@@ -15,7 +15,7 @@ We live in a knowledge economy, yet most people and organizations are terrible a
 ---
 == Global Themes
 
-===Make knowledge management part of the definition of "done"
+=== Make knowledge management part of the definition of "done"
 In a knowledge economy, applying knowledge __is__ the work.  But often, the delivery of the core knowledge event is what it means to be done with the task.  For example, if an accountant gets the financials in monthly, it's "done".  But if that account leaves the company and now one knows how to do the filings, you're in trouble.  The process around doing the filings is also part of the job.  The higher-level knowledge is the core of knowledge management work.  Don't let any knowledge work be "done" unless that process knowledge is captured.  Within any given knowledge artifact, there are lower-level details that are critical but can get lost.  Again with the accounting example, what are the formulas that generated those numbers?  Don't let knowledge work be "done" unless that lower-level knowledge is also captured.  This higher-level and lower-level knowledge is 80% of the knowledge you're missing without a serious knowledge management process.  Only 20% of knowledge is embedded in the core knowledge artifacts.
 
 . *Allocate serious time to doing knowledge management right.* - The capturing of that higher-level and lower-level knowledge is not trivial.  It will take some serious work, and needs to be called out as a deliverable.  Don't ask people to bury the work in their day job without making time in their day job.
