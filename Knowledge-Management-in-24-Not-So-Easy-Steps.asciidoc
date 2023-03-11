@@ -30,11 +30,17 @@ link:#top[Top]
 === Capture knowledge as it happens because it evaporates quickly
 Under review.
 
+link:#top[Top]
+
 === Favor flat structures rather than nested
 Under review.
 
+link:#top[Top]
+
 === Know your customer and what they need
 Under review.
+
+link:#top[Top]
 
 === Provide a view on recent changes
 When your knowledge platform is new and exciting, you'll show the whole thing off and everyone will have an ocean to explore.  Once consumers become stable and know the content, they won't want to wade through an ocean to see what changed.  Provide a mechanism to summarized what changed on some recurring basis such as monthly or quarterly.  It doesn't have to be fancy.  Just links to the new or changed thing and a brief description.
@@ -44,25 +50,42 @@ link:#top[Top]
 == Require communications and operations through the knowledge platform
 Under review.
 
+link:#top[Top]
+
 == Fight junk constantly
 Under review.
+
+link:#top[Top]
 
 == Standardize and provide a recommendation level
 Under review.
 
+link:#top[Top]
+
 == Be aware of the knowledge producer/consumer paradox
 Under review.
+
+link:#top[Top]
 
 == Make knowledge management an explicit objective
 Under review.
 
+link:#top[Top]
+
 ---
 == Navigation
 
-. *Publish a single, well-defined entry point.* - Under review.
-. *Define your dominate taxonomy and make it your physical storage structure.* - Under review.
-. *Define one to three secondary taxonomies and implement them as views.* - Under review.
-. *Keep links stable across the draft/publish/history lifecycle.* - Under review.
+=== Publish a single, well-defined entry point
+Under review.
+
+link:#top[Top]
+
+=== Define your dominate taxonomy and make it your physical storage structure
+Under review.
+link:#top[Top]
+
+=== Define one to three secondary taxonomies and implement them as views.* - Under review.
+=== Keep links stable across the draft/publish/history lifecycle.* - Under review.
 
 
 ---
