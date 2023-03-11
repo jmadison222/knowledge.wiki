@@ -47,7 +47,7 @@ Under review.
 
 link:#top[Top]
 
-=== Fight junk constantly
+=== Fight junk using a proactive process.
 Under review.
 
 link:#top[Top]
@@ -85,7 +85,7 @@ Under review.
 
 link:#top[Top]
 
-=== Favor flat structures rather than nested
+=== Favor flat over nested and space-adjacent over time-adjacent
 Under review.
 
 link:#top[Top]
@@ -98,38 +98,38 @@ link:#top[Top]
 ---
 == Authoring Content
 
-=== Allow community editing
+=== Allow community comments, rating, and editing.
 Under review.
 
 === Say any one piece of information exactly once then reuse it
 Under review.
 
-=== Write in the pyramid style
+=== Write in the pyramid style, put the most important things first
 Under review.
 
 link:#top[Top]
 
-=== Boss people around
+=== Tell people what to do, the purpose of knowledge is action
 Writing in the context of KM is not the same as writing a novel.  It's not even like writing a technical book.  Most KM work is for the purpose of making people productive in some context, typically a business environment.  Your reader is trying to get something done and is short on time.  They generally appreciate just being told what to do, so tell them.  If you're chosen to author KM content, it's because you're a trusted expert.  As the expert, get bossy.  Tell people what to do.  They will appreciate it.  The next two points are specific ways to do this.
 
 link:#top[Top]
 
-=== Use strong verbs
+=== Use strong verbs as they reinforce the sense of action.
 Under review.
 
 link:#top[Top]
 
-=== Write in the second person
+=== Write in the second person so you're addressing the reader directly
 Under review.
 
 link:#top[Top]
 
-=== Tell a story
+=== Tell a compelling story, non-fiction doesn't have to be dry
 Under review.
 
 link:#top[Top]
 
-=== Put yourself out of a job
+=== Go on vacation without anyone having to call you
 Under review.
 
 link:#top[Top]
@@ -137,7 +137,7 @@ link:#top[Top]
 ---
 == Authoring Mechanics
 
-=== Make the table of contents a natural summary
+=== Make the table of contents and section names a natural summary
 Under review.
 
 link:#top[Top]
@@ -152,22 +152,22 @@ Under review.
 
 link:#top[Top]
 
-=== Make both a picture AND a thousand words
+=== Make both a picture AND a thousand words as they tell different stories
 Under review.
 
 link:#top[Top]
 
-=== Don't hyperlink excessively
+=== Don't hyperlink excessively since they are prone to breaking over time
 Under review.
 
 link:#top[Top]
 
-=== Bullet and enumerate liberally
+=== Bullet and enumerate liberally to prevent wall-of-text experiences
 Under review.
 
 link:#top[Top]
 
-=== Format consistently and beautifully
+=== Format consistently and beautifully, great content deserves great formatting
 Under review.
 
 link:#top[Top]
