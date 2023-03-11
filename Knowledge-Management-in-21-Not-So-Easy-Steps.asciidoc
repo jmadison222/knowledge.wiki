@@ -32,14 +32,16 @@ We live in a knowledge economy, yet most people and organizations are terrible a
 
 
 ---
-== Authoring Themes
+== Authoring Content
 
 . *Allow community editing.* - Under review.
-. *Tell a story.* - Under review.
-. *Put yourself out of a job.* - Under review.
 . *Say any one piece of information exactly once then reuse it.* - Under review.
 . *Write in the pyramid style.* - Under review.
-. *Tell people what to do with strong verbs and second person pronouns.* - Under review.
+. *Boss people around.* - Writing in the context of KM is not the same as writing a novel.  It's not even like writing a technical book.  Most KM work is for the purpose of making people productive in some context, typically a business environment.  Your reader is trying to get something done and is short on time.  They generally appreciate just being told what to do, so tell them.  If you're chosen to author KM content, it's because you're a trusted expert.  As the expert, get bossy.  Tell people what to do.  They will appreciate it.  The next two points are specific ways to do this.
+. *Use strong verbs.* - Under review.
+. *Write in the second person.* - Under review.
+. *Tell a story.* - Under review.
+. *Put yourself out of a job.* - Under review.
 
 ---
 == Authoring Mechanics
