@@ -165,7 +165,9 @@ link:#top[Top]
 == Authoring Mechanics
 
 === Make the table of contents and section names a natural summary
-Under review.
+Consider the table of contents on this very page.  Consider the wording of the section headings that are in the table of contents.  By reading the table of contents, the reader, can, of course, get a good feel for what's on this page.  But that's what any table of contents should do.  Beyond that, each entry in the table is about six to 10 words that make the best possible attempt at actually summarizing the topic of each section.  When done this way, the table of contents becomes a summary of the widget being discussed on the page, not just the page itself.  Work to make each table of contents capture the most critical 10% or so of the entire topic so that even if the reader read only the table of contents, they would have a solid understanding of the topic at hand.
+
+The table of contents is a page level notion, but the concept extends to other hierarchical summary opportunities.  Things such as index pages or hub pages lend themselves to this pattern.  Don't just make your page-level tables of contents have this summarizing power, but do it with any construct that is well positioned to summarize the things to which it refers.
 
 link:#top[Top]
 
