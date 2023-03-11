@@ -13,39 +13,43 @@ toc::[]
 We live in a knowledge economy, yet most people and organizations are terrible at knowledge management (KM).  Here are the top themes I've learned from decades of KM work in the technology domain in the financial services sector.
 
 ---
-== Major Themes
+== Global Themes
 
 . *Allocate serious time to doing knowledge management right.* - Under review.
 . *Favor flat structures rather than nested.* - Under review.
 . *Know your customer and what they need.* - Under review.
 . *Provide a view on recent changes.* - Under review.
 . *Fight junk constantly.* - Under review.
+. *Standardize and provide a recommendation level.* - Under review.
 
 ---
 == Navigation
 
 . *Publish a single, well-defined entry point.* - Under review.
-
----
-== Structure
-
-. *Standardize and provide a recommendation level.* - Under review.
 . *Define your dominate taxonomy and make it your physical storage structure.* - Under review.
 . *Define one to three secondary taxonomies and implement them as views.* - Under review.
 . *Keep links stable across the draft/publish/history lifecycle.* - Under review.
 
+
 ---
-== Authoring
+== Authoring Themes
 
 . *Allow community editing.* - Under review.
 . *Tell a story.* - Under review.
+. *Put yourself out of a job.* - Under review.
 . *Say any one piece of information exactly once then reuse it.* - Under review.
-. *Don't hyperlink excessively.* - Under review.
 . *Write in the pyramid style.* - Under review.
-. *Tell people what to do, including strong verbs and second person pronouns.* - Under review.
+. *Tell people what to do with strong verbs and second person pronouns.* - Under review.
+
+---
+== Authoring Mechanics
+
+. *Make the table of contents a natural summary* - Under review.
+. *Explain every link so newbies don't have to guess.* - Under review.
+. *Add hot links at the top of the page so the experienced don't have to scroll.* - Under review.
+. *Make both a picture AND a thousand words.* - Under review.
+. *Don't hyperlink excessively.* - Under review.
 . *Bullet and enumerate liberally.* - Under review.
 . *Format consistently and beautifully.* - Under review.
-. *Make both a picture AND a thousand words.* - Under review.
-. *Put yourself out of a job.* - Under review.
 
 ---
