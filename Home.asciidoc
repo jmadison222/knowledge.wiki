@@ -29,5 +29,7 @@ toc::[]
 
 * *Data Science Isn't Math, It's Gambling*.
 
+* *Why the Open Source Model Fails Within a Company*.
+
 ---
 
