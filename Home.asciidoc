@@ -23,13 +23,15 @@ toc::[]
 ---
 == Work in Progress
 
-* *Pick One Sample Database and Build It Until You Retire*.
+* *Pick One Sample Database and Build It Until You Retire*.  Get really good at something like TPC-H, and build it in all new technologies.
 
-* *Hacking Code is 10 Times Easier Than Enterprise Code*.
+* *Hacking Code is 10 Times Easier Than Enterprise Code*.  Working code runs in an application, and that application in an enterprise.
 
-* *Data Science Isn't Math, It's Gambling*.
+* *Data Science Isn't Math, It's Gambling*.  When all the number crunching is done, there is still a lot of intuition and speculation.
 
-* *Why the Open Source Model Fails Within a Company*.
+* *Why the Open Source Model Fails Within a Company*.  In the industry you get just the best, in your company, you get it all.
+
+* *The Data Governance Scaling Fallacy*.  Why enterprise data governance doesn't work like it did on your favorite team.
 
 ---
 
