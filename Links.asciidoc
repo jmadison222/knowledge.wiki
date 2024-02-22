@@ -1,4 +1,5 @@
-link:https://www.sciweavers.org/free-online-latex-equation-editor[Latex Editor] - Black, White, Arev, 72, PNG; size to 16% in Word.
+*link:https://www.sciweavers.org/free-online-latex-equation-editor[Latex Editor]* - Black, White, Arev, 72, PNG; size to 16% in Word.
 
 == Stack Sites
-link:https://dba.stackexchange.com/users/35334/james-madison?tab=questions[Database Administrators].
+*link:https://stackexchange.com/users/3272212/james-madison?tab=accounts[My Accounts]* - The link to all my Stack accounts.
+*link:https://dba.stackexchange.com/users/35334/james-madison?tab=questions[Database Administrators]* - For database questions.
