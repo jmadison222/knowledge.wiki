@@ -1,35 +1,5 @@
-table cellpadding="0" width="100%" style="border:0px
-solid;border-color:#FFFFFF">
+Health Program by James Madison
 
-[width="100%",cols="34%,33%,33%",]
-|===
-|image:http://www.qa76.net/images/top-left-121x181.jpg[James
-Madison,width=64] a|
-Health Program +
-
-by James Madison
-
-a|
-qa76.net@gmail.com 
-
-|===
-
-'''''
-
-[width="100%",cols="50%,50%",]
-|===
-a|
-[width="100%",cols="^100%",]
-!===
-!link:/index[image:/images/home_48x48.png[Home,title="Home"] +
-Home]
-! +
- +
-!
-!
-!===
-
-a|
 *I lost 50 pounds in 5 months using the techniques listed here.* I had
 spent 5+ years eating poorly and not exercising. Then a coworker started
 a weight loss competition at work. I worked hard and did well in the
@@ -43,9 +13,6 @@ found. But I hope that by compiling the best of what I found, you can
 find what works for you even faster. For more information, please email
 me at qa76.net@gmail.com.
 
- +
- +
-
 image:../images/health/health%20me%20before.jpg[Picture of me
 before.,title="Picture of me before."]
 
@@ -55,16 +22,13 @@ success.,title="Key measures of success.",scaledwidth=80.0%]
 image:../images/health/health%20me%20after.jpg[Picture of me
 after.,title="Picture of me after."]
 
- +
- +
- +
 *http://www.qa76.net//download?file=health/Keto%20Checklist.doc[Keto
 Checklist]*. *Print this document now!* Use it as your checklist as you
 go. The checklist is the one-page view that consolidates the detailed
 information below. Use the checklist to know the short version of what
 to do in order of priority, and the rest of this page as the details
-that provide a more complete understanding. +
- +
+that provide a more complete understanding.
+
 *About moderation*. *You don't have to do this all at once!* This page
 contains hundreds of hours of research on my part. Even just to read
 this page thoughtfully will take you quite a few hours. But you do NOT
@@ -75,26 +39,17 @@ some sense of priority in all this information. For example, the items
 in the Keto Checklist above are in priority order--if you can just do
 one, do the first one. If you can just do two, do the second one, and so
 on. The same goes for the sections on this page. Intermittent fasting
-appears before low-carb nutrition becuase fasting is more important.
+appears before low-carb nutrition because fasting is more important.
 Nutrition appears before exercise because nutrition is more important.
 And within each section, items are in priority order--work on the early
 ones more than the later ones. This is NOT an all-or-nothing deal. More
 is better, but anything is good. If you do nothing but cut out sugar and
 eat lots of vegetables, for example, that's a win. Celebrate the wins
-that are appropriate for you. Do your best. Let go of the rest. +
- +
+that are appropriate for you. Do your best. Let go of the rest.
 
-'''''
+== Context
 
-[width="100%",cols="50%,50%",]
-!===
-!image:http://www.qa76.net/images/section_opened_14x14.png[Expand or
-contract section,title="Expand or contract section"] !
-!===
-
-[[context_div]]
-image:../images/health/health%20pie%20chart.png[Health pie
-chart.,title="Health pie chart.",scaledwidth=100.0%,scaledwidth=100.0%]
+image:../images/health/health%20pie%20chart.png[Health pie chart.,title="Health pie chart.",scaledwidth=100.0%,scaledwidth=100.0%]
 
 There is a perception that losing weight is about will power. With
 traditional dieting, this is largely true. The full picture seems to be
@@ -120,6 +75,7 @@ work out there. I went to bed on time so my body could recover from the
 workouts. All of these are all about life planning more than anything
 else. Push yourself through the several weeks that it takes to make them
 habits, and you'll be on autopilot from there.
+
 * *Will Power*. And then there was the will power. You need about two
 weeks of willpower to get past the carb addiction. Once you master the
 logistics of eating lots of fats during your feasting window, not much
@@ -127,6 +83,7 @@ will power is needed in terms of food. Some will power is needed to get
 to the gym, but I argue that if you solve the logistics, you'll get to
 the gym. The main thing is you won't have that constant hunger that most
 diets have, and that's the key to not needing as much will power.
+
 * *Responsibility*. You need to find your Zen. For me, my family
 responsibilities were a key part of my motivation. I don't care much
 about how I look, and when I'm dead, I won't know it, so for the most
@@ -137,18 +94,8 @@ personal responsiblity was a useful part of all this. What is your
 purpose for being healthy? Only you know. But finding it is very
 helpful.
 
- +
-link:#top[Top] +
+== Sources
 
-'''''
-
-[width="100%",cols="50%,50%",]
-!===
-!image:http://www.qa76.net/images/section_opened_14x14.png[Expand or
-contract section,title="Expand or contract section"] !
-!===
-
-[[sources_div]]
 I have found the following authors to be my favorites on these topics.
 They all do videos. I find that videos are much more effective than
 reading when it comes to learning about health and fitness. While I do
@@ -160,17 +107,20 @@ click around their sites and YouTube channels.
 Berg]*. The gentle advice giver. Picks one targted topic at a time, and
 slowly walks through it on his white board. I find him useful for
 detailed advice on specific needs.
+
 * *https://www.dietdoctor.com/authors/dr-jason-fung-m-d[Dr. Jason
 Fung]*. The bomb thrower. Very direct with his opinion. Happy to insult
 anyone who disagrees. Willing to scare you. But he's a medical
 professional whose whole career is about dealing with obesity,
 diabeties, and kidney issues. I find him useful for the big-picture
 review of how the body works and why.
+
 * *https://www.youtube.com/user/TheTdelauer[Thomas DeLauer]*. The
 scientific jock. Focuses on applying the science of diet and exercise to
 athletic performance. He's neither a doctor nor a scientist, but is very
 factual in his analysis. I find him useful for practical and targeted
 application of the science.
+
 * *https://www.youtube.com/channel/UCe0TLA0EsQbE-MjuHXevj2A[Jeff
 Cavaliere]*. The manly-man jock. A physical therapist who works with
 professional athletes. He provides a very practical view of how to
@@ -181,18 +131,8 @@ believer in. I find him useful for adding lots of safe and diverse
 exercises to my routine and understanding the specific value of each
 exercise.
 
- +
-link:#top[Top] +
+== Intermittent Fasting
 
-'''''
-
-[width="100%",cols="50%,50%",]
-!===
-!image:http://www.qa76.net/images/section_opened_14x14.png[Expand or
-contract section,title="Expand or contract section"] !
-!===
-
-[[intermittent_fasting_div]]
 Stop eating _so often_. That's not to say _so much_, but _so often_, If
 you keep hitting your body with food, it can't properly rest and
 recover. The up-side is that when you eat, you can eat heartily, thus
@@ -205,16 +145,19 @@ incorporating a great deal of science, but puts it in simple terms. This
 is a good place to start as it gives a coherent top-level view. It's a
 bit long, but if you watch it at 1.5 or 2.0 times speed, you can get
 through it much faster.
+
 * *https://www.youtube.com/watch?v=AnyFVWwzgJI[Overview with Dr. Berg]*.
 A detailed analysis of the mechanics of moving into and being in the
 intermittent fasting process. Where Dr. Fung is more the high-level
 flow, Dr. Berg is more the concrete action plan.
+
 * *https://www.youtube.com/watch?v=k61PqPrUCTQ[Overview with Thomas
 DeLauer]*. The two doctors above are focused on health, where looking
 good is a side effect. DeLauer is focused more on fat loss and body
 building, where intermittent fasting is a means to an end. Despite
 having more of a jock view, DeLauer still references science often, lest
 he be accused of issuing bro-advice.
+
 * *Let your body feed itself*. As you listen to the various videos,
 listen for the following theme. Hunger is not a signal _to eat_. Rather,
 hunger is a signal that your body _needs energy_. As your body becomes
@@ -224,6 +167,7 @@ energy from within your existing fat stores. If the hunger gets worse,
 then consider eating. But often, you might find it goes away, and that's
 because when you didn't feed it, your body moved on to using your stored
 fat instead. Even better than just waiting, try this next technique:
+
 * *Exercise through hunger*. As you listen to the various videos,
 observe the references to our evolutionary past and the implications it
 has for how to be healthy today. I'll reference this notion several more
@@ -257,6 +201,7 @@ https://www.youtube.com/watch?v=ovESvZSue6o[Dr. Berg on not losing
 muscle with IF]. See also:
 https://www.youtube.com/watch?v=a0qc8YHxIn0[DeLauer on not losing muscle
 with IF].
+
 * *https://www.youtube.com/watch?v=9BV7InDUBNE[You may actually gain
 muscle faster]*. I'm not talking about large-scale body building, though
 it may work for that too
@@ -265,6 +210,7 @@ person just working to stay in good shape, indications are that muscle
 growth may be better with intermittent fasting than under normal
 conditions. See also:
 https://www.youtube.com/watch?v=YCGQp-ApeCc[(link)].
+
 * *Start slowly and work up*. The standard process is 16 hours of
 fasting and 8 hours of feasting. Don't try to start with 16 hours unless
 you're already in good shape. I started with 12 hours by eating dinner
@@ -282,6 +228,7 @@ easily able to hit 16 hours, and even 20 hours without too much effort.
 I even found some days I just did two meals because that was all I
 needed and it fit the schedule nicely, and it wasn't a problem at all.
 As with so many things that adjust the body, start slowly and work up.
+
 * *Have a written eating and exercise plan*. Reaserch indicates those
 with goals accomplish more than those without goals. It further
 indicates that those who write their goals down accomplish more than
@@ -293,8 +240,8 @@ self-explanatory, but should make some sense when you read through them.
 Take them if they work for you. Ignore them if they don't. Adapt them to
 your particular needs if you do use them. What works for one person
 doesn't necessarily work for others. But whatever you do, have a
-detailed plan and work it through. +
- +
+detailed plan and work it through.
+
 ** *http://www.qa76.net/download?file=health/Healthy%20Behaviors.xlsx[Healthy
 Behaviors spreadsheet]*. A daily checklist of the behaviors to meet your
 goals of being healthy.
@@ -305,21 +252,8 @@ over two dozen exercises. You should only do a few in any given session
 and push them to exhaustion. This means that across sessions, you won't
 be working the same muscle groups in the same way.
 
- +
-link:#top[Top] +
+== Low-Carb Nutrition
 
-'''''
-
- +
- +
-
-[width="100%",cols="50%,50%",]
-!===
-!image:http://www.qa76.net/images/section_opened_14x14.png[Expand or
-contract section,title="Expand or contract section"] !
-!===
-
-[[low-carb_nutrition_div]]
 The obvious items that everyone knows are here--less sugar, fewer carbs,
 more salad. The less obvious items are what you can add--lots of butter,
 fats, and salt! I found it quite easy to give up sugar for butter and
@@ -342,13 +276,14 @@ by letting go of your beliefs about calories. Consider this discussion
 with Dr. Fung that gives you the detailed behavior of the body that
 relates to calories. Having let go of calories, take the actions here
 that are much more powerful than counting calories.
+
 * *https://www.youtube.com/watch?v=f_4Q9Iv7_Ao[Eliminate sugar]*. Sugar
 has a high glycemic index and is about half fructose, which is
 completely worthless to the body and just overloads the liver. If you
 must have something fun, you can have lots of fats and salt on this
 program, and even regular simple carbs that are not full of fructose are
 better. But actual sugars, and particularly high fructose sugars, need
-to be severly limited. See also:
+to be severely limited. See also:
 https://www.youtube.com/watch?v=qQQ2nwXIqzs[Dr. Berry Keto Jump Start].
 Be sure to watch out for sugar in all its forms: +
  +
@@ -360,15 +295,15 @@ Be sure to watch out for sugar in all its forms: +
 MUST eat salad, and a lot of it. The main reason to eat salad is that
 your body needs a large amount of potassium every day. It needs other
 nutrients too, but if you just focus on potassium and get enough through
-vegatables, you'll get enough of everything else, except possibly
+vegetables, you'll get enough of everything else, except possibly
 magnesium, which is discussed below. Please
 https://www.youtube.com/watch?v=q2vPQYP0dpI[watch this video] to
-understand the value of postassium. The most critical thing to note is
+understand the value of potassium. The most critical thing to note is
 that it is NOT enough to just take in protein and fat on a low-carb
-diet. You're body needs the nutrients that come from vegatables. And not
-the "fun" vegatables either. Not things like corn, peas, and carrots,
+diet. You're body needs the nutrients that come from vegetables. And not
+the "fun" vegetables either. Not things like corn, peas, and carrots,
 which are full of carbs. And not the beans at the salad bar--which are
-beans and not actually vegatables. But the hard-core stuff like spinach,
+beans and not actually vegetables. But the hard-core stuff like spinach,
 kale, radishes, mushrooms and so on. You must east a huge salad every
 day. Don't worry, the great escape here is that good fats are highly
 encouraged, and you can make great dressings with fats. See below for
@@ -378,10 +313,10 @@ dramatically]*. *This is the huge win in this program!* Although you're
 being asked to stop sugar and most carbs, you get to add fat, and a lot
 of it. Yes, that means breads, pastas, rice, pastries, all need to go.
 Which sounds horrible until you realize you get butter, cheese, cream,
-beef, bacon, salads smothered in dressing, and other fat-based recepies
+beef, bacon, salads smothered in dressing, and other fat-based recipes
 that many diets put off limits. And below, you'll see that you get lots
 of salt to. So reframe the question: *can you give up sugar and carbs
-for virutally unlimited fats and salt?* For me, it's a great trade! See
+for virtually unlimited fats and salt?* For me, it's a great trade! See
 also: https://www.youtube.com/watch?v=Yn29mdxEw9w[Dr. Berg on good
 oils].
 * *https://www.youtube.com/watch?v=wPlHuXYI8v0[Eliminate vegetable
@@ -391,7 +326,7 @@ like olive oil. Strictly avoid vegetable oils such as corn oil, canola
 oil, and cottonseed oil. Sadly, these are the very oils we were all told
 to use for decades as substitutes for animal fats. That advice was based
 on marketing, not science. Eliminate all vegetable oils, and start using
-avacado oil, butter, olive oil, lard, and bacon grease. For me, it's a
+avocado oil, butter, olive oil, lard, and bacon grease. For me, it's a
 great trade!
 * *https://www.youtube.com/watch?v=hK111hngfoc[Reduce gluten]*. If you
 have any medical problem or persistent issue you can't seem to kick, get
@@ -402,7 +337,7 @@ happens to me when I eat gluten, which most of my meals had contained.
 If I cut out the gluten, I'm fine. My wife for years suffered from
 intense depression, even with multiple medications. We got her off
 gluten and she got so much better that we stopped the medications and
-the symptoms were gone. The list goes on: joint pain, cramps, cronic
+the symptoms were gone. The list goes on: joint pain, cramps, chronic
 pain, weight gain, you name it. If you have issues, and nothing seems to
 work, cut out gluten 100% and see what happens. You may experience a
 miracle. I'll warn you now, gluten-free food is rarely as good as with
@@ -432,7 +367,7 @@ they are good. But you must cut out pasta, bread, rice, wheat, corn,
 cereals, oatmeal, and similar things. Cut out milk too--it's full of
 sugar. Don't be fooled by sweetened yogurts, they're full of sugar. It's
 good to reduce or eliminate beans as well. Beans seem like vegetables as
-they sit there on the salad bar, but they're legums, and full of carbs.
+they sit there on the salad bar, but they're legumes, and full of carbs.
 * *https://www.youtube.com/watch?v=ATAhqZ7yulo[Limit protein to 3-6
 ounces per meal]*. Some programs that focus on lowering carbs either
 advocate or allow a very substantial increase in protein. This is a
@@ -449,7 +384,7 @@ for "bad food". Here we mean that even healthy foods must NOT be
 consumed as snacks. Every time you eat, you engage your pancreas. If you
 eat snacks, even healthy ones, and do this often, you're burning out
 your pancreas. Instead, eat very hearty meals, including lots of good
-fats that take hourse to burn. Do this, and you won't be hungry between
+fats that take hours to burn. Do this, and you won't be hungry between
 meals, making it easier to not snack.
 * *https://www.youtube.com/watch?v=6iKSL-bpbAM[Increase butter]*. As
 noted, fats are key to getting lots of energy without a high insulin
@@ -480,7 +415,7 @@ minerals and no added aluminum. See also:
 pervasive, and many people think it is a healthy form of protein. It is
 not. In fact, it's one of the worst things you can eat. Avoid soy. Get
 your protein from animal products instead of soy. Get your oils from
-animals and fruits instead of soy. Be particuarly sure to avoid soy
+animals and fruits instead of soy. Be particularly sure to avoid soy
 protein isolate, often found in many protein mixes and bars.
 * *https://www.youtube.com/watch?v=z75uJP5pqB0[Use MCT oil]*. Among the
 best fats is coconut oil. Trouble is, the flavor of coconut dominates
@@ -492,7 +427,7 @@ meals. I found that once I was fat adapted, I didn't need MCT oil as
 much, but it's very useful in the months where your body is adapting.
 * *https://www.youtube.com/watch?v=pgJ0vvD1EBw[Drink bone broth]*. Bone
 broth gives you collagen, which is hard to get in your diet, and not
-very good to try to get in suppliments. Fasting make getting enough
+very good to try to get in supplements. Fasting make getting enough
 collagen even more important. Bone broth not only gives you much needed
 collagen, but also goes great with MCT oil and ghee butter, making it
 easy to add up to 500 calories to your plan. See the recipe below. Add
@@ -504,8 +439,8 @@ downsides. 1. Too much water can imbalance electrolytes. It's often said
 that the body is 80% water. Actually, the body is 0% water since all
 that water is in electrolytes. If you drink too much water, the body
 must fight to keep those electrolytes in balance. 2. Drinking while you
-eat can wash down food before it as all the silava enzymes it needs.
-Enzymes are key to digestion, and your silava is one of the most
+eat can wash down food before it as all the saliva enzymes it needs.
+Enzymes are key to digestion, and your saliva is one of the most
 important sources for them. 3. Too much water while you eat and for the
 30 minutes after a meal dilutes stomach acid and bile. The acid and bile
 are how your body gets maximum nutrition from your food. If you drink
@@ -536,26 +471,29 @@ link:#top[Top] +
 contract section,title="Expand or contract section"] !
 !===
 
-[[suppliments_div]]
-The main source of vitamins and minerals should be food. But some things
-just need supplimentation when it's both hard to get from food and
-useful in suppliment form. This section offers advice on what
-suppliments are useful.
+== Suppliments
 
-* *https://labdoor.com/[Labdoor testing]*. The quality of suppliments
+The main source of vitamins and minerals should be food. But some things
+just need supplementation when it's both hard to get from food and
+useful in supplement form. This section offers advice on what
+supplements are useful.
+
+* *https://labdoor.com/[Labdoor testing]*. The quality of supplements
 cannot be determined from looking at the bottle or believing the claims
 of the manufacturers. Only third-party testing can determine quality.
-Labdoor buys suppliments off the shelf and tests them. Some other
-organizations assess suppliments through consumer opinion, but opinion
+Labdoor buys supplements off the shelf and tests them. Some other
+organizations assess supplements through consumer opinion, but opinion
 is not fact. Their purchase path includes Amazon, which is convenient.
 They are a young company, so making purchases through their site will
 help keep them in business.
+
 * *Potassium*. You need 4,700 mg daily of potassium daily. Do NOT take
 potassium suppliments. Instead, eat seven or more cups of leafy and
 cruciferous vegetables daily. See the "eat big salads" discussion above.
 Potassium is one of the most critical micronutrients for your body. But
 the typical potassium suppliment is 100 mg per pill. That just can't
 work. Like mama said, eat your vegetables!
+
 * *https://www.youtube.com/watch?v=1ujevUNrlSM[Magnesium]*. Take
 magnesium. Most people are very magnesium deficient. Unlike some
 nutrients that really need to come from the diet, such as potassium,
@@ -569,32 +507,35 @@ reduction, which most of us can use. See also:
 https://www.globalhealingcenter.com/natural-health/types-of-magnesium/[Discussion
 of magnesium at Mama Natural]. See also:
 https://www.mamanatural.com/best-magnesium-supplement/[Discussion of
-magnesium at Global Healing]. +
- +
+magnesium at Global Healing].
+
 ** *https://labdoor.com/rankings/magnesium[Labdoor rankings for
 magnesium]*. The top rated magnesium suppliments according to Labdoor.
 Generally favor the glycinate form.
+
 ** *https://www.amazon.com/KAL-Magnesium-Glycinate-Chelated-Servings/dp/B00013YZ1Q[What
 I take]*. KAL brand. 400 mg. Glycinate for bioavailability. Dosage price
 was $0.13/400mg in 2021.
+
 * *Vitamin D + K*. TBD. TBD +
  +
 ** *https://www.amazon.com/Designs-Health-Vitamin-Supreme-Capsules/dp/B003CF7TOA[What
 I take]*. Designs for Health. 5000 IU. Has the needed K1 and K2 to make
 D work best. Dosage price was $0.50/5000IU in 2021.
+
 * *https://www.youtube.com/watch?v=RMQ6sdz-OQ8[Zinc]*. Zinc supports a
 variety of important functions in the body. It facilitates enzyme
 action, which includes ensuring you extract the most nutrition from your
 food. It strengthens your immune system, so you do things like fight off
-colds better. It participates in extrogen/testosterone regulation, which
-helps get maxiumum benefit from hard workouts. In heping others, I've
-found that taking antacides is quite common, and if you do, you must
+colds better. It participates in estrogen/testosterone regulation, which
+helps get maximum benefit from hard workouts. In helping others, I've
+found that taking antacids is quite common, and if you do, you must
 take more zinc since the reduced stomach acid reduces the absorption of
 zinc. There are several forms. I generally recommend picolinate due to
-bioavailability. +
- +
+bioavailability.
+
 ** *https://bestreviews.com/best-zinc-supplements[BestReviews rankings
-for zinc]*. The top rated magnesium suppliments according to
+for zinc]*. The top rated magnesium supplements according to
 BestReviews. Generally favor the picolinate form. I change my opinion
 often as new information comes in, but my current favorites are:
 ** *https://www.amazon.com/Thorne-Research-Picolinate-Well-Absorbed-Supplement/dp/B00B8YTP12[What
