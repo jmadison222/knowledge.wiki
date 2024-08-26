@@ -11,7 +11,9 @@ how sustainable the alternative is. My hope is that others can benefit
 from what I learned. If you do your own searching, you might find what I
 found. But I hope that by compiling the best of what I found, you can
 find what works for you even faster. For more information, please email
-me at qa76.net@gmail.com.
+me at mailto:JamesMadisonAtHome@gmail.com[]
+
+image:https://github.com/user-attachments/assets/cb8fc5ba-5174-4f39-89c7-29c0c9805939[before-and-after-picture]
 
 image:../images/health/health%20me%20before.jpg[Picture of me
 before.,title="Picture of me before."]
@@ -277,20 +279,10 @@ with Dr. Fung that gives you the detailed behavior of the body that
 relates to calories. Having let go of calories, take the actions here
 that are much more powerful than counting calories.
 
-* *https://www.youtube.com/watch?v=f_4Q9Iv7_Ao[Eliminate sugar]*. Sugar
-has a high glycemic index and is about half fructose, which is
-completely worthless to the body and just overloads the liver. If you
-must have something fun, you can have lots of fats and salt on this
-program, and even regular simple carbs that are not full of fructose are
-better. But actual sugars, and particularly high fructose sugars, need
-to be severely limited. See also:
-https://www.youtube.com/watch?v=qQQ2nwXIqzs[Dr. Berry Keto Jump Start].
-Be sure to watch out for sugar in all its forms: +
- +
-** image:../images/health/sugar%20names.png[Sugar names.
-,title="Sugar names. "]
-+
- +
+* *https://www.youtube.com/watch?v=f_4Q9Iv7_Ao[Eliminate sugar]*. Sugar has a high glycemic index and is about half fructose, which is completely worthless to the body and just overloads the liver. If you must have something fun, you can have lots of fats and salt on this program, and even regular simple carbs that are not full of fructose are better. But actual sugars, and particularly high fructose sugars, need to be severely limited. See also: link:https://www.youtube.com/watch?v=qQQ2nwXIqzs[Dr. Berry Keto Jump Start].  Be sure to watch out for sugar in all its forms:
+
+image:../images/health/sugar%20names.png[Sugar Names]
+
 * *https://www.youtube.com/watch?v=Jtn2Zebdyk4[Eat big salads]*. You
 MUST eat salad, and a lot of it. The main reason to eat salad is that
 your body needs a large amount of potassium every day. It needs other
