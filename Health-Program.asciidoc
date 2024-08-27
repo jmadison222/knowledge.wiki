@@ -18,7 +18,7 @@ image:https://github.com/user-attachments/assets/0b85bd1e-8664-414a-a9aa-d78bff6
 
 There is a perception that losing weight is about will power. With traditional dieting, this is largely true. The full picture seems to be something closer to this:
 
-* *Knowledge*. *The largest part of my success was due to knowledge--and that is why this page might be valuable to you.* Hard work doesn't go very far if you're doing the wrong thing. I studied all the latest thinking on nutrition and exercise for an hour or two per day for months on end. I found that such thinking changed dramatically in the 25 years since I was taught health and fitness in the Marine Corps. By applying the latest thinking, you can maximize your time and effort. But instead of having to find it yourself, I've collected it here for you. 
+* *Knowledge*. _The largest part of my success was due to knowledge--and that is why this page might be valuable to you._ Hard work doesn't go very far if you're doing the wrong thing. I studied all the latest thinking on nutrition and exercise for an hour or two per day for months on end. I found that such thinking changed dramatically in the 25 years since I was taught health and fitness in the Marine Corps. By applying the latest thinking, you can maximize your time and effort. But instead of having to find it yourself, I've collected it here for you. 
 
 * *Logistics*. The second biggest factor was forcing myself to rearrange life logistics so that the knowledge became habit. We took things permanently off the grocery list, like cereals, and put healthy things on, like all manner of vegetables. We added many new recipes to the family cook book and experimented with many new ingredients. We planned meal times so that we didn't suddenly find it was 8:30 p.m. and all we had energy for was to make macaroni and cheese from a box. I made time to get to the gym, to bike ride, to bring stretch bands to the park and work out there. I went to bed on time so my body could recover from the workouts. All of these are all about life planning more than anything else. Push yourself through the several weeks that it takes to make them habits, and you'll be on autopilot from there.
 
@@ -217,6 +217,7 @@ kale, radishes, mushrooms and so on. You must east a huge salad every
 day. Don't worry, the great escape here is that good fats are highly
 encouraged, and you can make great dressings with fats. See below for
 dressing tips.
+
 * *https://www.youtube.com/watch?v=Fx_8f_YulKg[Increase fats
 dramatically]*. *This is the huge win in this program!* Although you're
 being asked to stop sugar and most carbs, you get to add fat, and a lot
@@ -228,6 +229,7 @@ of salt to. So reframe the question: *can you give up sugar and carbs
 for virtually unlimited fats and salt?* For me, it's a great trade! See
 also: https://www.youtube.com/watch?v=Yn29mdxEw9w[Dr. Berg on good
 oils].
+
 * *https://www.youtube.com/watch?v=wPlHuXYI8v0[Eliminate vegetable
 oils]*. We just noted that fats are your friend. But it has to be the
 good kinds of fats, which are animal fats like butter and fruit fats
@@ -237,6 +239,7 @@ to use for decades as substitutes for animal fats. That advice was based
 on marketing, not science. Eliminate all vegetable oils, and start using
 avocado oil, butter, olive oil, lard, and bacon grease. For me, it's a
 great trade!
+
 * *https://www.youtube.com/watch?v=hK111hngfoc[Reduce gluten]*. If you
 have any medical problem or persistent issue you can't seem to kick, get
 off gluten now! Gluten can manifest itself in all sorts of terrible ways
@@ -251,18 +254,21 @@ pain, weight gain, you name it. If you have issues, and nothing seems to
 work, cut out gluten 100% and see what happens. You may experience a
 miracle. I'll warn you now, gluten-free food is rarely as good as with
 gluten, but here are some great products that make getting rid of gluten
-possible without being so bad: +
- +
+possible without being so bad:
+
 ** *https://www.rudisbakery.com/gluten-free/products/frozen-gluten-free-breads[Rudi's
 Homestyle Gluten-Free Bread]*. Good gluten-free bread is REALLY hard to
 find. After trying many, we found this one is the best.
+
 ** *https://www.amazon.com/bionaturae-Organic-Rigate-Gluten-12-Ounce/dp/B001E5E0YW[Bionature
 Organic Gluten Free Pasta]*. There are a number of good pastas these
 days. This is one we found years ago, and it's still one of the best.
+
 ** *https://thrivemarket.com/p/bobs-red-mill-gluten-free-all-purpose-baking-flour[Bob's
 Red Mill Gluten-Free All Purpose Baking Flower]*. Bob's Red Mill makes a
 number of gluten-free flours. It may be worth trying several to see
 which works for you.
+
 * *https://www.youtube.com/watch?v=eXF4iD3O_oA[Reduce carbs]*. Sugars
 are the worst carbs, but as noted above, sugar has to go for its own
 reasons. Assuming that's gone, the next major wave of carbs to go must
@@ -277,6 +283,7 @@ cereals, oatmeal, and similar things. Cut out milk too--it's full of
 sugar. Don't be fooled by sweetened yogurts, they're full of sugar. It's
 good to reduce or eliminate beans as well. Beans seem like vegetables as
 they sit there on the salad bar, but they're legumes, and full of carbs.
+
 * *https://www.youtube.com/watch?v=ATAhqZ7yulo[Limit protein to 3-6
 ounces per meal]*. Some programs that focus on lowering carbs either
 advocate or allow a very substantial increase in protein. This is a
@@ -287,6 +294,7 @@ Any protein over that amount functions like carbs--which immediately
 undermines the carb reduction you're working on. Limit protein intake to
 3-6 ounces per meal, and focus much more on vegetables and fats instead.
 See also: https://www.youtube.com/watch?v=yTcv7XoZ2xw[(link)],
+
 * *https://www.youtube.com/watch?v=ZKpiH7R8HS8[Limit snacking]*. Not
 even healthy things! That's right, "snacking" is not just another word
 for "bad food". Here we mean that even healthy foods must NOT be
@@ -295,6 +303,7 @@ eat snacks, even healthy ones, and do this often, you're burning out
 your pancreas. Instead, eat very hearty meals, including lots of good
 fats that take hours to burn. Do this, and you won't be hungry between
 meals, making it easier to not snack.
+
 * *https://www.youtube.com/watch?v=6iKSL-bpbAM[Increase butter]*. As
 noted, fats are key to getting lots of energy without a high insulin
 response. One of the best fats is butter. It contains many of the best
@@ -303,12 +312,14 @@ fatty acids. Butter means the product made from cream from a cow. This
 does NOT include butter substitutes that are made with vegetable oils.
 Vegetable oils are full of Omega-6 and are bad. Butter means real,
 actual, from-the-cow _butter_.
+
 * *Stop artificial sweeteners*. In eliminating sugar, don't start using
 artificial sweeteners. They may even be worse than sugar as they are not
 really food, so your body can't process them. They go straight to the
 liver and cause toxicity load. Instead, use natural non-sugar
 sweeteners. These are provided below. But the key point here is to not
 consider artificial sweeteners a good alternative to sugar sweeteners.
+
 * *https://www.youtube.com/watch?v=amJ-ev8Ial8[Increase salt&#44; but
 ensure it's natural]*. Salt is a critical part of keeping electrolytes
 in balance. Salt has been given a bad name because if you’re inflamed
@@ -320,12 +331,14 @@ salt. Table salt is pure sodium chloride and is combined with aluminum.
 Instead, use sea salt or Himalayan pink salt, which have a mix of other
 minerals and no added aluminum. See also:
 (https://articles.mercola.com/sites/articles/archive/2011/09/20/salt-myth.aspx[link]).
+
 * *https://www.youtube.com/watch?v=xz9axfcIsYs[Avoid soy]*. Soy is
 pervasive, and many people think it is a healthy form of protein. It is
 not. In fact, it's one of the worst things you can eat. Avoid soy. Get
 your protein from animal products instead of soy. Get your oils from
 animals and fruits instead of soy. Be particularly sure to avoid soy
 protein isolate, often found in many protein mixes and bars.
+
 * *https://www.youtube.com/watch?v=z75uJP5pqB0[Use MCT oil]*. Among the
 best fats is coconut oil. Trouble is, the flavor of coconut dominates
 what you add it to. MCT oil is derived from coconut oil, giving all the
@@ -334,6 +347,7 @@ anything helps to sustain you to the next meal, which is the key to
 longer intermittent fasting windows and less temptation to snack between
 meals. I found that once I was fat adapted, I didn't need MCT oil as
 much, but it's very useful in the months where your body is adapting.
+
 * *https://www.youtube.com/watch?v=pgJ0vvD1EBw[Drink bone broth]*. Bone
 broth gives you collagen, which is hard to get in your diet, and not
 very good to try to get in supplements. Fasting make getting enough
@@ -342,6 +356,7 @@ collagen, but also goes great with MCT oil and ghee butter, making it
 easy to add up to 500 calories to your plan. See the recipe below. Add
 bone broth to your menu either by itself, or as an ingredient with other
 meals.
+
 * *https://www.youtube.com/watch?v=ae4wZ79GzGU[Rethink water]*. We've
 been told to drink lots of water, but too much water has several
 downsides. 1. Too much water can imbalance electrolytes. It's often said
@@ -357,6 +372,7 @@ too much water, you reduce their effectiveness. Instead of overloading
 with water, do this: Hydrate heavily in the morning, hydrate to thirst
 after that, stop drinking 30 minutes before a meal, don't drink anything
 while eating, resume hydrating to thirst 30 minutes after the meal.
+
 * *https://www.youtube.com/watch?v=8Ygs2j0v0sU[Don't worry about
 nitrates/nitrites]*. Many meats have nitrates/nitrites added. In a
 perfect world, I would rather not have these in there, of course, since
@@ -369,23 +385,9 @@ vegetables. And the quantity used to preserve meat is not too extreme.
 So I choose not to worry about nitrates/nitrites, and use the energy to
 focus on avoiding things that are far more dangerous.
 
- +
-link:#top[Top] +
-
-'''''
-
-[width="100%",cols="50%,50%",]
-!===
-!image:http://www.qa76.net/images/section_opened_14x14.png[Expand or
-contract section,title="Expand or contract section"] !
-!===
-
 == Suppliments
 
-The main source of vitamins and minerals should be food. But some things
-just need supplementation when it's both hard to get from food and
-useful in supplement form. This section offers advice on what
-supplements are useful.
+The main source of vitamins and minerals should be food. But some things just need supplementation when it's both hard to get from food and useful in supplement form. This section offers advice on what supplements are useful.
 
 * *https://labdoor.com/[Labdoor testing]*. The quality of supplements
 cannot be determined from looking at the bottle or believing the claims
@@ -397,10 +399,10 @@ They are a young company, so making purchases through their site will
 help keep them in business.
 
 * *Potassium*. You need 4,700 mg daily of potassium daily. Do NOT take
-potassium suppliments. Instead, eat seven or more cups of leafy and
+potassium supplements. Instead, eat seven or more cups of leafy and
 cruciferous vegetables daily. See the "eat big salads" discussion above.
 Potassium is one of the most critical micronutrients for your body. But
-the typical potassium suppliment is 100 mg per pill. That just can't
+the typical potassium supplement is 100 mg per pill. That just can't
 work. Like mama said, eat your vegetables!
 
 * *https://www.youtube.com/watch?v=1ujevUNrlSM[Magnesium]*. Take
@@ -409,8 +411,8 @@ nutrients that really need to come from the diet, such as potassium,
 magnesium can be acquired through supplements. The biggest observable
 benefit is better sleep. It can also help with headaches, restless leg
 syndrome, regularity, and a number of other things. Study the topic
-carefully--there are several types of magnesium suppliments, and which
-one is right for you will vary. When in doubt, use magensium glycinate
+carefully--there are several types of magnesium supplements, and which
+one is right for you will vary. When in doubt, use magnesium glycinate
 as this is one of the more bioavailable forms, and is good for stress
 reduction, which most of us can use. See also:
 https://www.globalhealingcenter.com/natural-health/types-of-magnesium/[Discussion
@@ -419,7 +421,7 @@ https://www.mamanatural.com/best-magnesium-supplement/[Discussion of
 magnesium at Global Healing].
 
 ** *https://labdoor.com/rankings/magnesium[Labdoor rankings for
-magnesium]*. The top rated magnesium suppliments according to Labdoor.
+magnesium]*. The top rated magnesium supplements according to Labdoor.
 Generally favor the glycinate form.
 
 ** *https://www.amazon.com/KAL-Magnesium-Glycinate-Chelated-Servings/dp/B00013YZ1Q[What
@@ -452,20 +454,20 @@ I take]*. Thorne Research. Zinc Picolinate 30 mg. Picolinate is very
 bioavailable. Dosage price was $0.18/30mg in 2021.
 * *https://www.youtube.com/watch?v=0N6wiJ2Oxck[Iodine]*. Take iodine.
 Fish and seafood are full of iodine. Vegetables grown near the coasts,
-which is where we all evolved, is full of iodone. Food grown inland,
-which is where our food come from today, is largely void of iodone. Thus
-we benefit from supplimentation. Iodone is a simply an ion that comes
-from simple molecules, so it works very well as a suppliment. +
+which is where we all evolved, is full of iodine. Food grown inland,
+which is where our food come from today, is largely void of iodine. Thus
+we benefit from supplementation. Iodine is a simply an ion that comes
+from simple molecules, so it works very well as a supplement. +
  +
 ** *https://smile.amazon.com/J-CROWS%C2%AE-Lugols-Solution-Iodine-2/dp/B001AEFM9Y[What
 I take]*. J. Crow's. Potassium Iodide. Just one drop per day.
 * *Vitamin C*. You need 100 mg of vitamin C daily. Do NOT take vitamin C
-suppliments. Vitamin C is a wide spectrum of molecules, and manufactured
+supplements. Vitamin C is a wide spectrum of molecules, and manufactured
 vitamin C need only have one of these to claim to be vitamin C. Food
 sources have full-spectrum vitamin C, which is what the body evolved to
 use.
 * *Calcium*. You need 1,000 mg of calcium daily. Try to avoid using a
-suppliment. Best food sources are: 350 mg in one 3.75 ounce can of
+supplement. Best food sources are: 350 mg in one 3.75 ounce can of
 sardines. 300 mg in once 8 ounce glass of milk. 200 mg in one ounce of
 harder cheeses such as cheddar or gouda. 200 mg in one 6 ounce cup of
 yogurt. 100 mg in one cup chopped kale. 25 mg per egg. Don't count the
@@ -474,45 +476,37 @@ cancels it out. Liquid dairy should be avoided for reasons discussed
 elsewhere, which unfortunately largely cancels out milk and yogurt,
 which are two of the best sources of calcium.
 
- +
-link:#top[Top] +
+== Favorite Recipes
 
-'''''
-
-[width="100%",cols="50%,50%",]
-!===
-!image:http://www.qa76.net/images/section_opened_14x14.png[Expand or
-contract section,title="Expand or contract section"] !
-!===
-
-[[favorite_recipes_div]]
-A key part of healthy eating is having foods you can enjoy. Another key
-part is ensuring they are fairly easy to cook. This section has some of
-my favorite recipes that achieve both these goals.
+A key part of healthy eating is having foods you can enjoy. Another key part is ensuring they are fairly easy to cook. This section has some of my favorite recipes that achieve both these goals.
 
 * *Key Ingredients*. These are they key ingredients for ketogenic
 cooking. Mix and match your own from these, or use them as shown in the
-recipes below. +
- +
+recipes below.
+
 ** *https://smile.amazon.com/Primal-Kitchen-Vinaigrette-Dressing-Marinade/dp/B01NGWIE9Z[Avacado
 salad dressings]*. The secret to mastering vegetables is to not just
 classify it as "having salad". Instead, start by picking a dressing, and
 build a whole salad around it. The best dressings I've found is avacado
 dressings from this brand. Use these, then dump on olive oil and apple
 cider vinegar, and your salads will sprint to life.
+
 ** *Bacon*. Just eat a lot of bacon! But also use it as an ingredient to
 enhance just about anything. Adds great flavor to everything from salads
 to burgers. Mixes well with cheese or vegetable based cooking for added
 flavor. Use the bacon grease! Don't dare throw that out! Add the grease
 to whatever you're adding bacon too. Or use the grease to cook other
 meals to add flavor.
+
 ** *Bone broth*. Collagen is important for joints, and also is good for
 your skin. But it is hard to get in the diet. One of the best sources is
 bone broth. Not just regular broth! Drink it with lots of butter and
 salt. Or use it in many meat-based meals.
+
 ** *Butter*. Use grass fed to get more Omega-3. Cook with lots of it.
 Slather it on for no apparent reason. Butter is one of the best sources
 of healthy fat.
+
 ** *Cheese*. Add cheese to just about anything you think is appropriate.
 Or eat it plain. The harder the cheese the better. Liquid dairy should
 be avoided due to its high sugar content and bovine growth hormone, but
@@ -520,34 +514,40 @@ both of these are eliminated when using cheese. Keep several types of
 shredded cheese in the refrigerator and just throw it on anything where
 it fits. Cooked leafy and cruciferous vegetables become amazing with
 butter, salt, and various cheeses.
-** *Cream cheese*. Among the cheeses, cream chese get special note. It
+
+** *Cream cheese*. Among the cheeses, cream cheese get special note. It
 can be easily mixed with other things that infuse their flavor into the
-cream cheese. Bacon, avacado, strawberries, and anything with a distinct
+cream cheese. Bacon, avocado, strawberries, and anything with a distinct
 flavor is easily mixed into cream cheese and their flavor will permeate
 and magnify.
+
 ** *Heavy whipping cream*. Heavy whipping cream is pure fat. And it
-makes just about anything tatses...well, creamy. Make coffee with heavy
+makes just about anything tastes...well, creamy. Make coffee with heavy
 cream and you'll never want coffee with milk again. Throw cream into
 boring chicken recipes to make them exciting. Mix with cacao for a great
 chocolate experience. Be sure to get organic to avoid carrageenan, which
 is often added to heavy creams.
+
 ** *https://www.youtube.com/watch?v=yE1kiaT2CBU[Lard]*. Let go of your
 biases! It sounds horrible, but actually, lard is a wonderful cooking
 ingredient. It is also the key to healthy frying--yes, fried food can be
 good! Fried food has a bad name due to trans fats and vegetable oils.
-But you absolutley can do ketogenic frying as long as you has a fat with
+But you absolutely can do ketogenic frying as long as you has a fat with
 a very high smoke point. Cook with lard, and fry with lard for great
 taste.
+
 ** *Salt*. As noted above, salt is your friend. Use lots of it.
 Particularly with otherwise boring things that are brought to life with
 salt. Bone broth, for example, is rather gross--until you load it up
 with salt! Use sea salt, not table salt.
-** *https://sweetleaf.com/[Stevia]*. Stevia is a natural sweetener. But
+*
+* *https://sweetleaf.com/[Stevia]*. Stevia is a natural sweetener. But
 be careful! Some brands mix it with things like cane sugar, dextrose, or
 maltodextrin--which defeats the purpose. Use stevia pervasively. I have
 found it is more sweet than sugar, though it is a bit different. It may
 take some getting used to, but not much. It's an amazing alternative to
 sugar, with no downsides.
+
 ** *https://www.amazon.com/Morning-Pep-Xylitol-Friendly-Sweetener/dp/B00PUSODZ0[Xylitol]*.
 Stevia has zero glycemic load and zero glycemic index. By far, use
 stevia if you can--but it has an aftertaste. Xylitol, however is much
@@ -559,6 +559,7 @@ the zero/zero score of stevia. Use xylitol when you need something much
 better than sugar, but still sugar-like. Be sure to use birch based
 xylitol as it has the lowest glycemic index of the various xylitol
 types, though it is more expensive than other xylitol types.
+
 * *http://www.qa76.net/download?file=health/Almond%20Flaxseed%20Bread.doc[Almond
 Flaxseed Bread]*. BREAD!!! Yes, I said it--bread! But wait, didn't we
 give up bread for all this? Yes. Reset you expectations to zero right
@@ -568,76 +569,64 @@ you think you're never going to have bread, and you try this
 one...you'll be amazed! You make it in the microwave in under five
 minutes. It's fresh baked bread at just two carbs for over 300 calories
 of protein and fat. It's amazing. Even my kids loved it.
+
 * *http://www.qa76.net/download?file=health/Butter%20Bone%20Broth.doc[Butter
 Bone Broth]*. The bone broth provides much needed collagen. The butter
 gives a long fat burn. Throw in some bacon bits for even more flavor.
 Salt to an extreme. Almost a meal in itself.
+
 * *http://www.qa76.net//download?file=health/Pecans%20Candied.doc[Candied
 Pecans]*. Pecans are the best nut on keto due to their high fat and low
 carb contents. Then you coat them in natural sweetener. Even my fussy
 five-year-old loved them.
+
 * *http://www.qa76.net//download?file=health/Cheesecake.doc[Cheesecake]*.
 The coconut oil comes through a bit more in this than the healthy
 substitutes do in other recipes. But the satiation of coconut oil make
 for a much more satisfying experience overall. Add blueberries or
 strawberries for a fruity experience.
+
 * *http://www.qa76.net/download?file=health/Chocolate%20Brittle.doc[Chocolate
 Brittle]*. Coconut oil makes the perfect transport for cocoa. You'll
 want to eat this like a kid with Halloween candy. But you can't because
 the satiation signal will hit your brain so hard.
+
 * *Herbal Tea*. Ok, not really a recipe. But it's great to keep lots of
 these around. Be sure to use ones with no carbs. Try not to sweeten too
 much. Even natural sweeteners can cause an small insulin reponse. Enjoy
 the flavors as nature intended.
+
 * *http://www.qa76.net/download?file=health/Herbal%20Iced%20Tea.doc[Herbal
 Iced Tea]*. Many herbal teas actually make good iced teas. This is
 particularly true for the fruity ones. Iced tends to need more
 sweetener. So I tend to sweeten them much more than hot herbal tea, but
 only consume them shortly after meals when insulin is high anyway.
+
 * *http://www.qa76.net/download?file=health/Ogres%20Delight.doc[Ogre's
 Delight]*. Ogre's are green and and mean, just like this tasty treat
 that is green from the avacado and mean from the combination of
 jalepenos, horseradish, and onion powder. But under it all is lots of
 smooth cream cheese--because "ogres have layers".
+
 * *http://www.qa76.net/download?file=health/Peppermint%20Mocha.doc[Peppermint
 Mocha]*. Start with coffee. Add cocoa, heavy whipping cream, natural
 sweetener, and peppermint oil. Makes the perfect drink on a cold day
 during the holiday season.
+
 * *http://www.qa76.net//download?file=health/Pumpkin%20Pie.doc[Pumpkin
 Pie]*. The pumpkin pie experience derives mostly from the pumpkin and
 the spices.
 
- +
-link:#top[Top] +
-
-'''''
-
- +
- +
 *Page in progress.* From this point, this page is a work in progress as
 of January 2019, but the core of the program is definitely here. As I
 add new content, I'll mark it with a "New" indicator and the month so
 you know what has changed when you visit across time. If you see a
 particular item listed but not linked or explained, but it is important
 to you, let me know and I'll make it a priority! +
- +
- +
 
-[width="100%",cols="50%,50%",]
-!===
-!image:http://www.qa76.net/images/section_opened_14x14.png[Expand or
-contract section,title="Expand or contract section"] !
-!===
+== Exercise
 
-[[exercise_div]]
-Diet is much more important than exercise. If you eat right but don't
-exercise, you're health can still improve greatly. If you exercise but
-don't eat right, you will simply undermine all the exercise. It is quite
-possible to have a strong base of muscles completely covered by fat. But
-if you eat right and exercise right, the impact multiplies. Just getting
-your body in motion is the main win, so don't over-think it. Just go!
-But if you're looking for ways to maximize your exercise time, the tips
-here can help.
+Diet is much more important than exercise. If you eat right but don't exercise, you're health can still improve greatly. If you exercise but don't eat right, you will simply undermine all the exercise. It is quite possible to have a strong base of muscles completely covered by fat. But if you eat right and exercise right, the impact multiplies. Just getting your body in motion is the main win, so don't over-think it. Just go! But if you're looking for ways to maximize your exercise time, the tips here can help.
 
 * *https://www.youtube.com/watch?v=rSiS9qkJUU0[Check your heart attack
 risk]*. When I started working out heavily after years of not working
