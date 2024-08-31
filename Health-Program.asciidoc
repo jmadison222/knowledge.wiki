@@ -16,7 +16,7 @@ done all at once. I spent many weeks easying into these changes--I was still eat
 
 ++++
 <p align="center">
-  <img src="https://github.com/jmadison222/knowledge/blob/main/images/health/health%20pie%20chart.png">
+  <img src="https://github.com/jmadison222/knowledge/blob/main/images/health/health-pie-chart.png">
 </p>
 ++++
 
