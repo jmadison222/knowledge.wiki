@@ -200,6 +200,8 @@ that are much more powerful than counting calories.
 
         image:https://github.com/jmadison222/knowledge/blob/main/images/health/sugar%20names.png[Sugar Names]
         image:../blob/images/health/sugar%20names.png[Sugar Names]
+        image:../../blob/images/health/sugar%20names.png[Sugar Names]
+        image:../../../blob/images/health/sugar%20names.png[Sugar Names]
 
 * *https://www.youtube.com/watch?v=Jtn2Zebdyk4[Eat big salads]*. You
 MUST eat salad, and a lot of it. The main reason to eat salad is that
