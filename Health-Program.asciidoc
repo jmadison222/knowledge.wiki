@@ -198,8 +198,15 @@ that are much more powerful than counting calories.
 
 * *https://www.youtube.com/watch?v=f_4Q9Iv7_Ao[Eliminate sugar]*. Sugar has a high glycemic index and is about half fructose, which is completely worthless to the body and just overloads the liver. If you must have something fun, you can have lots of fats and salt on this program, and even regular simple carbs that are not full of fructose are better. But actual sugars, and particularly high fructose sugars, need to be severely limited. See also: link:https://www.youtube.com/watch?v=qQQ2nwXIqzs[Dr. Berry Keto Jump Start].  Be sure to watch out for sugar in all its forms:
 
-        image:https://github.com/jmadison222/knowledge/blob/main/images/health/sugar%20names.png[Sugar Names]
+        image:/knowledge/blob/main/images/health/sugar%20names.png[Sugar Names]
+        image:knowledge/blob/main/images/health/sugar%20names.png[Sugar Names]
+        image:/blob/main/images/health/sugar%20names.png[Sugar Names]
+        image:blob/main/images/health/sugar%20names.png[Sugar Names]
+        image:/main/images/health/sugar%20names.png[Sugar Names]
+        image:main/images/health/sugar%20names.png[Sugar Names]
+        image:/images/health/sugar%20names.png[Sugar Names]
         image:images/health/sugar%20names.png[Sugar Names]
+        image:https://github.com/jmadison222/knowledge/blob/main/images/health/sugar%20names.png[Sugar Names]
 
 * *https://www.youtube.com/watch?v=Jtn2Zebdyk4[Eat big salads]*. You
 MUST eat salad, and a lot of it. The main reason to eat salad is that
