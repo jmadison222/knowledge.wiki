@@ -2,7 +2,7 @@ _by James Madison_
 
 *I lost 50 pounds in 5 months using the techniques listed here.* I had spent 5+ years eating poorly and not exercising. Then a coworker started a weight loss competition at work. I worked hard and did well in the competition, but _far_ more important was what I learned about health and fitness. I had all the signs of insulin resistance, pancreas burnout, liver fattening, and heart attack risk. And I didn't realize how much general fatigue I also had until it was gone. Nor did I realize how sustainable the alternative is. My hope is that others can benefit from what I learned. If you do your own searching, you might find what I found. But I hope that by compiling the best of what I found, you can find what works for you even faster. For more information, please email me at mailto:JamesMadisonAtHome@gmail.com[]
 
-image:https://github.com/user-attachments/assets/cb8fc5ba-5174-4f39-89c7-29c0c9805939[before-and-after-picture]
+        image:https://github.com/jmadison222/knowledge/blob/main/images/health/before-and-after.png[Before and After]
 
 *http://www.qa76.net//download?file=health/Keto%20Checklist.doc[Keto Checklist]*. *Print this document now!* Use it as your checklist as you go. The checklist is the one-page view that consolidates the detailed information below. Use the checklist to know the short version of what to do in order of priority, and the rest of this page as the details that provide a more complete understanding.
 
@@ -179,7 +179,7 @@ fats, and salt! I found it quite easy to give up sugar for butter and
 salt! And there are so many delicious fats that I found it acceptable to
 give up carbs. And if you smother your salad in healthy fats, it can be
 quite good. More compelling is the science behind what these things do
-to the body. It's one thing to hear echos of your mother's voice telling
+to the body. It's one thing to hear echoes of your mother's voice telling
 you not to snack before dinner and eat your vegetables. It's another
 thing to listen to the medical and scientific information and realize
 that some foods you wouldn't suspect are really bad, and that some
