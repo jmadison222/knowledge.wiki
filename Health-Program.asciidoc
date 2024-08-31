@@ -14,7 +14,14 @@ done all at once. I spent many weeks easying into these changes--I was still eat
 
 == Context
 
-image:https://github.com/user-attachments/assets/0b85bd1e-8664-414a-a9aa-d78bff697b25[components-of-success-pie-chart]
+image:https://github.com/jmadison222/knowledge/blob/main/images/health/health%20pie%20chart.png[Health Pie Chart]
+
+
+++++
+<p align="center">
+  <img width="460" height="300" src="https://github.com/jmadison222/knowledge/blob/main/images/health/health%20pie%20chart.png">
+</p>
+++++
 
 There is a perception that losing weight is about will power. With traditional dieting, this is largely true. The full picture seems to be something closer to this:
 
