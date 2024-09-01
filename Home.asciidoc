@@ -1,6 +1,7 @@
-:sectnums:
+:toc-title:
 :toc: macro
 :toclevels: 1
+:sectnums:
 
 | link:Health-Program[Health] 
 | link:Knowledge-Management-in-30-Not-So-Easy-Steps[Knowledge] 
