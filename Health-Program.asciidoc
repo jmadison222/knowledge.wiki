@@ -3,18 +3,12 @@ _by James Madison_
 *I lost 50 pounds in 5 months using the techniques listed here.* I had spent 5+ years eating poorly and not exercising. Then a coworker started a weight loss competition at work. I worked hard and did well in the competition, but _far_ more important was what I learned about health and fitness. I had all the signs of insulin resistance, pancreas burnout, liver fattening, and heart attack risk. And I didn't realize how much general fatigue I also had until it was gone. Nor did I realize how sustainable the alternative is. My hope is that others can benefit from what I learned. If you do your own searching, you might find what I found. But I hope that by compiling the best of what I found, you can find what works for you even faster. For more information, please email me at mailto:JamesMadisonAtHome@gmail.com[]
 
 ++++
-<p align="center">
-  <img src="https://github.com/jmadison222/knowledge/blob/main/images/health/before-and-after.png">
-</p>
+<p align="center"><img src="https://github.com/jmadison222/knowledge/blob/main/images/health/before-and-after.png"></p>
 ++++
 
 *https://github.com/jmadison222/knowledge/raw/main/content/health/Keto%20Checklist.doc[Keto Checklist]*. *Print this document now!* Use it as your checklist as you go. The checklist is the one-page view that consolidates the detailed information below. Use the checklist to know the short version of what to do in order of priority, and the rest of this page as the details that provide a more complete understanding.
 
-*About moderation*. *You don't have to do this all at once!* This page
-contains hundreds of hours of research on my part. Even just to read
-this page thoughtfully will take you quite a few hours. But you do NOT
-have to do all of it, and even the parts you do select do not have to be
-done all at once. I spent many weeks easying into these changes--I was still eating Doritos daily two months in! I have attempted to put in some sense of priority in all this information. For example, the items in the Keto Checklist above are in priority order--if you can just do one, do the first one. If you can just do two, do the second one, and so on. The same goes for the sections on this page. Intermittent fasting appears before low-carb nutrition because fasting is more important. Nutrition appears before exercise because nutrition is more important. And within each section, items are in priority order--work on the early ones more than the later ones. This is NOT an all-or-nothing deal. More is better, but anything is good. If you do nothing but cut out sugar and eat lots of vegetables, for example, that's a win. Celebrate the wins that are appropriate for you. Do your best. Let go of the rest.
+*About moderation*. *You don't have to do this all at once!* This page contains hundreds of hours of research on my part. Even just to read this page thoughtfully will take you quite a few hours. But you do NOT have to do all of it, and even the parts you do select do not have to be done all at once. I spent many weeks easying into these changes--I was still eating Doritos daily two months in! I have attempted to put in some sense of priority in all this information. For example, the items in the Keto Checklist above are in priority order--if you can just do one, do the first one. If you can just do two, do the second one, and so on. The same goes for the sections on this page. Intermittent fasting appears before low-carb nutrition because fasting is more important. Nutrition appears before exercise because nutrition is more important. And within each section, items are in priority order--work on the early ones more than the later ones. This is NOT an all-or-nothing deal. More is better, but anything is good. If you do nothing but cut out sugar and eat lots of vegetables, for example, that's a win. Celebrate the wins that are appropriate for you. Do your best. Let go of the rest.
 
 == Context
 
@@ -38,62 +32,29 @@ There is a perception that losing weight is about will power. With traditional d
 
 I have found the following authors to be my favorites on these topics. They all do videos. I find that videos are much more effective than reading when it comes to learning about health and fitness. While I do link to a number of their videos below, I believe you will also find many good things if you just watch any of the videos they publish, so click around their sites and YouTube channels.
 
-* *https://www.youtube.com/channel/UC3w193M5tYPJqF0Hi-7U-2g[Dr. Eric Berg]*. The gentle advice giver. Picks one targted topic at a time, and slowly walks through it on his white board. I find him useful for detailed advice on specific needs.
+* *https://www.youtube.com/channel/UC3w193M5tYPJqF0Hi-7U-2g[Dr. Eric Berg]*. The gentle advice giver. Picks one targeted topic at a time, and slowly walks through it on his white board. I find him useful for detailed advice on specific needs.
 
-* *https://www.dietdoctor.com/authors/dr-jason-fung-m-d[Dr. Jason Fung]*. The bomb thrower. Very direct with his opinion. Happy to insult anyone who disagrees. Willing to scare you. But he's a medical professional whose whole career is about dealing with obesity, diabeties, and kidney issues. I find him useful for the big-picture review of how the body works and why.
+* *https://www.dietdoctor.com/authors/dr-jason-fung-m-d[Dr. Jason Fung]*. The bomb thrower. Very direct with his opinion. Happy to insult anyone who disagrees. Willing to scare you. But he's a medical professional whose whole career is about dealing with obesity, diabetes, and kidney issues. I find him useful for the big-picture review of how the body works and why.
 
-* *https://www.youtube.com/user/TheTdelauer[Thomas DeLauer]*. The
-scientific jock. Focuses on applying the science of diet and exercise to
-athletic performance. He's neither a doctor nor a scientist, but is very
-factual in his analysis. I find him useful for practical and targeted
-application of the science.
+* *https://www.youtube.com/user/TheTdelauer[Thomas DeLauer]*. The scientific jock. Focuses on applying the science of diet and exercise to athletic performance. He's neither a doctor nor a scientist, but is very factual in his analysis. I find him useful for practical and targeted application of the science.
 
-* *https://www.youtube.com/channel/UCe0TLA0EsQbE-MjuHXevj2A[Jeff
-Cavaliere]*. The manly-man jock. A physical therapist who works with
-professional athletes. He provides a very practical view of how to
-exercise. He considers the risk inherent in exercise, which I appreciate
-as someone hovering around the age of 50. He also focuses on diversity
-of exercise and balance among the areas of the body, which I'm a big
-believer in. I find him useful for adding lots of safe and diverse
-exercises to my routine and understanding the specific value of each
-exercise.
+* *https://www.youtube.com/channel/UCe0TLA0EsQbE-MjuHXevj2A[Jeff Cavaliere]*. The manly-man jock. A physical therapist who works with professional athletes. He provides a very practical view of how to exercise. He considers the risk inherent in exercise, which I appreciate as someone hovering around the age of 50. He also focuses on diversity of exercise and balance among the areas of the body, which I'm a big believer in. I find him useful for adding lots of safe and diverse exercises to my routine and understanding the specific value of each exercise.
 
 == Intermittent Fasting
 
-Stop eating _so often_. That's not to say _so much_, but _so often_, If
-you keep hitting your body with food, it can't properly rest and
-recover. The up-side is that when you eat, you can eat heartily, thus
-you won't always be hungry. This is part of what makes this program
-sustainable over time versus traditional caloric restriction diets.
+Stop eating _so often_. That's not to say _so much_, but _so often_, If you keep hitting your body with food, it can't properly rest and recover. The up-side is that when you eat, you can eat heartily, thus you won't always be hungry. This is part of what makes this program sustainable over time versus traditional caloric restriction diets.
 
-* *https://www.youtube.com/watch?v=v9Aw0P7GjHE[Overview with Dr. Fung]*.
-A conversational overview of how fasting works. He is obviously
-incorporating a great deal of science, but puts it in simple terms. This
-is a good place to start as it gives a coherent top-level view. It's a
-bit long, but if you watch it at 1.5 or 2.0 times speed, you can get
-through it much faster.
+* *https://www.youtube.com/watch?v=v9Aw0P7GjHE[Overview with Dr. Fung]*. A conversational overview of how fasting works. He is obviously incorporating a great deal of science, but puts it in simple terms. This is a good place to start as it gives a coherent top-level view. It's a bit long, but if you watch it at 1.5 or 2.0 times speed, you can get through it much faster.
 
-* *https://www.youtube.com/watch?v=AnyFVWwzgJI[Overview with Dr. Berg]*.
-A detailed analysis of the mechanics of moving into and being in the
-intermittent fasting process. Where Dr. Fung is more the high-level
-flow, Dr. Berg is more the concrete action plan.
+* *https://www.youtube.com/watch?v=AnyFVWwzgJI[Overview with Dr. Berg]*. A detailed analysis of the mechanics of moving into and being in the intermittent fasting process. Where Dr. Fung is more the high-level flow, Dr. Berg is more the concrete action plan.
 
-* *https://www.youtube.com/watch?v=k61PqPrUCTQ[Overview with Thomas
-DeLauer]*. The two doctors above are focused on health, where looking
-good is a side effect. DeLauer is focused more on fat loss and body
-building, where intermittent fasting is a means to an end. Despite
-having more of a jock view, DeLauer still references science often, lest
-he be accused of issuing bro-advice.
+* *https://www.youtube.com/watch?v=k61PqPrUCTQ[Overview with Thomas DeLauer]*. The two doctors above are focused on health, where looking
+good is a side effect. DeLauer is focused more on fat loss and body building, where intermittent fasting is a means to an end. Despite
+having more of a jock view, DeLauer still references science often, lest he be accused of issuing bro-advice.
 
-* *Let your body feed itself*. As you listen to the various videos,
-listen for the following theme. Hunger is not a signal _to eat_. Rather,
-hunger is a signal that your body _needs energy_. As your body becomes
-adapted to fasting windows and to using fat as energy, don't react to
-hunger by eating. Instead, give your body 20 to 30 minutes to find
-energy from within your existing fat stores. If the hunger gets worse,
-then consider eating. But often, you might find it goes away, and that's
-because when you didn't feed it, your body moved on to using your stored
-fat instead. Even better than just waiting, try this next technique:
+* *Let your body feed itself*. As you listen to the various videos, listen for the following theme. Hunger is not a signal _to eat_. Rather, hunger is a signal that your body _needs energy_. As your body becomes adapted to fasting windows and to using fat as energy, don't react to hunger by eating. Instead, give your body 20 to 30 minutes to find energy from within your existing fat stores. If the hunger gets worse, then consider eating. But often, you might find it goes away, and that's because when you didn't feed it, your body moved on to using your stored fat instead. Even better than just waiting, try this next technique:
+
+// DONE TO HERE
 
 * *Exercise through hunger*. As you listen to the various videos,
 observe the references to our evolutionary past and the implications it
@@ -206,7 +167,9 @@ that are much more powerful than counting calories.
 
 * *https://www.youtube.com/watch?v=f_4Q9Iv7_Ao[Eliminate sugar]*. Sugar has a high glycemic index and is about half fructose, which is completely worthless to the body and just overloads the liver. If you must have something fun, you can have lots of fats and salt on this program, and even regular simple carbs that are not full of fructose are better. But actual sugars, and particularly high fructose sugars, need to be severely limited. See also: link:https://www.youtube.com/watch?v=qQQ2nwXIqzs[Dr. Berry Keto Jump Start].  Be sure to watch out for sugar in all its forms:
 
-        image:https://github.com/jmadison222/knowledge/blob/main/images/health/sugar%20names.png[Sugar Names]
+++++
+<p align="center"><img src="https://github.com/jmadison222/knowledge/blob/main/images/health/sugar%20names.png"></p>
+++++
 
 * *https://www.youtube.com/watch?v=Jtn2Zebdyk4[Eat big salads]*. You
 MUST eat salad, and a lot of it. The main reason to eat salad is that
