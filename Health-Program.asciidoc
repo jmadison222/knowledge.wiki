@@ -169,10 +169,10 @@ your particular needs if you do use them. What works for one person
 doesn't necessarily work for others. But whatever you do, have a
 detailed plan and work it through.
 
-** *http://www.qa76.net/download?file=health/Healthy%20Behaviors.xlsx[Healthy
+** *https://github.com/jmadison222/knowledge/raw/main/content/health/Healthy%20Behaviors.xlsx[Healthy
 Behaviors spreadsheet]*. A daily checklist of the behaviors to meet your
 goals of being healthy.
-** *http://www.qa76.net/download?file=health/Exercise%20Tracking.xlsx[Exercise
+** *https://github.com/jmadison222/knowledge/raw/main/content/health/Exercise%20Tracking.xlsx[Exercise
 Tracking spreadsheet]*. A daily checklist of exercises to choose from to
 meet your goals of being fit. Be sure to diversify. The checklist has
 over two dozen exercises. You should only do a few in any given session
@@ -568,7 +568,7 @@ better than sugar, but still sugar-like. Be sure to use birch based
 xylitol as it has the lowest glycemic index of the various xylitol
 types, though it is more expensive than other xylitol types.
 
-* *http://www.qa76.net/download?file=health/Almond%20Flaxseed%20Bread.doc[Almond
+* *https://github.com/jmadison222/knowledge/raw/main/content/health/Almond%20Flaxseed%20Bread.doc[Almond
 Flaxseed Bread]*. BREAD!!! Yes, I said it--bread! But wait, didn't we
 give up bread for all this? Yes. Reset you expectations to zero right
 now--assume that bread is forever off limits. Because if you compare
@@ -578,23 +578,23 @@ one...you'll be amazed! You make it in the microwave in under five
 minutes. It's fresh baked bread at just two carbs for over 300 calories
 of protein and fat. It's amazing. Even my kids loved it.
 
-* *http://www.qa76.net/download?file=health/Butter%20Bone%20Broth.doc[Butter
+* *https://github.com/jmadison222/knowledge/raw/main/content/health/Butter%20Bone%20Broth.doc[Butter
 Bone Broth]*. The bone broth provides much needed collagen. The butter
 gives a long fat burn. Throw in some bacon bits for even more flavor.
 Salt to an extreme. Almost a meal in itself.
 
-* *http://www.qa76.net//download?file=health/Pecans%20Candied.doc[Candied
+* *https://github.com/jmadison222/knowledge/raw/main/content/health/Pecans%20Candied.doc[Candied
 Pecans]*. Pecans are the best nut on keto due to their high fat and low
 carb contents. Then you coat them in natural sweetener. Even my fussy
 five-year-old loved them.
 
-* *http://www.qa76.net//download?file=health/Cheesecake.doc[Cheesecake]*.
+* *https://github.com/jmadison222/knowledge/raw/main/content/health/Cheesecake.doc[Cheesecake]*.
 The coconut oil comes through a bit more in this than the healthy
 substitutes do in other recipes. But the satiation of coconut oil make
 for a much more satisfying experience overall. Add blueberries or
 strawberries for a fruity experience.
 
-* *http://www.qa76.net/download?file=health/Chocolate%20Brittle.doc[Chocolate
+* *https://github.com/jmadison222/knowledge/raw/main/content/health/Chocolate%20Brittle.doc[Chocolate
 Brittle]*. Coconut oil makes the perfect transport for cocoa. You'll
 want to eat this like a kid with Halloween candy. But you can't because
 the satiation signal will hit your brain so hard.
@@ -604,24 +604,24 @@ these around. Be sure to use ones with no carbs. Try not to sweeten too
 much. Even natural sweeteners can cause an small insulin reponse. Enjoy
 the flavors as nature intended.
 
-* *http://www.qa76.net/download?file=health/Herbal%20Iced%20Tea.doc[Herbal
+* *https://github.com/jmadison222/knowledge/raw/main/content/health/Herbal%20Iced%20Tea.doc[Herbal
 Iced Tea]*. Many herbal teas actually make good iced teas. This is
 particularly true for the fruity ones. Iced tends to need more
 sweetener. So I tend to sweeten them much more than hot herbal tea, but
 only consume them shortly after meals when insulin is high anyway.
 
-* *http://www.qa76.net/download?file=health/Ogres%20Delight.doc[Ogre's
+* *https://github.com/jmadison222/knowledge/raw/main/content/health/Ogres%20Delight.doc[Ogre's
 Delight]*. Ogre's are green and and mean, just like this tasty treat
 that is green from the avacado and mean from the combination of
 jalepenos, horseradish, and onion powder. But under it all is lots of
 smooth cream cheese--because "ogres have layers".
 
-* *http://www.qa76.net/download?file=health/Peppermint%20Mocha.doc[Peppermint
+* *https://github.com/jmadison222/knowledge/raw/main/content/health/Peppermint%20Mocha.doc[Peppermint
 Mocha]*. Start with coffee. Add cocoa, heavy whipping cream, natural
 sweetener, and peppermint oil. Makes the perfect drink on a cold day
 during the holiday season.
 
-* *http://www.qa76.net//download?file=health/Pumpkin%20Pie.doc[Pumpkin
+* *https://github.com/jmadison222/knowledge/raw/main/content/health/Pumpkin%20Pie.doc[Pumpkin
 Pie]*. The pumpkin pie experience derives mostly from the pumpkin and
 the spices.
 
