@@ -56,77 +56,23 @@ having more of a jock view, DeLauer still references science often, lest he be a
 
 * *Exercise through hunger*. As you listen to the various videos, observe the references to our evolutionary past and the implications it has for how to be healthy today. I'll reference this notion several more times below, but the key one here is this. When our ancestors got hunger signals from their bodies, what did they do? Make a quick run to the refrigerator and be back before the commercial break was over? No! For millions of years, being hungry meant foraging through the wilderness for hours in search of food, then chasing that food and beating on that food to kill it. That is, for millions of years, the signal from the brain that you're hungry was met with exercise. You can emulate that behavior today. If you get hungry, exercise. I actually made this a planned habit. On the days where I would stop eating early, I knew I would probably be hungry before bedtime. So half way between my early dinner and bedtime, I would plan exercise. For me, a three-mile, moderate-pace bike ride was perfect. I would go for the ride a bit hungry, but come back fine for the next two hours or so--enough to get to bed. If you get hungry in your fasting windows, exercise instead of eating. And even make it part of your exercise planning.
 
-// DONE TO HERE
-
 * *https://www.youtube.com/watch?v=1_q8WqiK1AQ[Don't worry about muscle loss]*. Many people worry that intermittent fasting will cause muscle loss. Dr. Berg asserts that the body won't even consider muscle as a fuel source until you've been fasting for four days. He even argues that the production of growth hormone that comes with fasting will help build muscle. Dr. Fung argues that even if the body does need to convert protein to carbs, there are many other sources of protein in the body that it will use before using muscle. DeLauer does say in one if his videos there may be some slight muscle loss as the body gets into a fat-adapted state, but this is minimal, and well worth the transition to fat adaptation. See also: https://www.youtube.com/watch?v=ovESvZSue6o[Dr. Berg on not losing muscle with IF]. See also: https://www.youtube.com/watch?v=a0qc8YHxIn0[DeLauer on not losing muscle with IF].
 
 * *https://www.youtube.com/watch?v=9BV7InDUBNE[You may actually gain muscle faster]*. I'm not talking about large-scale body building, though it may work for that too https://www.youtube.com/watch?v=2m3g0JBdtgE[(link)]. But for the average person just working to stay in good shape, indications are that muscle growth may be better with intermittent fasting than under normal conditions. See also: https://www.youtube.com/watch?v=YCGQp-ApeCc[(link)].
 
-* *Start slowly and work up*. The standard process is 16 hours of
-fasting and 8 hours of feasting. Don't try to start with 16 hours unless
-you're already in good shape. I started with 12 hours by eating dinner
-before 7 p.m. and not eating breakfast until after 7 a.m. And don't
-attempt aggressive carb reduction at the same time. I was still having
-toast with breakfast and rice dinner as I eased into it. Then I worked
-up from there. I move breakfast closer and closer to just before the
-usual 9 a.m. meeting. I moved dinner back closer to 6 p.m. on week
-nights, and 5 p.m. on weekends. When I'm working toward a hard goal,
-I'll buy two salads at lunch and eat one for dinner before 4 p.m. That
-means I'm just drinking water at the family dinner, which is a sacrifice
-I'm not willing to make long term, so I don't do it often, and those are
-the tradeoffs we all have to consider. After about two months I was
-easily able to hit 16 hours, and even 20 hours without too much effort.
-I even found some days I just did two meals because that was all I
-needed and it fit the schedule nicely, and it wasn't a problem at all.
-As with so many things that adjust the body, start slowly and work up.
+* *Start slowly and work up*. The standard process is 16 hours of fasting and 8 hours of feasting. Don't try to start with 16 hours unless you're already in good shape. I started with 12 hours by eating dinner before 7 p.m. and not eating breakfast until after 7 a.m. And don't attempt aggressive carb reduction at the same time. I was still having toast with breakfast and rice dinner as I eased into it. Then I worked up from there. I move breakfast closer and closer to just before the usual 9 a.m. meeting. I moved dinner back closer to 6 p.m. on week nights, and 5 p.m. on weekends. When I'm working toward a hard goal, I'll buy two salads at lunch and eat one for dinner before 4 p.m. That means I'm just drinking water at the family dinner, which is a sacrifice I'm not willing to make long term, so I don't do it often, and those are the tradeoffs we all have to consider. After about two months I was easily able to hit 16 hours, and even 20 hours without too much effort. I even found some days I just did two meals because that was all I needed and it fit the schedule nicely, and it wasn't a problem at all. As with so many things that adjust the body, start slowly and work up.
 
-* *Have a written eating and exercise plan*. Research indicates those
-with goals accomplish more than those without goals. It further
-indicates that those who write their goals down accomplish more than
-those who don't write them down. And that does not just mean lofty,
-long-term objectives, but goals day-by-day and hour-by-hour as well. I
-had a method of tracking both my overall health-related behaviors, as
-well as a method more focused on exercise. These are here. They are not
-self-explanatory, but should make some sense when you read through them.
-Take them if they work for you. Ignore them if they don't. Adapt them to
-your particular needs if you do use them. What works for one person
-doesn't necessarily work for others. But whatever you do, have a
-detailed plan and work it through.
+* *Have a written eating and exercise plan*. Research indicates those with goals accomplish more than those without goals. It further indicates that those who write their goals down accomplish more than those who don't write them down. And that does not just mean lofty, long-term objectives, but goals day-by-day and hour-by-hour as well. I had a method of tracking both my overall health-related behaviors, as well as a method more focused on exercise. These are here. They are not self-explanatory, but should make some sense when you read through them. Take them if they work for you. Ignore them if they don't. Adapt them to your particular needs if you do use them. What works for one person doesn't necessarily work for others. But whatever you do, have a detailed plan and work it through.
 
-** *https://github.com/jmadison222/knowledge/raw/main/content/health/Healthy%20Behaviors.xlsx[Healthy
-Behaviors spreadsheet]*. A daily checklist of the behaviors to meet your
-goals of being healthy.
-** *https://github.com/jmadison222/knowledge/raw/main/content/health/Exercise%20Tracking.xlsx[Exercise
-Tracking spreadsheet]*. A daily checklist of exercises to choose from to
-meet your goals of being fit. Be sure to diversify. The checklist has
-over two dozen exercises. You should only do a few in any given session
-and push them to exhaustion. This means that across sessions, you won't
-be working the same muscle groups in the same way.
+** *https://github.com/jmadison222/knowledge/raw/main/content/health/Healthy%20Behaviors.xlsx[Healthy Behaviors spreadsheet]*. A daily checklist of the behaviors to meet your goals of being healthy.
+
+** *https://github.com/jmadison222/knowledge/raw/main/content/health/Exercise%20Tracking.xlsx[Exercise Tracking spreadsheet]*. A daily checklist of exercises to choose from to meet your goals of being fit. Be sure to diversify. The checklist has over two dozen exercises. You should only do a few in any given session and push them to exhaustion. This means that across sessions, you won't be working the same muscle groups in the same way.
 
 == Low-Carb Nutrition
 
-The obvious items that everyone knows are here--less sugar, fewer carbs,
-more salad. The less obvious items are what you can add--lots of butter,
-fats, and salt! I found it quite easy to give up sugar for butter and
-salt! And there are so many delicious fats that I found it acceptable to
-give up carbs. And if you smother your salad in healthy fats, it can be
-quite good. More compelling is the science behind what these things do
-to the body. It's one thing to hear echoes of your mother's voice telling
-you not to snack before dinner and eat your vegetables. It's another
-thing to listen to the medical and scientific information and realize
-that some foods you wouldn't suspect are really bad, and that some
-things you've been avoiding are really good.
+The obvious items that everyone knows are here--less sugar, fewer carbs, more salad. The less obvious items are what you can add--lots of butter, fats, and salt! I found it quite easy to give up sugar for butter and salt! And there are so many delicious fats that I found it acceptable to give up carbs. And if you smother your salad in healthy fats, it can be quite good. More compelling is the science behind what these things do to the body. It's one thing to hear echoes of your mother's voice telling you not to snack before dinner and eat your vegetables. It's another thing to listen to the medical and scientific information and realize that some foods you wouldn't suspect are really bad, and that some things you've been avoiding are really good.
 
-* *https://www.youtube.com/watch?v=5F5o0a4p_3U[Forget calories]*. The
-current focus of our society on calories is just misguided. If you count
-calories, worry about calories, or think that calorie management is how
-you lose weight or stay healthy, you're already on the wrong track.
-Instead, we must focus on categories of food, types of macronutrients,
-macronutrient ratios, and micronutrient content. But to do that, start
-by letting go of your beliefs about calories. Consider this discussion
-with Dr. Fung that gives you the detailed behavior of the body that
-relates to calories. Having let go of calories, take the actions here
-that are much more powerful than counting calories.
+* *https://www.youtube.com/watch?v=5F5o0a4p_3U[Forget calories]*. The current focus of our society on calories is just misguided. If you count calories, worry about calories, or think that calorie management is how you lose weight or stay healthy, you're already on the wrong track. Instead, we must focus on categories of food, types of macronutrients, macronutrient ratios, and micronutrient content. But to do that, start by letting go of your beliefs about calories. Consider this discussion with Dr. Fung that gives you the detailed behavior of the body that relates to calories. Having let go of calories, take the actions here that are much more powerful than counting calories.
 
 * *https://www.youtube.com/watch?v=f_4Q9Iv7_Ao[Eliminate sugar]*. Sugar has a high glycemic index and is about half fructose, which is completely worthless to the body and just overloads the liver. If you must have something fun, you can have lots of fats and salt on this program, and even regular simple carbs that are not full of fructose are better. But actual sugars, and particularly high fructose sugars, need to be severely limited. See also: link:https://www.youtube.com/watch?v=qQQ2nwXIqzs[Dr. Berry Keto Jump Start].  Be sure to watch out for sugar in all its forms:
 
@@ -134,23 +80,9 @@ that are much more powerful than counting calories.
 <p align="center"><img src="https://github.com/jmadison222/knowledge/blob/main/images/health/sugar%20names.png"></p>
 ++++
 
-* *https://www.youtube.com/watch?v=Jtn2Zebdyk4[Eat big salads]*. You
-MUST eat salad, and a lot of it. The main reason to eat salad is that
-your body needs a large amount of potassium every day. It needs other
-nutrients too, but if you just focus on potassium and get enough through
-vegetables, you'll get enough of everything else, except possibly
-magnesium, which is discussed below. Please
-https://www.youtube.com/watch?v=q2vPQYP0dpI[watch this video] to
-understand the value of potassium. The most critical thing to note is
-that it is NOT enough to just take in protein and fat on a low-carb
-diet. You're body needs the nutrients that come from vegetables. And not
-the "fun" vegetables either. Not things like corn, peas, and carrots,
-which are full of carbs. And not the beans at the salad bar--which are
-beans and not actually vegetables. But the hard-core stuff like spinach,
-kale, radishes, mushrooms and so on. You must east a huge salad every
-day. Don't worry, the great escape here is that good fats are highly
-encouraged, and you can make great dressings with fats. See below for
-dressing tips.
+DONE TO HERE - I'm in the middle of moving this site to the location you're reading.  Bear with any mess that follows.
+
+* *https://www.youtube.com/watch?v=Jtn2Zebdyk4[Eat big salads]*. You MUST eat salad, and a lot of it. The main reason to eat salad is that your body needs a large amount of potassium every day. It needs other nutrients too, but if you just focus on potassium and get enough through vegetables, you'll get enough of everything else, except possibly magnesium, which is discussed below. Please https://www.youtube.com/watch?v=q2vPQYP0dpI[watch this video] to understand the value of potassium. The most critical thing to note is that it is NOT enough to just take in protein and fat on a low-carb diet. You're body needs the nutrients that come from vegetables. And not the "fun" vegetables either. Not things like corn, peas, and carrots, which are full of carbs. And not the beans at the salad bar--which are beans and not actually vegetables. But the hard-core stuff like spinach, kale, radishes, mushrooms and so on. You must east a huge salad every day. Don't worry, the great escape here is that good fats are highly encouraged, and you can make great dressings with fats. See below for dressing tips.
 
 * *https://www.youtube.com/watch?v=Fx_8f_YulKg[Increase fats
 dramatically]*. *This is the huge win in this program!* Although you're
