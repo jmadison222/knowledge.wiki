@@ -500,18 +500,8 @@ three times a week. And tactfully ignore the hell out of your
 well-meaning doctor once a year! +
  +
 
- +
-link:#top[Top] +
+== Medical Issues
 
-'''''
-
-[width="100%",cols="50%,50%",]
-!===
-!image:http://www.qa76.net/images/section_opened_14x14.png[Expand or
-contract section,title="Expand or contract section"] !
-!===
-
-[[medical_issues_div]]
 While I had the standard list of metabolic issues that come from health
 neglect, I didn't have any specific medical issues beyond that. However,
 as I started to share this process with many others, I found that lots
@@ -588,15 +578,10 @@ summarize.
  +
 link:#top[Top] +
 
-'''''
 
-[width="100%",cols="50%,50%",]
-!===
-!image:http://www.qa76.net/images/section_opened_14x14.png[Expand or
-contract section,title="Expand or contract section"] !
-!===
 
-[[long-term_div]]
+== Long-Term
+
 Most people can lose weight if they focus on the task. A very fair
 question is to ask whether that change can be permanent. As of 2019, I'm
 still in the first year. But here are some of the things that give me
@@ -630,19 +615,8 @@ long-term if on every 10-Sep, I'm under 185. Such that I'm never over
 190 throughout the year. Note, I went on to reach 175 on 26-Oct-18, for
 a 50 pound loss in 5 months (and a day).
 
- +
-link:#top[Top] +
 
-'''''
-
-[width="100%",cols="50%,50%",]
-!===
-!image:http://www.qa76.net/images/section_opened_14x14.png[Expand or
-contract section,title="Expand or contract section"] !
-!===
-
-[[other_div]]
-Commentary on this section.
+== Other Considerations
 
 * *https://www.youtube.com/watch?v=yJUkhI3CA_8[Handle keto rash]*. Some
 people when they go into heavy ketosis experience can experience iching
