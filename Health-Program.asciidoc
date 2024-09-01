@@ -54,56 +54,19 @@ having more of a jock view, DeLauer still references science often, lest he be a
 
 * *Let your body feed itself*. As you listen to the various videos, listen for the following theme. Hunger is not a signal _to eat_. Rather, hunger is a signal that your body _needs energy_. As your body becomes adapted to fasting windows and to using fat as energy, don't react to hunger by eating. Instead, give your body 20 to 30 minutes to find energy from within your existing fat stores. If the hunger gets worse, then consider eating. But often, you might find it goes away, and that's because when you didn't feed it, your body moved on to using your stored fat instead. Even better than just waiting, try this next technique:
 
+* *Exercise through hunger*. As you listen to the various videos, observe the references to our evolutionary past and the implications it has for how to be healthy today. I'll reference this notion several more times below, but the key one here is this. When our ancestors got hunger signals from their bodies, what did they do? Make a quick run to the refrigerator and be back before the commercial break was over? No! For millions of years, being hungry meant foraging through the wilderness for hours in search of food, then chasing that food and beating on that food to kill it. That is, for millions of years, the signal from the brain that you're hungry was met with exercise. You can emulate that behavior today. If you get hungry, exercise. I actually made this a planned habit. On the days where I would stop eating early, I knew I would probably be hungry before bedtime. So half way between my early dinner and bedtime, I would plan exercise. For me, a three-mile, moderate-pace bike ride was perfect. I would go for the ride a bit hungry, but come back fine for the next two hours or so--enough to get to bed. If you get hungry in your fasting windows, exercise instead of eating. And even make it part of your exercise planning.
+
 // DONE TO HERE
 
-* *Exercise through hunger*. As you listen to the various videos,
-observe the references to our evolutionary past and the implications it
-has for how to be healthy today. I'll reference this notion several more
-times below, but the key one here is this. When our ancestors got hunger
-signals from their bodies, what did they do? Make a quick run to the
-refrigerator and be back before the commercial break was over? No! For
-millions of years, being hungry meant forraging through the wilderness
-for hours in search of food, then chasing that food and beating on that
-food to kill it. That is, for millions of years, the signal from the
-brain that you're hungry was met with exercise. You can emulate that
-behavior today. If you get hungry, exercise. I actually made this a
-planned habit. On the days where I would stop eating early, I knew I
-would probably be hungry before bedtime. So half way between my early
-dinner and bedtime, I would plan exercise. For me, a three-mile,
-moderate-pace bike ride was perfect. I would go for the ride a bit
-hungry, but come back fine for the next two hours or so--enough to get
-to bed. If you get hungry in your fasting windows, exercise instead of
-eating. And even make it part of your exercise planning.
-* *https://www.youtube.com/watch?v=1_q8WqiK1AQ[Don't worry about muscle
-loss]*. Many people worry that intermittent fasting will cause muscle
-loss. Dr. Berg asserts that the body won't even consider muscle as a
-fuel source until you've been fasting for four days. He even argues that
-the production of growth hormone that comes with fasting will help build
-muscle. Dr. Fung argues that even if the body does need to convert
-protien to carbs, there are many other sources of protien in the body
-that it will use before using muscle. DeLauer does say in one if his
-videos there may be some slight muscle loss as the body gets into a
-fat-adapted state, but this is minimal, and well worth the transition to
-fat adaptation. See also:
-https://www.youtube.com/watch?v=ovESvZSue6o[Dr. Berg on not losing
-muscle with IF]. See also:
-https://www.youtube.com/watch?v=a0qc8YHxIn0[DeLauer on not losing muscle
-with IF].
+* *https://www.youtube.com/watch?v=1_q8WqiK1AQ[Don't worry about muscle loss]*. Many people worry that intermittent fasting will cause muscle loss. Dr. Berg asserts that the body won't even consider muscle as a fuel source until you've been fasting for four days. He even argues that the production of growth hormone that comes with fasting will help build muscle. Dr. Fung argues that even if the body does need to convert protein to carbs, there are many other sources of protein in the body that it will use before using muscle. DeLauer does say in one if his videos there may be some slight muscle loss as the body gets into a fat-adapted state, but this is minimal, and well worth the transition to fat adaptation. See also: https://www.youtube.com/watch?v=ovESvZSue6o[Dr. Berg on not losing muscle with IF]. See also: https://www.youtube.com/watch?v=a0qc8YHxIn0[DeLauer on not losing muscle with IF].
 
-* *https://www.youtube.com/watch?v=9BV7InDUBNE[You may actually gain
-muscle faster]*. I'm not talking about large-scale body building, though
-it may work for that too
-https://www.youtube.com/watch?v=2m3g0JBdtgE[(link)]. But for the average
-person just working to stay in good shape, indications are that muscle
-growth may be better with intermittent fasting than under normal
-conditions. See also:
-https://www.youtube.com/watch?v=YCGQp-ApeCc[(link)].
+* *https://www.youtube.com/watch?v=9BV7InDUBNE[You may actually gain muscle faster]*. I'm not talking about large-scale body building, though it may work for that too https://www.youtube.com/watch?v=2m3g0JBdtgE[(link)]. But for the average person just working to stay in good shape, indications are that muscle growth may be better with intermittent fasting than under normal conditions. See also: https://www.youtube.com/watch?v=YCGQp-ApeCc[(link)].
 
 * *Start slowly and work up*. The standard process is 16 hours of
 fasting and 8 hours of feasting. Don't try to start with 16 hours unless
 you're already in good shape. I started with 12 hours by eating dinner
 before 7 p.m. and not eating breakfast until after 7 a.m. And don't
-attempt aggresive carb reduction at the same time. I was still having
+attempt aggressive carb reduction at the same time. I was still having
 toast with breakfast and rice dinner as I eased into it. Then I worked
 up from there. I move breakfast closer and closer to just before the
 usual 9 a.m. meeting. I moved dinner back closer to 6 p.m. on week
@@ -117,7 +80,7 @@ I even found some days I just did two meals because that was all I
 needed and it fit the schedule nicely, and it wasn't a problem at all.
 As with so many things that adjust the body, start slowly and work up.
 
-* *Have a written eating and exercise plan*. Reaserch indicates those
+* *Have a written eating and exercise plan*. Research indicates those
 with goals accomplish more than those without goals. It further
 indicates that those who write their goals down accomplish more than
 those who don't write them down. And that does not just mean lofty,
@@ -399,7 +362,7 @@ Generally favor the glycinate form.
 I take]*. KAL brand. 400 mg. Glycinate for bioavailability. Dosage price
 was $0.13/400mg in 2021.
 
-* *Vitamin D + K*. TBD. TBD
+* *Vitamin D + K*. Work in progress...
 
 ** *https://www.amazon.com/Designs-Health-Vitamin-Supreme-Capsules/dp/B003CF7TOA[What
 I take]*. Designs for Health. 5000 IU. Has the needed K1 and K2 to make
@@ -641,17 +604,13 @@ reduction happens, and that's okay. I find if I later work out in a
 non-fasted state, I get all that performance back--but then I'm not
 getting the fat burning.
 
-* *https://www.youtube.com/watch?v=5O1TTduK6mw[Consider HIIT while
-feasting]*. Discuss.
+* *https://www.youtube.com/watch?v=5O1TTduK6mw[Consider HIIT while fasting]*. Work in progress...
 
-* *https://www.youtube.com/watch?v=6lV-kpBEOg0[Lift with your feet on
-the ground]*. Discuss.
+* *https://www.youtube.com/watch?v=6lV-kpBEOg0[Lift with your feet on the ground]*. Work in progress...
 
-* *https://www.youtube.com/watch?v=-bP24FFkQ54[Strengthen your ankles]*.
-Discuss.
+* *https://www.youtube.com/watch?v=-bP24FFkQ54[Strengthen your ankles]*. Work in progress...
 
-* *https://www.youtube.com/watch?v=vVpx5GIPDIg[Carry stretch bands
-everywhere]*. Discuss.
+* *https://www.youtube.com/watch?v=vVpx5GIPDIg[Carry stretch bands everywhere]*. Stretch bands are compact and can be used for an expedient workout almost anywhere.  I dropped my little one off with the grand parents for two hours once.  I went to the playground nearby and attached the stretch bands in all sorts of configurations to get a great workout on the run.  And no kids came to the playground during that time, so I wasn't creeping out the munchkins...or their parents!
 
 * *https://www.youtube.com/watch?v=UtxmEJP6zCM[Shoulder pain while
 benching]*. There is a tiny muscle in the shoulder that gets stressed
@@ -668,7 +627,7 @@ recovery measure, use dumbbells and rotate hands outward. Outward
 rotation with dumbbells can go as far as being underhand, and that's
 fine. Underhand benching with the full bar can also be done.
 
-* *https://youtu.be/akoBAs5SEJo?t=20[Work up to Tabata]*. Discuss. See
+* *https://youtu.be/akoBAs5SEJo?t=20[Work up to Tabata]*. Work in progress... See
 also: https://www.youtube.com/watch?v=o5__lbJx6EU[(link)].
 
 * *Engage key muscles before moving*. Several experts discuss the idea
@@ -829,7 +788,7 @@ have any of these conditions, you may find this information helpful.
 When addressing specific medical conditions, work with your doctor, and
 all that usual disclaimer. But honestly, doctors are mostly clueless
 about nutrition, so they'll keep you on meds for ever. You have to make
-your own best deicsion about how much medication you need if you fix
+your own best decision about how much medication you need if you fix
 your body from the inside. Don't listen to me or them. Do the right
 thing nutritionally, then listen to your own body. The rest of us are
 just bozos guessing.
@@ -856,7 +815,7 @@ plant-based iron is lower than meat-based iron, so going on the high
 side is good. Again, combine this with higher intake of organic apple
 cider vinegar as often as possible.
 ** *https://www.youtube.com/watch?v=xJqhAAeuOrA[Take lots of vitamin
-C]*. The precense of vitamin C helps with the absorption of iron. Add
+C]*. The presense of vitamin C helps with the absorption of iron. Add
 lots of lemons, blackberries, raspberries, and bell peppers to your
 diet. Add lemon juice as well, directly from lemons, not from
 concentrate.
@@ -880,6 +839,12 @@ summarize.
 section on this above. Go read it if you think cholesterol is a problem.
 * *High blood pressure*. Coming soon. Research done, and need to
 summarize.
+
+* *Something*.  Eat lots of sunflower seeds.  I forget what it was, but a friend had a health issue and I looked up what to do and it was sunflower seeds.  Work in progress...
+
+* *Something*.  Eat lots of pumpkin seeds.  I forget what it was, but a friend had a health issue and I looked up what to do and it was sunflower seeds.  Work in progress...
+
+
 
  +
 link:#top[Top] +
