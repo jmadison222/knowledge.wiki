@@ -436,8 +436,8 @@ Generally favor the glycinate form.
 I take]*. KAL brand. 400 mg. Glycinate for bioavailability. Dosage price
 was $0.13/400mg in 2021.
 
-* *Vitamin D + K*. TBD. TBD +
- +
+* *Vitamin D + K*. TBD. TBD
+
 ** *https://www.amazon.com/Designs-Health-Vitamin-Supreme-Capsules/dp/B003CF7TOA[What
 I take]*. Designs for Health. 5000 IU. Has the needed K1 and K2 to make
 D work best. Dosage price was $0.50/5000IU in 2021.
@@ -495,7 +495,7 @@ recipes below.
 ** *https://smile.amazon.com/Primal-Kitchen-Vinaigrette-Dressing-Marinade/dp/B01NGWIE9Z[Avacado
 salad dressings]*. The secret to mastering vegetables is to not just
 classify it as "having salad". Instead, start by picking a dressing, and
-build a whole salad around it. The best dressings I've found is avacado
+build a whole salad around it. The best dressings I've found is avocado
 dressings from this brand. Use these, then dump on olive oil and apple
 cider vinegar, and your salads will sprint to life.
 
@@ -601,7 +601,7 @@ the satiation signal will hit your brain so hard.
 
 * *Herbal Tea*. Ok, not really a recipe. But it's great to keep lots of
 these around. Be sure to use ones with no carbs. Try not to sweeten too
-much. Even natural sweeteners can cause an small insulin reponse. Enjoy
+much. Even natural sweeteners can cause an small insulin response. Enjoy
 the flavors as nature intended.
 
 * *https://github.com/jmadison222/knowledge/raw/main/content/health/Herbal%20Iced%20Tea.doc[Herbal
@@ -612,8 +612,8 @@ only consume them shortly after meals when insulin is high anyway.
 
 * *https://github.com/jmadison222/knowledge/raw/main/content/health/Ogres%20Delight.doc[Ogre's
 Delight]*. Ogre's are green and and mean, just like this tasty treat
-that is green from the avacado and mean from the combination of
-jalepenos, horseradish, and onion powder. But under it all is lots of
+that is green from the avocado and mean from the combination of
+jalapenos, horseradish, and onion powder. But under it all is lots of
 smooth cream cheese--because "ogres have layers".
 
 * *https://github.com/jmadison222/knowledge/raw/main/content/health/Peppermint%20Mocha.doc[Peppermint
@@ -644,6 +644,7 @@ for one minute. Take your pulse. Wait one minute. Take your pulse again.
 If the difference between those pulse rates is less than 20, you should
 worry. Watch the video for the exact procedure and the meaning of rates
 of recovery.
+
 * *https://www.youtube.com/watch?v=hgfYgb-sG6M[Understand LISS and
 HIIT]*. I did an amazing amount of exercise--to the point where I
 worried a number of times I was over-training. But as long as you don't
@@ -654,6 +655,7 @@ them. Diversity in exercise is good for the body. But in particular,
 certain techniques can be maximized by using them in certain ways. But
 it all starts with a basic understanding of LISS and HIIT, so get to
 know them here first.
+
 * *https://www.youtube.com/watch?v=441jBOb29YE[Do LISS while deeply
 fasted]*. I like to think of this in terms of basic bro science: if you
 exercise with food in your digestive system, you're digestive system,
@@ -664,6 +666,7 @@ more exciting. But that is the essence of it. The other argument that is
 highly compelling is that growth hormone gets much higher when fasting.
 This means that when you're working out and recovering, your body can
 get full benefit from it.
+
 * *https://www.youtube.com/watch?v=LdXOHM6lr-s[Don't worry about reduced
 performance]*. I estimate that my workout performance is 20% to 30%
 worse when I exercise fasted--but that doesn't matter. If your goal is
@@ -674,14 +677,19 @@ that's your goal, you're getting it. But do understand some performance
 reduction happens, and that's okay. I find if I later work out in a
 non-fasted state, I get all that performance back--but then I'm not
 getting the fat burning.
+
 * *https://www.youtube.com/watch?v=5O1TTduK6mw[Consider HIIT while
 feasting]*. Discuss.
+
 * *https://www.youtube.com/watch?v=6lV-kpBEOg0[Lift with your feet on
 the ground]*. Discuss.
+
 * *https://www.youtube.com/watch?v=-bP24FFkQ54[Strengthen your ankles]*.
 Discuss.
+
 * *https://www.youtube.com/watch?v=vVpx5GIPDIg[Carry stretch bands
 everywhere]*. Discuss.
+
 * *https://www.youtube.com/watch?v=UtxmEJP6zCM[Shoulder pain while
 benching]*. There is a tiny muscle in the shoulder that gets stressed
 with bench pressing. To prevent injury and pain in that muscle, change
@@ -693,11 +701,13 @@ shoulders and elbows down relative to your body to allow further rotator
 cuff freedom. Engage your lats to encourage full torso action shoulders
 won't get excessive demand. Envision trying to get your biceps to touch
 as this automatically engages the chest better. As an extreme safety or
-recovery measure, use dumbells and rotate hands outward. Outward
-rotation with dumbells can go as far as being underhand, and that's
+recovery measure, use dumbbells and rotate hands outward. Outward
+rotation with dumbbells can go as far as being underhand, and that's
 fine. Underhand benching with the full bar can also be done.
+
 * *https://youtu.be/akoBAs5SEJo?t=20[Work up to Tabata]*. Discuss. See
-also: https://www.youtube.com/watch?v=o5__lbJx6EU[(link)],
+also: https://www.youtube.com/watch?v=o5__lbJx6EU[(link)].
+
 * *Engage key muscles before moving*. Several experts discuss the idea
 of engaging muscles before using them in an exercise. This turns out to
 be critically important, particularly for someone like me who was
@@ -708,24 +718,15 @@ muscles, all the force on the knee comes from the thigh muscle that will
 do most of the work in the squat. Squat-like movements always gave me
 knee trouble, but with this technique, I have been able to progress very
 well with squats. I found this also works well with other joints as
-well, particuarly the wrists and hands. These are humble joints, but are
+well, particularly the wrists and hands. These are humble joints, but are
 your attachment point for all upper body exercises, so it's valuable to
 use them properly. Learn which muscles are valuable to engage before
 your first move on a weight lifting exercise, and engage them as a
 normal part of exercising.
+ 
 
- +
-link:#top[Top] +
+== Health Measures
 
-'''''
-
-[width="100%",cols="50%,50%",]
-!===
-!image:http://www.qa76.net/images/section_opened_14x14.png[Expand or
-contract section,title="Expand or contract section"] !
-!===
-
-[[health_measures_div]]
 How do you know any of this is working? The main measure people use is
 losing weight. Indeed, I cite often that I lost 50 pounds in five
 months. But weight is a measure of vanity brought on by social pressure.
@@ -734,7 +735,7 @@ unhealthy. More important is what is going on inside your body.
 Calcification of your arteries, fat in your liver, fat around your
 heart, pancreas burnout, kidney overload, and so on. But such things are
 also much harder to measure. This section offers some ways to measure
-the health state of your body. It also works to dispell some of the
+the health state of your body. It also works to dispel some of the
 ineffective measures many of us have been given.
 
 * *https://www.youtube.com/watch?v=hj7ldyKQnRA[Cholesterol is good]*.
@@ -753,12 +754,12 @@ that LDL is the so-called 'bad' cholesterol, which makes it seem scary.
 But high LDL is normal when you're eating lots of fat, and is only an
 issue if it is sticking to your arteries. You also get an indication
 that it is not sticking to your arteries if your VLDL is very low. VLDL
-can be found by subracting both HDL and LDL from your total cholestorol.
+can be found by subtracting both HDL and LDL from your total cholesterol.
 If your HDL/triglyceride and VLDL numbers are good, your LDL and total
-cholestorol don't matter a bit. +
- +
-image:../images/health/clotting%20factors.png[Clotting
-Factors,title="Clotting Factors"] +
+cholesterol don't matter a bit.
+
+image:../images/health/clotting%20factors.png[Clotting Factors,title="Clotting Factors"]
+
 * *https://www.youtube.com/watch?v=GC9V1TWYLo4[High LDL is also good]*.
 Everyone says LDL is the 'bad' cholesterol. But LDL is not even
 'cholesterol'. LDL is just the transport of cholesterol. It is also the
@@ -774,27 +775,22 @@ that billion-dollar industries create perverse incentives. LDL is just a
 neutral player in this game. Accept that, then use all the means
 discussed on this page that really do keep your arteries flowing
 smoothly.
+
 * *https://www.youtube.com/watch?v=0LuKwsz9Woc&t=12[High LDL is GREAT if
 you're exercising intensly]*. Discuss.
+
 * *https://www.youtube.com/watch?v=bkeUKxwwflk[The real solution to your
 clogged arteries]*. Discuss.
+
 * *https://www.youtube.com/watch?v=-QwD4xoSmRg[It's all about avoiding
 heart attack]*. Discuss.
 
- +
- +
-My personal experience follows the science perfectly. When I had my
-first physical in strict keto and HIIT, my numbers were: +
+My personal experience follows the science perfectly. When I had my first physical in strict keto and HIIT, my numbers were:
 
-* *Total cholesterol = 320. HDL = 75. LDL = 233. VLDL = 11.
-Triglycerides = 57.*
+* *Total cholesterol = 320. HDL = 75. LDL = 233. VLDL = 11. Triglycerides = 57.*
 
-So shocked by these numbers was my doctor that she said, "James, your
-cholesterol levels are way too high! Compared to previous tests both the
-total and the LDL, the bad cholesterol, are up over 100 points each. I
-am not comfortable with these levels. We either need to talk about
-treatment or have you see a cardiologist to talk about it further." +
- +
+So shocked by these numbers was my doctor that she said, "James, your cholesterol levels are way too high! Compared to previous tests both the total and the LDL, the bad cholesterol, are up over 100 points each. I am not comfortable with these levels. We either need to talk about treatment or have you see a cardiologist to talk about it further."
+
 In all fairness to my doctor, who I genuinely respect, she is absolutely
 right that a normal person with these numbers is in dire straights.
 However, these numbers are FANTASTIC! Per all the links above, the value
@@ -803,7 +799,7 @@ below the mainstream number of 80 and even the keto number of 40. There
 are marathon runners and Ironmen who don't have VLDL of 11! Combine this
 with a blood pressure of 114/72 to further indicate no build up in the
 arteries, and there is no way on God's little blue marble I'm going near
-a cadiologist or getting on meds. +
+a cardiologist or getting on meds. +
  +
 But just to work the science further, I wanted to prove I could hack my
 numbers down the way the science predicts. So a year later, I did. By
