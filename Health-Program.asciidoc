@@ -24,7 +24,7 @@ toc::[]
 
 *About moderation*. *You don't have to do this all at once!* This page contains hundreds of hours of research on my part. Even just to read this page thoughtfully will take you quite a few hours. But you do NOT have to do all of it, and even the parts you do select do not have to be done all at once. I spent many weeks easing into these changes--I was still eating Doritos daily two months in! I have attempted to put in some sense of priority in all this information. For example, the items in the Keto Checklist above are in priority order--if you can just do one, do the first one. If you can just do two, do the second one, and so on. The same goes for the sections on this page. Intermittent fasting appears before low-carb nutrition because fasting is more important. Nutrition appears before exercise because nutrition is more important. And within each section, items are in priority order--work on the early ones more than the later ones. This is NOT an all-or-nothing deal. More is better, but anything is good. If you do nothing but cut out sugar and eat lots of vegetables, for example, that's a win. Celebrate the wins that are appropriate for you. Do your best. Let go of the rest.
 
-== Knowledge and Mindset
+== Grow Your Knowledge and Have the Proper Mindset
 
 ++++
 <p align="center">
@@ -42,7 +42,7 @@ There is a perception that losing weight is about will power. With traditional d
 
 * *Responsibility*. You need to find your Zen. For me, my family responsibilities were a key part of my motivation. I don't care much about how I look, and when I'm dead, I won't know it, so for the most part I don't really care how fat I get. But for whatever reason, my wife likes having me around. And I figure I also have to stick around long enough to get kids through through college. So the gnawing instinct of personal responsibility was a useful part of all this. What is your purpose for being healthy? Only you know. But finding it is very helpful.
 
-== Knowledgeable and Reliable Information Sources
+== Find Good Sources of Information
 
 I have found the following authors to be my favorites on these topics. They all do videos. I find that videos are much more effective than reading when it comes to learning about health and fitness. While I do link to a number of their videos below, I believe you will also find many good things if you just watch any of the videos they publish, so click around their sites and YouTube channels.
 
@@ -54,7 +54,7 @@ I have found the following authors to be my favorites on these topics. They all 
 
 * *https://www.youtube.com/channel/UCe0TLA0EsQbE-MjuHXevj2A[Jeff Cavaliere]*. The manly-man jock. A physical therapist who works with professional athletes. He provides a very practical view of how to exercise. He considers the risk inherent in exercise, which I appreciate as someone hovering around the age of 50. He also focuses on diversity of exercise and balance among the areas of the body, which I'm a big believer in. I find him useful for adding lots of safe and diverse exercises to my routine and understanding the specific value of each exercise.
 
-== Intermittent Fasting
+== Manage When You Eat with Intermittent Fasting
 
 Stop eating _so often_. That's not to say _so much_, but _so often_, If you keep hitting your body with food, it can't properly rest and recover. The up-side is that when you eat, you can eat heartily, thus you won't always be hungry. This is part of what makes this program sustainable over time versus traditional caloric restriction diets.
 
@@ -82,7 +82,7 @@ having more of a jock view, DeLauer still references science often, lest he be a
 
 ** *https://github.com/jmadison222/knowledge/raw/main/content/health/Exercise%20Tracking.xlsx[Exercise Tracking spreadsheet]*. A daily checklist of exercises to choose from to meet your goals of being fit. Be sure to diversify. The checklist has over two dozen exercises. You should only do a few in any given session and push them to exhaustion. This means that across sessions, you won't be working the same muscle groups in the same way.
 
-== Low-Carb Nutrition
+== Greatly Reduce Carbs and Embrace High-Fat Foods
 
 The obvious items that everyone knows are here--less sugar, fewer carbs, more salad. The less obvious items are what you can add--lots of butter, fats, and salt! I found it quite easy to give up sugar for butter and salt! And there are so many delicious fats that I found it acceptable to give up carbs. And if you smother your salad in healthy fats, it can be quite good. More compelling is the science behind what these things do to the body. It's one thing to hear echoes of your mother's voice telling you not to snack before dinner and eat your vegetables. It's another thing to listen to the medical and scientific information and realize that some foods you wouldn't suspect are really bad, and that some things you've been avoiding are really good.
 
@@ -130,7 +130,7 @@ The obvious items that everyone knows are here--less sugar, fewer carbs, more sa
 
 * *https://www.youtube.com/watch?v=8Ygs2j0v0sU[Don't worry about nitrates/nitrites]*. Many meats have nitrates/nitrites added. In a perfect world, I would rather not have these in there, of course, since the closer anything is to nature the better. But given all the other things you have to be careful about, I don't want to put some kind of constraint on high-fat meats unless it's needed. Toward that end, I don't worry about nitrates and nitrites. As this video points out, nitrates and nitrites are common in natural food products, primarily vegetables. And the quantity used to preserve meat is not too extreme. So I choose not to worry about nitrates/nitrites, and use the energy to focus on avoiding things that are far more dangerous.
 
-== Supplements
+== Take Appropriate Supplements
 
 The main source of vitamins and minerals should be food. But some things just need supplementation when it's both hard to get from food and useful in supplement form. This section offers advice on what supplements are useful.
 
@@ -187,7 +187,7 @@ cancels it out. Liquid dairy should be avoided for reasons discussed
 elsewhere, which unfortunately largely cancels out milk and yogurt,
 which are two of the best sources of calcium.
 
-== Favorite Recipes
+== Add Healthy and Easy Recipes to Your Cookbook
 
 A key part of healthy eating is having foods you can enjoy. Another key part is ensuring they are fairly easy to cook. This section has some of my favorite recipes that achieve both these goals.
 
@@ -304,7 +304,7 @@ the satiation signal will hit your brain so hard.
 
 * *https://github.com/jmadison222/knowledge/raw/main/content/health/Pumpkin%20Pie.doc[Pumpkin Pie]*. The pumpkin pie experience derives mostly from the pumpkin and the spices.
 
-== Exercise
+== Exercise With More Intensity and Less Duration
 
 Diet is much more important than exercise. If you eat right but don't exercise, you're health can still improve greatly. If you exercise but don't eat right, you will simply undermine all the exercise. It is quite possible to have a strong base of muscles completely covered by fat. But if you eat right and exercise right, the impact multiplies. Just getting your body in motion is the main win, so don't over-think it. Just go! But if you're looking for ways to maximize your exercise time, the tips here can help.
 
@@ -386,7 +386,7 @@ your first move on a weight lifting exercise, and engage them as a
 normal part of exercising.
  
 
-== Health Measures
+== Measure Your Health Using the Proper Metrics
 
 How do you know any of this is working? The main measure people use is
 losing weight. Indeed, I cite often that I lost 50 pounds in five
@@ -500,7 +500,7 @@ three times a week. And tactfully ignore the hell out of your
 well-meaning doctor once a year! +
  +
 
-== Medical Issues
+== Address Medical Issues with Dietary Adjustments
 
 While I had the standard list of metabolic issues that come from health
 neglect, I didn't have any specific medical issues beyond that. However,
@@ -575,17 +575,12 @@ summarize.
 
 
 
- +
-link:#top[Top] +
 
 
 
-== Long-Term
+== Reflect on What Works for You Over Time
 
-Most people can lose weight if they focus on the task. A very fair
-question is to ask whether that change can be permanent. As of 2019, I'm
-still in the first year. But here are some of the things that give me
-reason to believe the changes are permanent.
+Most people can lose weight if they focus on the task. A very fair question is to ask whether that change can be permanent. The above occurred in the summer of 2018.  Here are some of the things that give me reason to believe the changes are permanent.
 
 * *Fats beat carbs*. Don't think about "giving up" carbs, but of
 "trading carbs for fat". I say this above, but it bears repeating in the
@@ -616,16 +611,12 @@ long-term if on every 10-Sep, I'm under 185. Such that I'm never over
 a 50 pound loss in 5 months (and a day).
 
 
+
+
 == Other Considerations
 
-* *https://www.youtube.com/watch?v=yJUkhI3CA_8[Handle keto rash]*. Some
-people when they go into heavy ketosis experience can experience iching
-and hives. I did. So have three friends of mine. It is not well
-researched or understood, but the best hypothesis and course of action I
-found comes from Dr. Berg. Naturally, the fast way out of this is to eat
-carbs. It went away for me in 36 hours by quickly bringing back rice and
-bread. But the trick to staying in ketosis and not having the rash
-appears to be in having proper nutrients.
+* *https://www.youtube.com/watch?v=yJUkhI3CA_8[Handle keto rash]*. Some people when they go into heavy ketosis experience can experience itching and hives. I did. So have three friends of mine. It is not well researched or understood, but the best hypothesis and course of action I found comes from Dr. Berg. Naturally, the fast way out of this is to eat carbs. It went away for me in 36 hours by quickly bringing back rice and bread. But the trick to staying in ketosis and not having the rash appears to be in having proper nutrients.
+
 * *https://www.youtube.com/watch?v=L2fKo_dbXS0[Manage cortisol]*.
 Cortisol is the stress hormone. It has the wonderful (sarcasm!) effect
 of creating the kind of fat that resides on the belly. Berg mentions
