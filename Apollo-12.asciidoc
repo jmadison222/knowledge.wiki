@@ -1,0 +1,2 @@
+image:subject.png[Subject,250,float=right]
+This paragraph can refer to the image on the right.
