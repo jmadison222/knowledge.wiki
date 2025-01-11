@@ -23,6 +23,11 @@ toc::[]
 * *link:Knowledge-Management-in-30-Not-So-Easy-Steps[Knowledge Management in 30 Not-So-Easy Steps]* - We live in a knowledge economy, yet most people and organizations are terrible at knowledge management (KM). Here are the top themes I’ve learned from decades of KM work in the technology domain in the financial services sector.
 
 ---
+== Principles of Reusable Components
+
+* *link:Principles-of-Reusable-Components[Principles of Reusable Components]* - Reusable components are units of code that follow the write-once-use-many rule.  The value is clear to see, but making it happen is very difficult.  The following aspirations increase the odds of successfully building reusable components.
+
+---
 == Work in Progress
 
 * *Pick One Sample Database and Build It Until You Retire*.  Get really good at something like TPC-H, and build it in all new technologies.
