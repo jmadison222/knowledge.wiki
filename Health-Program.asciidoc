@@ -395,14 +395,12 @@ house. Discuss.
 * *The cookbook has many new recipes*. Discuss.
 * *The hard-to-find items are found*. Discuss.
 * *More to come...* . Discuss.
-* *Define long-term change*. I was 225 pounds on 25-May-18. I was 185
-pounds on 10-Sep-18. That is 40 pounds, which was my goal. I now
-consider 10-Sep my annual weigh-in point. I will consider the change
-long-term if on every 10-Sep, I'm under 185. Such that I'm never over
-190 throughout the year. Note, I went on to reach 175 on 26-Oct-18, for
-a 50 pound loss in 5 months (and a day).
-
-
+* *Define long-term change*. I will consider the change long-term if on every 10-Sep, I'm under 185. Such that I'm never over 190 throughout the year. 
+** 225 pounds on 25-May-18.  The starting point.
+** 185 pounds on 10-Sep-18.  That is 40 pounds, which was my goal. This set 10-Sep as the annual checkpoint.
+** 175 pounds on 26-Oct-18.  My lowest point.  Thus a 50 pound loss in 5 months (and a day).
+** 185 pounds on 10-Sep-24.  In keeping with the goal.
+** 197 pounds along the way.  Well above the goal, I've gone this high at least once since the start.
 
 
 == Other Considerations
