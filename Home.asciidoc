@@ -13,6 +13,11 @@ This repository is the collected knowledge of my decades on this planet, such th
 toc::[] 
 
 ---
+== Application Development
+
+* *link:Principles-of-Reusable-Components[Principles of Reusable Components]* - Reusable components are units of code that follow the write-once-use-many rule.  The value is clear to see, but making it happen is very difficult.  The following aspirations increase the odds of successfully building reusable components.
+
+---
 == Data Management
 
 * *link:Your-Only-4-Options-When-Data-Quality-Issues-Occur[Your Only 4 Options When Data Quality Issues Occur]* - When a batch of data is being processed and a data error occurs, there are only four courses of action.  They all have down sides, so the question is not whether you like or dislike a particular course of action, but do you dislike it better than the other three alternatives.  
@@ -21,11 +26,6 @@ toc::[]
 == Knowledge Management
 
 * *link:Knowledge-Management-in-30-Not-So-Easy-Steps[Knowledge Management in 30 Not-So-Easy Steps]* - We live in a knowledge economy, yet most people and organizations are terrible at knowledge management (KM). Here are the top themes I’ve learned from decades of KM work in the technology domain in the financial services sector.
-
----
-== Principles of Reusable Components
-
-* *link:Principles-of-Reusable-Components[Principles of Reusable Components]* - Reusable components are units of code that follow the write-once-use-many rule.  The value is clear to see, but making it happen is very difficult.  The following aspirations increase the odds of successfully building reusable components.
 
 ---
 == Work in Progress
