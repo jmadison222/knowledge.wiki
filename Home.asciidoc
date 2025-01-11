@@ -34,7 +34,7 @@ toc::[]
 
 * *Hacking Code is 10 Times Easier Than Enterprise Code*.  Working code runs in an application, and that application in an enterprise.
 
-* *Data Science Isn't Math, It's Gambling*.  When all the number crunching is done, there is still a lot of intuition and speculation.
+* *Data Science Is More Gambling Than Math*.  When all the number crunching is done, there is still a lot of intuition and speculation.
 
 * *Why the Open Source Model Fails Within a Company*.  In the industry you get just the best, in your company, you get it all.
 
