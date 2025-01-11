@@ -1,3 +1,24 @@
+:sectnums:
+:toc: macro
+:toc-title:
+:toclevels: 2
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :warning:
+:warning-caption: :fire:
+
+| link:Home[Home] 
+|
+
+[[top]]
+
+---
+These are my personal links.  You really don't need them.  :-)
+
+toc::[]
+
+---
 == Math Work
 * *link:https://www.sciweavers.org/free-online-latex-equation-editor[Latex Editor]* - Black, White, Arev, 72, PNG; size to 16% in Word.
 
