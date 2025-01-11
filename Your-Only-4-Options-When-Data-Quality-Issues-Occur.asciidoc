@@ -1,15 +1,23 @@
 :sectnums:
 :toc: macro
 :toc-title:
-:toclevels: 1
+:toclevels: 2
 :tip-caption: :bulb:
 :note-caption: :information_source:
 :important-caption: :heavy_exclamation_mark:
 :caution-caption: :warning:
 :warning-caption: :fire:
 
-toc::[] 
+| link:Home[Home] 
+|
 
+[[top]]
+
+---
+
+toc::[]
+
+---
 When a batch of data is being processed and a data error occurs, there are only four courses of action.  They all have down sides, so the question is not whether you like or dislike a particular course of action, but do you dislike it better than the other three alternatives.  
 
 Your options are:
