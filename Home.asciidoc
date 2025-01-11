@@ -27,6 +27,8 @@ toc::[]
 
 * *link:Apollo-12[Apollo 12]* - Thirty-six seconds after liftoff, the Apollo 12 spacecraft was struck by lightning. The resulting power surge caused instrument malfunction, communication system failure, and telemetry data distortion. Mission control engineers on the ground scrambled to find solutions. The flight director prepared to abort the mission.
 
+* *link:Health-Program[Health Program]* - I lost 50 pounds in 5 months using the techniques listed here. I had spent 5+ years eating poorly and not exercising. Then a coworker started a weight loss competition at work. I worked hard and did well in the competition, but far more important was what I learned about health and fitness.
+
 ---
 == Work in Progress
 
