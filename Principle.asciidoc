@@ -13,6 +13,9 @@
 
 [[top]]
 
+
+
+
 == Beware the Local Heros
 This is an anti-pattern that comes up often so is worth addressing first.  Nearly every engineer with sufficient experience will start making reusable components.  If they're very skilled, they will be very good reusable components.  But such "reusable components" will be far more specific to their original context than the authors will want to understand.  Further, other very skilled engineers will often have competing "reusable components".  What follows is a conflict over whose is the best.  Usually none of those competing options adheres to most of the rules here, so typically none of them is really ready for broad consumption, so all of them should be considered suspect, and the process below should be followed instead.
 
