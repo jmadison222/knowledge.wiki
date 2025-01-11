@@ -28,6 +28,12 @@ toc::[]
 * *link:Knowledge-Management-in-30-Not-So-Easy-Steps[Knowledge Management in 30 Not-So-Easy Steps]* - We live in a knowledge economy, yet most people and organizations are terrible at knowledge management (KM). Here are the top themes I’ve learned from decades of KM work in the technology domain in the financial services sector.
 
 ---
+
+== World Events
+
+* *link:Apollo-12[Apollo 12]* - Thirty-six seconds after liftoff, the Apollo 12 spacecraft was struck by lightning. The resulting power surge caused instrument malfunction, communication system failure, and telemetry data distortion. Mission control engineers on the ground scrambled to find solutions. The flight director prepared to abort the mission.
+
+---
 == Work in Progress
 
 * *Pick One Sample Database and Build It Until You Retire*.  Get really good at something like TPC-H, and build it in all new technologies.
