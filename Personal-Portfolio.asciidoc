@@ -1,15 +1,44 @@
+:sectnums:
+:toc: macro
+:toc-title:
+:toclevels: 2
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :warning:
+:warning-caption: :fire:
+
+| link:Home[Home] 
+|
+
+[[top]]
+
+---
 
 'Artificial Intelligence Agility for FIMA.pdf'
+
 'BIJ - SOA Versus Service Chaos.pdf'
+
 'CAS - Very Large Calculation Systems.pdf'
+
 'CIO Magazine - 2008 Top 100 Award.pdf'
+
 'Computerworld - Best Practices in Business Intelligence Award.pdf'
+
 'IEEE - Agile Architecture Interactions.pdf'
+
 'Independent Oracle Users Group - Multi-Terabyte Database Migration.ppt'
+
 'Independent Oracle Users Group - SOA Design Patterns for EDW Delivery.ppt'
+
 'James Madison Resume.pdf'
+
 'OpenWorld - Exadata Top 10 Lessons Learned.ppt'
+
 'OpenWorld - Exadata with TCS.ppt'
+
 'Oracle Technical Network - Building a Hybrid Data Warehouse Model.pdf'
+
 'Oracle Technical Network - Multi-Terabyte Database Migration.pdf'
+
 'VLCS - Overview v2.0.pdf'
