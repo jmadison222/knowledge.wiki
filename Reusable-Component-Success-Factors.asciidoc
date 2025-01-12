@@ -30,7 +30,6 @@ Building reusable components is fun, exciting, and cool on the resume.  Supporti
 It is harder to get people to use reusable components than it is to make them--by far.  Faced with this difficulty, the owners of the reusable components may resort to mandating the use.  Resist this urge.  Get others to use the components through the value of the components and selling that value.  Once more than half of the target population adopts the components by persuasion, then consider mandates for those who might be resisting without justification.
 
 == Design Before You Code (Incrementally)
-Incremental delivery of working code should be the core to building components, but within that iteration, give serious consideration to having a documented design before you code.  Documenting the design before coding it increases the odds of solving for the broader space where the components will be used.  Coding first risk solving for a narrow case that will restrict the ability to use the component more broadly.
 
 == Include Consumers as You Design and Code
 When you do the iterative, design-driven coding, include the consumer base in the iterations.  Such consumers should use the components in their context to verify things are worked as desired.  The feedback of the consumers should be used to constantly improve the design and implementation.
