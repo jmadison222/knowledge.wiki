@@ -188,7 +188,7 @@ Under review.
 link:#top[Top]
 
 === Make both a picture AND a thousand words as they tell different stories
-Under review.
+The old expression is, "A picture is worth a thousand words."  Actually, both are useful, and because they each serve a different purpose, both should be used.  A picture generally facilitates conceptual understanding.  Lots of well-written words facilitates precision, execution, and repeatability.  You need both.  Start with pictures to capture the essence and build understanding, and to satisfy those who only need that and really don't need to read your text.  Then build out the idea in detail with the text.
 
 link:#top[Top]
 
