@@ -193,7 +193,7 @@ Under review.
 link:#top[Top]
 
 === Don't hyperlink excessively since they are prone to breaking over time
-Under review.
+Links are a great way to connect information, but they can be overdone.  Resist the urge to put links everywhere.  Link in strategic locations, generally more toward the top of any given page.  Link to things that are generally expected to be stable.  Where a specific item is within a larger page, consider naming the location and linking to the higher level.  For example if "How to Polish a Widget" is on the "Widget" page, rather than link to the nested area, just link to the "Widget" page and tell the reader to find the "How to Polish a Widget" section.  When a knowledge environment is young, users will find this a bit more work, and it is, but it is more stable over time.  Even if you change the title of the topic to "How to Make a Widget Shiny", a reasonable reader can figure it out.  But a broken link is just broken.
 
 link:#top[Top]
 
