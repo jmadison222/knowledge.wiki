@@ -18,14 +18,25 @@
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Artificial%20Intelligence%20Agility%20for%20FIMA.pdf[Artificial Intelligence Agility for FIMA]
 
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/BIJ - SOA Versus Service Chaos.pdf[BIJ - SOA Versus Service Chaos]
+
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/CAS - Very Large Calculation Systems.pdf[CAS - Very Large Calculation Systems]
+
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/CIO Magazine - 2008 Top 100 Award.pdf[CIO Magazine - 2008 Top 100 Award]
+
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Computerworld - Best Practices in Business Intelligence Award.pdf[Computerworld - Best Practices in Business Intelligence Award]
+
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/IEEE - Agile Architecture Interactions.pdf[IEEE - Agile Architecture Interactions]
+
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Independent Oracle Users Group - Multi-Terabyte Database Migration.ppt[Independent Oracle Users Group - Multi-Terabyte Database Migration]
+
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Independent Oracle Users Group - SOA Design Patterns for EDW Delivery.ppt[Independent Oracle Users Group - SOA Design Patterns for EDW Delivery]
+
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/OpenWorld - Exadata Top 10 Lessons Learned.ppt[OpenWorld - Exadata Top 10 Lessons Learned]
+
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/OpenWorld - Exadata with TCS.ppt[OpenWorld - Exadata with TCS]
+
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Oracle Technical Network - Building a Hybrid Data Warehouse Model.pdf[Oracle Technical Network - Building a Hybrid Data Warehouse Model]
+
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Oracle Technical Network - Multi-Terabyte Database Migration.pdf[Oracle Technical Network - Multi-Terabyte Database Migration]
+
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/VLCS - Overview v2.0.pdf[VLCS - Overview v2.0]
