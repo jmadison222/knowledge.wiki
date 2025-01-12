@@ -17,11 +17,11 @@
 
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Artificial%20Intelligence%20Agility%20for%20FIMA.pdf[Artificial Intelligence Agility for FIMA]
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/BIJ - SOA Versus Service Chaos.pdf[BIJ - SOA Versus Service Chaos]
+link:https://github.com/jmadison222/knowledge/raw/main/content/writings/BIJ%20-%20SOA%20Versus%20Service%20Chaos.pdf[BIJ - SOA Versus Service Chaos]
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/CAS - Very Large Calculation Systems.pdf[CAS - Very Large Calculation Systems]
+link:https://github.com/jmadison222/knowledge/raw/main/content/writings/CAS%20-%20Very%20Large%20Calculation%20Systems.pdf[CAS - Very Large Calculation Systems]
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/CIO Magazine - 2008 Top 100 Award.pdf[CIO Magazine - 2008 Top 100 Award]
+link:https://github.com/jmadison222/knowledge/raw/main/content/writings/CIO%20Magazine%20-%202008%20Top%20100%20Award.pdf[CIO Magazine - 2008 Top 100 Award]
 
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Computerworld - Best Practices in Business Intelligence Award.pdf[Computerworld - Best Practices in Business Intelligence Award]
 
