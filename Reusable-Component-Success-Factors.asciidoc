@@ -45,7 +45,7 @@ The component must be able to install itself with a minimun number of instructio
 When we think of the "component", we think of the code that directly implements it.  But a good part of any code is the test code that goes around it at all levels: unit, smoke, integration, user acceptance, QA, performance.  This need for testing code is even more pronounced for reusable components since they will encounter more variance of use in the wild.  When building reusable components, err on the much higher side of having testing code.  It's not unreasonable to have as much testing code as component code for important components.
 
 == Use Industry Libraries
-
+Industry libraries are essentially reusable components written by someone else and given to the industry.  Obviously, if one suites your needs, you use it; and if it doesn't, you don't.  But there is a gray area in the middle.  Because writing new code is more fun than learning someone else's, the temptation is to not use industry libraries in the gray area.  Avoid this mistake.  Give extra consideration to industry libraries that _almost_ meet your needs, and consider that they might _actually_ meet your needs, then use them, even if it might be more inspiring to build your own.  Remember that if you don't like the last 10% of an industry library, you're going to take on the other 90% that works if you attempt to make your own.
 
 == Favor Fine-Grain Over Course-Grain (Then Compose)
 
@@ -60,6 +60,6 @@ When we think of the "component", we think of the code that directly implements 
 
 
 == Phone Home for Usage and Errors
-
+Once your components are released into the wild, you will benefit more than ever from knowing what they are doing.  Build functionality into your components to have them report their usage and errors back to the owning organization.  Provide a mechanism for the consumer to turn this off in case they are uncomfortable with it.  Use these metrics to get a read on the actual reality of how your components are used, and use that knowledge in future releases.
 
 ---
