@@ -15,7 +15,7 @@
 
 ---
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/health/Artificial%20Intelligence%20Agility%20for%20FIMA.pdf[stuff]
+link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Artificial%20Intelligence%20Agility%20for%20FIMA.pdf[Artificial Intelligence Agility for FIMA]
 
 'BIJ - SOA Versus Service Chaos.pdf'
 
