@@ -3,10 +3,6 @@
 :toclevels: 1
 :sectnums:
 
-| link:Health-Program[Health] 
-| link:Knowledge-Management-in-30-Not-So-Easy-Steps[Knowledge] 
-|
-
 ---
 This repository is the collected knowledge of my decades on this planet, such that I think it's worth sharing, such that I think it deserves the effort needed to make it consumable by others.  I hope you find it useful.  Major themes are:
 
