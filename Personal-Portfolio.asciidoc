@@ -16,19 +16,31 @@
 ---
 These are presentations and publications I've put into the public domain.  I did these early in my career, mostly to prove I could.  But publishing is brutal, and traveling gets old, so now I mostly get joy from just focusing on my day job.
 
+They are ranked in order of wow factor.  The first few I consider career-level accomplishments.  Some of the later ones were just interesting opportunities to share experiences.
+
+These are all documents that will download.  After clicking, check the downloads section of your browser.
+
 ---
+== Really Awesome
+
+link:https://github.com/jmadison222/knowledge/raw/main/content/writings/IEEE%20-%20Agile%20Architecture%20Interactions.pdf[IEEE - Agile Architecture Interactions]
+
+link:https://github.com/jmadison222/knowledge/raw/main/content/writings/CAS%20-%20Very%20Large%20Calculation%20Systems.pdf[CAS - Very Large Calculation Systems]
 
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Artificial%20Intelligence%20Agility%20for%20FIMA.pdf[Artificial Intelligence Agility for FIMA]
 
+link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Oracle%20Technical%20Network%20-%20Building%20a%20Hybrid%20Data%20Warehouse%20Model.pdf[Oracle Technical Network - Building a Hybrid Data Warehouse Model]
+
+---
+== Pretty Cool
+
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/BIJ%20-%20SOA%20Versus%20Service%20Chaos.pdf[BIJ - SOA Versus Service Chaos]
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/CAS%20-%20Very%20Large%20Calculation%20Systems.pdf[CAS - Very Large Calculation Systems]
+link:https://github.com/jmadison222/knowledge/raw/main/content/writings/VLCS%20-%20Overview%20v2.0.pdf[VLCS - Overview v2.0]
 
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/CIO%20Magazine%20-%202008%20Top%20100%20Award.pdf[CIO Magazine - 2008 Top 100 Award]
 
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Computerworld%20-%20Best%20Practices%20in%20Business%20Intelligence%20Award.pdf[Computerworld - Best Practices in Business Intelligence Award]
-
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/IEEE%20-%20Agile%20Architecture%20Interactions.pdf[IEEE - Agile Architecture Interactions]
 
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Independent%20Oracle%20Users%20Group%20-%20Multi-Terabyte%20Database%20Migration.ppt[Independent Oracle Users Group - Multi-Terabyte Database Migration]
 
@@ -38,8 +50,5 @@ link:https://github.com/jmadison222/knowledge/raw/main/content/writings/OpenWorl
 
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/OpenWorld%20-%20Exadata%20with%20TCS.ppt[OpenWorld - Exadata with TCS]
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Oracle%20Technical%20Network%20-%20Building%20a%20Hybrid%20Data%20Warehouse%20Model.pdf[Oracle Technical Network - Building a Hybrid Data Warehouse Model]
-
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Oracle%20Technical%20Network%20-%20Multi-Terabyte%20Database%20Migration.pdf[Oracle Technical Network - Multi-Terabyte Database Migration]
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/VLCS%20-%20Overview%20v2.0.pdf[VLCS - Overview v2.0]
