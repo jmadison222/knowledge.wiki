@@ -19,9 +19,13 @@ These are my personal links.  You really don't need them.  :-)
 toc::[]
 
 ---
-== Math Work
-* *link:https://www.sciweavers.org/free-online-latex-equation-editor[Latex Editor]* - Black, White, Arev, 72, PNG; size to 16% in Word.
+== Technical Work
 
-== Stack Sites
-* *link:https://stackexchange.com/users/3272212/james-madison?tab=accounts[My Accounts]* - The link to all my Stack accounts.
-* *link:https://dba.stackexchange.com/users/35334/james-madison?tab=questions[Database Administrators]* - For database questions.
+* *link:https://www.sciweavers.org/free-online-latex-equation-editor[Latex Editor]* - Black, White, Arev, 72, PNG; size to 16% in Word.
+* *link:https://stackexchange.com/users/3272212/james-madison?tab=accounts[Stack Exchange Accounts]* - The link to all my Stack accounts.
+* *link:https://dba.stackexchange.com/users/35334/james-madison?tab=questions[Stacke Exchange Database Administrators]* - For database questions.
+
+---
+== Life
+
+* *link:http://www.pdfcalendar.com/monthly/[Printed Calendars] - 10 pt.  No months in boxes.  Print several months at a time.
