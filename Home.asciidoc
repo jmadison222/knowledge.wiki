@@ -4,7 +4,7 @@
 :sectnums:
 
 ---
-This repository is the collected knowledge of my decades on this planet, such that I think it's worth sharing, such that I think it deserves the effort needed to make it consumable by others.  I hope you find it useful.  Major themes are:
+This repository is various bodies of information I like to share.  I hope you find it useful.  Major themes are:
 
 toc::[] 
 
