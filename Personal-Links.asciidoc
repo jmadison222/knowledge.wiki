@@ -28,4 +28,4 @@ toc::[]
 ---
 == Life
 
-* *link:http://www.pdfcalendar.com/monthly/[Printed Calendars] - 10 pt.  No months in boxes.  Print several months at a time.
+* *link:http://www.pdfcalendar.com/monthly/[Printed Calendars]* - 10 pt.  No months in boxes.  Print several months at a time.
