@@ -23,13 +23,13 @@ link:https://github.com/jmadison222/knowledge/raw/main/content/writings/CAS%20-%
 
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/CIO%20Magazine%20-%202008%20Top%20100%20Award.pdf[CIO Magazine - 2008 Top 100 Award]
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Computerworld - Best Practices in Business Intelligence Award.pdf[Computerworld - Best Practices in Business Intelligence Award]
+link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Computerworld%20-%20Best%20Practices%20in%20Business%20Intelligence%20Award.pdf[Computerworld - Best Practices in Business Intelligence Award]
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/IEEE - Agile Architecture Interactions.pdf[IEEE - Agile Architecture Interactions]
+link:https://github.com/jmadison222/knowledge/raw/main/content/writings/IEEE%20-%20Agile Architecture%20Interactions.pdf[IEEE%20-%20Agile Architecture Interactions]
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Independent Oracle Users Group - Multi-Terabyte Database Migration.ppt[Independent Oracle Users Group - Multi-Terabyte Database Migration]
+link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Independent%20Oracle%20Users%20Group%20-%20Multi-Terabyte%20Database%20Migration.ppt[Independent Oracle Users Group - Multi-Terabyte Database Migration]
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Independent Oracle Users Group - SOA Design Patterns for EDW Delivery.ppt[Independent Oracle Users Group - SOA Design Patterns for EDW Delivery]
+link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Independent%20Oracle%20Users%20Group%20-%20SOA%20Design%20Patterns%20for%20EDW%20Delivery.ppt[Independent Oracle Users Group - SOA Design Patterns for EDW Delivery]
 
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/OpenWorld - Exadata Top 10 Lessons Learned.ppt[OpenWorld - Exadata Top 10 Lessons Learned]
 
