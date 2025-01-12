@@ -35,10 +35,10 @@ It is harder to get people to use reusable components than it is to make them--b
 When you do the iterative, design-driven coding, include the consumer base in the iterations.  Such consumers should use the components in their context to verify things are worked as desired.  The feedback of the consumers should be used to constantly improve the design and implementation.
 
 == Provide an Environment Checking Function
-When the component moves into the wild, the component owners won't be able to control the environment.  The component therefore must have functionality that allows it to check its environment proactively and report whether the environment is capabable of supporting the component.
+When the component moves into the wild, the component owners won't be able to control the environment.  The component therefore must have functionality that allows it to check its environment proactively and report whether the environment is capable of supporting the component.
 
 == Produce an Instant-On Reference Implementation
-The component must be able to install itself with a minimun number of instructions and no assistance from experts.  The installation should then do a "hello world" level of execution to show that it is installed correctly and capable of operation.  This immediate feedback will give confidence to the component consumers.
+The component must be able to install itself with a minimum number of instructions and no assistance from experts.  The installation should then do a "hello world" level of execution to show that it is installed correctly and capable of operation.  This immediate feedback will give confidence to the component consumers.
 
 == Build As Much Test Code As Component Code
 When we think of the "component", we think of the code that directly implements it.  But a good part of any code is the test code that goes around it at all levels: unit, smoke, integration, user acceptance, QA, performance.  This need for testing code is even more pronounced for reusable components since they will encounter more variance of use in the wild.  When building reusable components, err on the much higher side of having testing code.  It's not unreasonable to have as much testing code as component code for important components.
