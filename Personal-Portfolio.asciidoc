@@ -23,32 +23,32 @@ These are all documents that will download.  After clicking, check the downloads
 ---
 == Really Awesome
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/IEEE%20-%20Agile%20Architecture%20Interactions.pdf[IEEE - Agile Architecture Interactions]
+* link:https://github.com/jmadison222/knowledge/raw/main/content/writings/IEEE%20-%20Agile%20Architecture%20Interactions.pdf[IEEE - Agile Architecture Interactions]*
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/CAS%20-%20Very%20Large%20Calculation%20Systems.pdf[CAS - Very Large Calculation Systems]
+* link:https://github.com/jmadison222/knowledge/raw/main/content/writings/CAS%20-%20Very%20Large%20Calculation%20Systems.pdf[CAS - Very Large Calculation Systems]*
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Artificial%20Intelligence%20Agility%20for%20FIMA.pdf[Artificial Intelligence Agility for FIMA]
+* link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Artificial%20Intelligence%20Agility%20for%20FIMA.pdf[Artificial Intelligence Agility for FIMA]*
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Oracle%20Technical%20Network%20-%20Building%20a%20Hybrid%20Data%20Warehouse%20Model.pdf[Oracle Technical Network - Building a Hybrid Data Warehouse Model] - My Master's thesis detailed how to combine normalized and dimensional modeling into a single schema.  It was 10,000 words.  I mashed it down under 3,000 to get it published on OTN--and didn't lose any content, which tells you how bloated academic writing is!  And they paid me $2,500, which I wasn't expecting at all--I just wanted bragging rights.
+* link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Oracle%20Technical%20Network%20-%20Building%20a%20Hybrid%20Data%20Warehouse%20Model.pdf[Oracle Technical Network - Building a Hybrid Data Warehouse Model]* - My Master's thesis detailed how to combine normalized and dimensional modeling into a single schema.  It was 10,000 words.  I mashed it down under 3,000 to get it published on OTN--and didn't lose any content, which tells you how bloated academic writing is!  And they paid me $2,500, which I wasn't expecting at all--I just wanted bragging rights.
 
 ---
 == Pretty Cool
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/BIJ%20-%20SOA%20Versus%20Service%20Chaos.pdf[BIJ - SOA Versus Service Chaos]
+* link:https://github.com/jmadison222/knowledge/raw/main/content/writings/BIJ%20-%20SOA%20Versus%20Service%20Chaos.pdf[BIJ - SOA Versus Service Chaos]*
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/VLCS%20-%20Overview%20v2.0.pdf[VLCS - Overview v2.0]
+* link:https://github.com/jmadison222/knowledge/raw/main/content/writings/VLCS%20-%20Overview%20v2.0.pdf[VLCS - Overview v2.0]*
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/CIO%20Magazine%20-%202008%20Top%20100%20Award.pdf[CIO Magazine - 2008 Top 100 Award]
+* link:https://github.com/jmadison222/knowledge/raw/main/content/writings/CIO%20Magazine%20-%202008%20Top%20100%20Award.pdf[CIO Magazine - 2008 Top 100 Award]*
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Computerworld%20-%20Best%20Practices%20in%20Business%20Intelligence%20Award.pdf[Computerworld - Best Practices in Business Intelligence Award]
+* link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Computerworld%20-%20Best%20Practices%20in%20Business%20Intelligence%20Award.pdf[Computerworld - Best Practices in Business Intelligence Award]*
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Independent%20Oracle%20Users%20Group%20-%20Multi-Terabyte%20Database%20Migration.ppt[Independent Oracle Users Group - Multi-Terabyte Database Migration]
+* link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Independent%20Oracle%20Users%20Group%20-%20Multi-Terabyte%20Database%20Migration.ppt[Independent Oracle Users Group - Multi-Terabyte Database Migration]*
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Independent%20Oracle%20Users%20Group%20-%20SOA%20Design%20Patterns%20for%20EDW%20Delivery.ppt[Independent Oracle Users Group - SOA Design Patterns for EDW Delivery]
+* link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Independent%20Oracle%20Users%20Group%20-%20SOA%20Design%20Patterns%20for%20EDW%20Delivery.ppt[Independent Oracle Users Group - SOA Design Patterns for EDW Delivery]*
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/OpenWorld%20-%20Exadata%20Top%2010%20Lessons%20Learned.ppt[OpenWorld - Exadata Top 10 Lessons Learned]
+* link:https://github.com/jmadison222/knowledge/raw/main/content/writings/OpenWorld%20-%20Exadata%20Top%2010%20Lessons%20Learned.ppt[OpenWorld - Exadata Top 10 Lessons Learned]*
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/OpenWorld%20-%20Exadata%20with%20TCS.ppt[OpenWorld - Exadata with TCS]
+* link:https://github.com/jmadison222/knowledge/raw/main/content/writings/OpenWorld%20-%20Exadata%20with%20TCS.ppt[OpenWorld - Exadata with TCS]*
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Oracle%20Technical%20Network%20-%20Multi-Terabyte%20Database%20Migration.pdf[Oracle Technical Network - Multi-Terabyte Database Migration]
+* link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Oracle%20Technical%20Network%20-%20Multi-Terabyte%20Database%20Migration.pdf[Oracle Technical Network - Multi-Terabyte Database Migration]*
 
