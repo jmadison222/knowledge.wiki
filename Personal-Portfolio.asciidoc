@@ -33,10 +33,10 @@ link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Independ
 
 link:https://github.com/jmadison222/knowledge/raw/main/content/writings/OpenWorld%20-%20Exadata%20Top%2010%20Lessons%20Learned.ppt[OpenWorld - Exadata Top 10 Lessons Learned]
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/OpenWorld - Exadata with TCS.ppt[OpenWorld - Exadata with TCS]
+link:https://github.com/jmadison222/knowledge/raw/main/content/writings/OpenWorld%20-%20Exadata%20with%20TCS.ppt[OpenWorld - Exadata with TCS]
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Oracle Technical Network - Building a Hybrid Data Warehouse Model.pdf[Oracle Technical Network - Building a Hybrid Data Warehouse Model]
+link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Oracle%20Technical%20Network%20-%20Building%20a%20Hybrid%20Data%20Warehouse%20Model.pdf[Oracle Technical Network - Building a Hybrid Data Warehouse Model]
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Oracle Technical Network - Multi-Terabyte Database Migration.pdf[Oracle Technical Network - Multi-Terabyte Database Migration]
+link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Oracle%20Technical%20Network%20-%20Multi-Terabyte%20Database%20Migration.pdf[Oracle Technical Network - Multi-Terabyte Database Migration]
 
-link:https://github.com/jmadison222/knowledge/raw/main/content/writings/VLCS - Overview v2.0.pdf[VLCS - Overview v2.0]
+link:https://github.com/jmadison222/knowledge/raw/main/content/writings/VLCS%20-%20Overview%20v2.0.pdf[VLCS - Overview v2.0]
