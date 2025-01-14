@@ -48,7 +48,7 @@ When we think of the "component", we think of the code that directly implements 
 Industry libraries are essentially reusable components written by someone else and given to the industry.  Obviously, if one suites your needs, you use it; and if it doesn't, you don't.  But there is a gray area in the middle.  Because writing new code is more fun than learning someone else's, the temptation is to not use industry libraries in the gray area.  Avoid this mistake.  Give extra consideration to industry libraries that _almost_ meet your needs, and consider that they might _actually_ meet your needs, then use them, even if it might be more inspiring to build your own.  Remember that if you don't like the last 10% of an industry library, you're going to take on the other 90% that works if you attempt to make your own.
 
 == Favor Fine-Grain Over Course-Grain (Then Compose)
-
+When coding for a specific context, it can be fairly low-risk to glob lots of functionality into course-grain units of work and use them directly.  Reusable components tend to find themselves trying to serve a broader array of purposes, some that may be hard to determine in advance.  Such needs are better served by making fine-grain functionality in the components so that consumers can compose them in ways that meet their needs--which may not be predictable by the owners of the reusable components in advance.  In an attempt to capture both flexibility and usability, component owners can also release a course-grain layer in the component library so that consumers who truly do just need the large units of functionality can use them directly.
 
 == Use Environment Decoupling Mechanisms
 
