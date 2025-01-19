@@ -19,47 +19,54 @@ Reusable components are units of code that follow the write-once-use-many rule. 
 toc::[]
 
 ---
+== Planning
 
-== Beware the Local Heroes
+=== Beware the Local Heroes
 This is an anti-pattern that comes up often so is worth addressing first.  Nearly every engineer with sufficient experience will start making reusable components.  If they're very skilled, they will be very good reusable components.  But such "reusable components" will be far more specific to their original context than the authors will want to understand.  Further, other very skilled engineers will often have competing "reusable components".  What follows is a conflict over whose is the best.  Usually none of those competing options adheres to most of the rules here, so typically none of them is really ready for broad consumption, so all of them should be considered suspect, and the process below should be followed instead.
 
-== Plan to Spend More Time Supporting Than Developing
+=== Plan to Spend More Time Supporting Than Developing
 Building reusable components is fun, exciting, and cool on the resume.  Supporting components is not as glamorous.  The success of components must be judged by their long-term adoption and support.  That support will vary depending on the nature of the components, but in general, assume that the support will be far more than anyone thinks at the start, and plan for it accordingly.  Within a few years, you'll likely be spending more time supporting than developing the components.
 
-== Drive Adoption Through Persuasion Not Mandate
+=== Drive Adoption Through Persuasion Not Mandate
 It is harder to get people to use reusable components than it is to make them--by far.  Faced with this difficulty, the owners of the reusable components may resort to mandating the use.  Resist this urge.  Get others to use the components through the value of the components and selling that value.  Once more than half of the target population adopts the components by persuasion, then consider mandates for those who might be resisting without justification.
 
-== Design Before You Code (Incrementally)
-Up-front design and continuous delivery of working software both have their place.  Moving quickly to working software is best when the customer base is well-defined and immediately available.  Reusable components challenge typically lack these two properties, instead tending to serve a wide array of consumers who my be far-flung.  In such situations, it becomes more valuable to gather requirements and design the system before building working software.  Not too much before, of course, lest we revert to waterfall.  But be prepared to find value in rounding up a more representative user base in advance and having more precise design sessions than you would with normal development.
-
-== Include Consumers as You Design and Code
+=== Include Consumers as You Design and Code
 When you do the iterative, design-driven coding, include the consumer base in the iterations.  Such consumers should use the components in their context to verify things are worked as desired.  The feedback of the consumers should be used to constantly improve the design and implementation.
 
-== Provide an Environment Checking Function
+---
+== Building
+
+=== Design Before You Code (Incrementally)
+Up-front design and continuous delivery of working software both have their place.  Moving quickly to working software is best when the customer base is well-defined and immediately available.  Reusable components challenge typically lack these two properties, instead tending to serve a wide array of consumers who my be far-flung.  In such situations, it becomes more valuable to gather requirements and design the system before building working software.  Not too much before, of course, lest we revert to waterfall.  But be prepared to find value in rounding up a more representative user base in advance and having more precise design sessions than you would with normal development.
+
+=== Provide an Environment Checking Function
 When the component moves into the wild, the component owners won't be able to control the environment.  The component therefore must have functionality that allows it to check its environment proactively and report whether the environment is capable of supporting the component.
 
-== Produce an Instant-On Reference Implementation
+=== Produce an Instant-On Reference Implementation
 The component must be able to install itself with a minimum number of instructions and no assistance from experts.  The installation should then do a "hello world" level of execution to show that it is installed correctly and capable of operation.  This immediate feedback will give confidence to the component consumers.
 
-== Build As Much Test Code As Component Code
+=== Build As Much Test Code As Component Code
 When we think of the "component", we think of the code that directly implements it.  But a good part of any code is the test code that goes around it at all levels: unit, smoke, integration, user acceptance, QA, performance.  This need for testing code is even more pronounced for reusable components since they will encounter more variance of use in the wild.  When building reusable components, err on the much higher side of having testing code.  It's not unreasonable to have as much testing code as component code for important components.
 
-== Use Industry Libraries
+=== Use Industry Libraries
 Industry libraries are essentially reusable components written by someone else and given to the industry.  Obviously, if one suites your needs, you use it; and if it doesn't, you don't.  But there is a gray area in the middle.  Because writing new code is more fun than learning someone else's, the temptation is to not use industry libraries in the gray area.  Avoid this mistake.  Give extra consideration to industry libraries that _almost_ meet your needs, and consider that they might _actually_ meet your needs, then use them, even if it might be more inspiring to build your own.  Remember that if you don't like the last 10% of an industry library, you're going to take on the other 90% that works if you attempt to make your own.
 
-== Favor Fine-Grain Over Course-Grain (Then Compose)
+=== Favor Fine-Grain Over Course-Grain (Then Compose)
 When coding for a specific context, it can be fairly low-risk to glob lots of functionality into course-grain units of work and use them directly.  Reusable components tend to find themselves trying to serve a broader array of purposes, some that may be hard to determine in advance.  Such needs are better served by making fine-grain functionality in the components so that consumers can compose them in ways that meet their needs--which may not be predictable by the owners of the reusable components in advance.  In an attempt to capture both flexibility and usability, component owners can also release a course-grain layer in the component library so that consumers who truly do just need the large units of functionality can use them directly.
 
-== Use Environment Decoupling Mechanisms
+=== Use Environment Decoupling Mechanisms
 Operating systems provide a number of mechanisms that allow applications to be decoupled from the environment.  Utilize them heavily.  This includes environmental variables, paths to the system and libraries; well-known commands and end-points, and so on.  For environmental variables, there are those defined by the system, but there is a whole layer of environmental variables the component itself can provide in its install process.  These should be logically designed and easily understood by component users.
 
-== Use Variable Parameters and Return Values
+=== Use Variable Parameters and Return Values
 Functions in reusable components need to have an above average level of flexibility.  This includes both the input parameters and the return values.  For both of those, favor techniques that are highly flexible.  Use fixed parameters only if it's obvious they will be mandatory in all context, and keep them to a minimum.  Favor dictionary objects heavily (or dictionary-like depending on language and context).  This includes sending in most parameters in extensible languages like XML (yuk!), JSON, TOML, or YAML.  Return values should also be dictionaries.  Within the dictionaries, favor dictionaries, for the same reason.  Absolutely no "magic numbers" in any parameters or return values--give everything a descriptive name, even if all it does is map to some integer.
 
-== Make All Source Code Easily Discoverable
+---
+== Delivery
+
+=== Make All Source Code Easily Discoverable
 Code is the ultimate documentation, since it is what the code actually does.  Thorough higher-level documentation is obviously needed since not everyone has the time or skill to dig into the code behind the components.  But when the component is in the field, there will be users of it who have the skill and interest to know _exactly_ what the component is doing, and it should be easy for such people to find the code.  This also means that your code should be well organized, well designed, and kept clean.  If your code is a mess, it will be harder for power-consumers to understand it.  All the test cases should be immediately discoverable in the code base as well, so that all aspects of the components can be thoroughly understood.
 
-== Phone Home for Usage and Errors
+=== Phone Home for Usage and Errors
 Once your components are released into the wild, you will benefit more than ever from knowing what they are doing.  Build functionality into your components to have them report their usage and errors back to the owning organization.  Provide a mechanism for the consumer to turn this off in case they are uncomfortable with it.  Use these metrics to get a read on the actual reality of how your components are used, and use that knowledge in future releases.
 
 ---
