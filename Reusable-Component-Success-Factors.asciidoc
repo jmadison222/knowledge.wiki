@@ -16,6 +16,8 @@
 ---
 Reusable components are units of code that follow the write-once-use-many rule.  The value is clear to see, but making it happen is very difficult.  The following aspirations increase the odds of successfully building reusable components.
 
+This document is intended for internal corporate reusable components.  Not all points will apply to industry-level reusable components, but most will.
+
 toc::[]
 
 ---
