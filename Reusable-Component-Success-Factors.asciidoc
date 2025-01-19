@@ -57,7 +57,7 @@ When coding for a specific context, it can be fairly low-risk to glob lots of fu
 
 
 == Make All Source Code Easily Discoverable
-
+Code is the ultimate documentation, since it is what the code actually does.  Thorough higher-level documentation is obviously needed since not everyone has the time or skill to dig into the code behind the components.  But when the component is in the field, there will be users of it who have the skill and interest to know _exactly_ what the component is doing, and it should be easy for such people to find the code.  This also means that your code should be well organized, well designed, and kept clean.  If your code is a mess, it will be harder for power-consumers to understand it.  All the test cases should be immediately discoverable in the code base as well, so that all aspects of the components can be thoroughly understood.
 
 == Phone Home for Usage and Errors
 Once your components are released into the wild, you will benefit more than ever from knowing what they are doing.  Build functionality into your components to have them report their usage and errors back to the owning organization.  Provide a mechanism for the consumer to turn this off in case they are uncomfortable with it.  Use these metrics to get a read on the actual reality of how your components are used, and use that knowledge in future releases.
