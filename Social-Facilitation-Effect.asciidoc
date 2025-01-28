@@ -16,6 +16,6 @@ There is yet another cost of visibility.  Under the pressure to "look good," peo
 ---
 From:
 
-image:https://github.com/user-attachments/assets/6dd63934-000b-40f9-be30-71df9a9d0017[width=50%,height=50%]
+image:https://github.com/user-attachments/assets/4adae648-9cf7-46ef-bde9-058fef21e262[]
 
-From: https://www.amazon.com/Power-Some-People-Have-Others/dp/0061789089[Power: Why Some People Have It and Others Don't]
+https://www.amazon.com/Power-Some-People-Have-Others/dp/0061789089[Power: Why Some People Have It and Others Don't]
