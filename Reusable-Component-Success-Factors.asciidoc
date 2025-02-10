@@ -163,6 +163,42 @@ When coding for a specific context, it can be fairly low-risk to glob lots of fu
 === Use Environment Decoupling Mechanisms
 Operating systems provide a number of mechanisms that allow applications to be decoupled from the environment.  Utilize them heavily.  This includes environmental variables, paths to the system and libraries; well-known commands and end-points, and so on.  For environmental variables, there are those defined by the system, but there is a whole layer of environmental variables the component itself can provide in its install process.  These should be logically designed and easily understood by component users.
 
+For example, the Snowflake database can be connected to from Python with something like this in code:
+
+```
+ctx = snowflake.connector.connect(
+    user='foobar',
+    account='foobar.us-east-1.private',
+    private_key=pkb,
+    warehouse='FOOBAR_WHS',
+    database='FOOBAR_DB',
+    schema='FOOBAR_DM',
+    role='foobar_role'
+    )
+```
+
+Or you can have zero code in Python, and instead use the following config file:
+
+```
+> cat ~/.snowsql/config
+[connections.foobar]
+accountname      = foobar.us-east-1.private
+username         = foobar
+rolename         = foobar_role
+warehousename    = foobar_whs
+dbname           = foobar_db
+schemaname       = foobar
+private_key_path = /export/home/foobar/.ssh/id_foobar
+
+```
+
+Then use the config file on the command line like this:
+
+```
+snowsql -c foobar -f 'foobar.py'
+
+```
+
 === Use Variable Parameters and Return Values
 Functions in reusable components need to have an above average level of flexibility.  This includes both the input parameters and the return values.  For both of those, favor techniques that are highly flexible.  Use fixed parameters only if it's obvious they will be mandatory in all context, and keep them to a minimum.  Favor dictionary objects heavily (or dictionary-like depending on language and context).  This includes sending in most parameters in extensible languages like XML (yuk!), JSON, TOML, or YAML.  Return values should also be dictionaries.  Within the dictionaries, favor dictionaries, for the same reason.  Absolutely no "magic numbers" in any parameters or return values--give everything a descriptive name, even if all it does is map to some integer.
 
