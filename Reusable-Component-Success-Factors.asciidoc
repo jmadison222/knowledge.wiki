@@ -44,6 +44,10 @@ Up-front design and continuous delivery of working software both have their plac
 === Provide an Environment Checking Function
 When the component moves into the wild, the component owners won't be able to control the environment.  The component therefore must have functionality that allows it to check its environment proactively and report whether the environment is capable of supporting the component.
 
+For example, a bash script that provides a view on all needed tools being present:
+
+        image https://github.com/user-attachments/assets/d2e38814-8ef4-406c-89d7-8b1cda916eff[]
+
 === Produce an Instant-On Reference Implementation
 The component must be able to install itself with a minimum number of instructions and no assistance from experts.  The installation should then do a "hello world" level of execution to show that it is installed correctly and capable of operation.  This immediate feedback will give confidence to the component consumers.
 
