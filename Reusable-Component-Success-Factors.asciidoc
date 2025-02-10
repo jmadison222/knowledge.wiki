@@ -58,6 +58,102 @@ For example, the default installation of Tomcat provides a working web applicati
 === Build As Much Test Code As Component Code
 When we think of the "component", we think of the code that directly implements it.  But a good part of any code is the test code that goes around it at all levels: unit, smoke, integration, user acceptance, QA, performance.  This need for testing code is even more pronounced for reusable components since they will encounter more variance of use in the wild.  When building reusable components, err on the much higher side of having testing code.  It's not unreasonable to have as much testing code as component code for important components.
 
+For example, running at a logical date rather than the system date is both important and tricky.  Here is some code we wrote to achieve that outcome:
+
+```
+def getProcessingDates(mode='month_previous', verbose=False):
+
+    processing_date = datetime.strptime(os.getenv('TODAY'), '%Y-%m-%d')
+    if bUsingJupyter:
+        processing_date = datetime.now().replace(minute=0, hour=0, second=0, microsecond=0)
+
+    start_date = None
+    end_date = None
+
+    if mode == 'month_current':
+        start_date = processing_date.replace(day=1)
+        end_date = start_date.replace(day = calendar.monthrange(start_date.year, start_date.month)[1])
+
+    elif mode == 'month_previous':
+        end_date = processing_date.replace(day=1)
+        end_date = end_date - timedelta(days=1)
+        start_date = end_date.replace(day=1)
+
+    if verbose:
+        print('Using Jupyter:   {}'.format(bUsingJupyter))
+        print('Mode:            {}'.format(mode))
+        print('Processing date: {}'.format(processing_date))
+        print('Start date:      {}'.format(start_date))
+        print('End date:        {}'.format(end_date))
+
+    dictReturn = {
+        "processing_date" : processing_date,
+        "start_date" : start_date,
+        "end_date" : end_date,
+    }
+
+    return dictReturn
+```
+
+That is about three dozen lines.
+
+Here is the code we have to test it in Python and Bash:
+
+```
+>cat getProcessingDates.py
+################################################################################
+# getProcessingDates.py
+################################################################################
+
+from util import util
+
+dictDates = util.getProcessingDates('month_previous', True)
+print ("Within, prev:    {}, {}, {}".format(dictDates['processing_date'], dictDates['start_date'], dictDates['end_date']))
+
+dictDates = util.getProcessingDates('month_current', True)
+print ("Within, curr:    {}, {}, {}".format(dictDates['processing_date'], dictDates['start_date'], dictDates['end_date']))
+
+dictDates = util.getProcessingDates()
+print ("Within, empty:   {}, {}, {}".format(dictDates['processing_date'], dictDates['start_date'], dictDates['end_date']))
+
+
+> cat getProcessingDates.sh
+################################################################################
+# getProcessingDates.sh
+################################################################################
+
+echo "===== Do a default run."
+echo "----- Doing: $TODAY";
+python getProcessingDates.py
+
+echo "===== Do several days around today.  Adjust these for future testing."
+export TODAY=2024-12-01; echo "----- Doing: $TODAY"; python getProcessingDates.py
+export TODAY=2024-12-02; echo "----- Doing: $TODAY"; python getProcessingDates.py
+export TODAY=2024-12-03; echo "----- Doing: $TODAY"; python getProcessingDates.py
+export TODAY=2024-12-04; echo "----- Doing: $TODAY"; python getProcessingDates.py
+export TODAY=2024-12-05; echo "----- Doing: $TODAY"; python getProcessingDates.py
+export TODAY=2024-12-06; echo "----- Doing: $TODAY"; python getProcessingDates.py
+
+echo "===== Do things around year end as a special case."
+export TODAY=2023-12-31; echo "----- Doing: $TODAY"; python getProcessingDates.py
+export TODAY=2023-12-31; echo "----- Doing: $TODAY"; python getProcessingDates.py
+
+echo "===== Make sure it works well into the future."
+export TODAY=2050-01-01; echo "----- Doing: $TODAY"; python getProcessingDates.py
+
+echo "===== Back to a default run."
+. util # Puts things back to normal.
+echo "----- Doing: $TODAY";
+python getProcessingDates.py
+
+################################################################################
+```
+
+Also about three dozen lines of code.
+
+The more critical a piece of code is, the shorter it tends to be, and the more critical that the ratio of testing code be higher.
+
+
 === Use Industry Libraries
 Industry libraries are essentially reusable components written by someone else and given to the industry.  Obviously, if one suites your needs, you use it; and if it doesn't, you don't.  But there is a gray area in the middle.  Because writing new code is more fun than learning someone else's, the temptation is to not use industry libraries in the gray area.  Avoid this mistake.  Give extra consideration to industry libraries that _almost_ meet your needs, and consider that they might _actually_ meet your needs, then use them, even if it might be more inspiring to build your own.  Remember that if you don't like the last 10% of an industry library, you're going to take on the other 90% that works if you attempt to make your own.
 
