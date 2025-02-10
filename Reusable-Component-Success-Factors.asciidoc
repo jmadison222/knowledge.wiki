@@ -51,6 +51,10 @@ For example, a bash script that provides a view on all needed tools being presen
 === Produce an Instant-On Reference Implementation
 The component must be able to install itself with a minimum number of instructions and no assistance from experts.  The installation should then do a "hello world" level of execution to show that it is installed correctly and capable of operation.  This immediate feedback will give confidence to the component consumers.
 
+For example, the default installation of Tomcat provides a working web application around Tomcat itself with a surprising amount of functionality:
+
+        image:https://github.com/user-attachments/assets/e801a1c4-0958-4c14-8137-ed9c5515fa77[]
+ 
 === Build As Much Test Code As Component Code
 When we think of the "component", we think of the code that directly implements it.  But a good part of any code is the test code that goes around it at all levels: unit, smoke, integration, user acceptance, QA, performance.  This need for testing code is even more pronounced for reusable components since they will encounter more variance of use in the wild.  When building reusable components, err on the much higher side of having testing code.  It's not unreasonable to have as much testing code as component code for important components.
 
