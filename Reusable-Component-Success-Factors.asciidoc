@@ -41,6 +41,10 @@ When you do the iterative, design-driven coding, include the consumer base in th
 === Design Before You Code (Incrementally)
 Up-front design and continuous delivery of working software both have their place.  Moving quickly to working software is best when the customer base is well-defined and immediately available.  Reusable components challenge typically lack these two properties, instead tending to serve a wide array of consumers who my be far-flung.  In such situations, it becomes more valuable to gather requirements and design the system before building working software.  Not too much before, of course, lest we revert to waterfall.  But be prepared to find value in rounding up a more representative user base in advance and having more precise design sessions than you would with normal development.
 
+For example, FORTRAN is arguably the most influential programming langue of all time, as measured by its influence on the programming language family tree, with FORTRAN's influences flowing through Algol, C, C++, Java, Python, even Smalltalk and Ruby.  FORTRAN was very much designed before it was implemented.  Per Wikipedia:
+
+image:https://github.com/user-attachments/assets/4062f542-d8ea-4c3e-b203-8a92db3f4483[]
+
 === Provide an Environment Checking Function
 When the component moves into the wild, the component owners won't be able to control the environment.  The component therefore must have functionality that allows it to check its environment proactively and report whether the environment is capable of supporting the component.
 
