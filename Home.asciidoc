@@ -11,6 +11,8 @@ toc::[]
 ---
 == Engineering
 
+* *link:Outside-First-Forecasting[Outside First Forecasting]* - Estimate from the top down.  Look at the big picture first, generalizing it to your current situation.  Then use the specifics to adapt your generalization as needed.
+
 * *link:Reusable-Component-Success-Factors[Reusable Component Success Factors]* - Reusable components are units of code that follow the write-once-use-many rule.  The value is clear to see, but making it happen is very difficult.  The following aspirations increase the odds of successfully building reusable components.
 
 * *link:Knowledge-Management-Principles[Knowledge Management Principles]* - We live in a knowledge economy, yet most people and organizations are terrible at knowledge management (KM). Here are the top themes I’ve learned from decades of KM work in the technology domain in the financial services sector.
