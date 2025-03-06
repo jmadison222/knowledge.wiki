@@ -38,7 +38,7 @@ Statisticians call that the base rate—how common something is within a broader
 
 The rationale section above is taken from the following book:
 
-image:https://github.com/user-attachments/assets/1ce9afef-7631-4d12-8e97-e4440aa12123[]
+image:https://github.com/user-attachments/assets/39d9ccd9-dc75-425a-8342-22677e4b2d86[]
 
 https://www.amazon.com/Superforecasting-Science-Prediction-Philip-Tetlock/dp/0804136718Superforecasting: The Art and Science of Prediction]
 
