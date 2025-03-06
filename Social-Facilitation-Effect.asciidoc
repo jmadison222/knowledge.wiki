@@ -17,6 +17,7 @@
 == Action Items
 
 * Keep your work under the radar as long as possible to maximize success.
+* Assume that once your work goes public, managing the publicity will take more time than doing the work; plan accordingly.
 
 ---
 == Rationale
