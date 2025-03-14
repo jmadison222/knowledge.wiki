@@ -41,7 +41,7 @@ If you find yourself in a role where your success involves me, the following thr
 * *Improve the Process* - Very few processes are perfect.  Actively seek out and identify inefficient processes, and propose a way to make them better.  
   I don't even care if your proposal is right--I care much more that you identify opportunities and at least propose _something_; we'll get to the right answer later.  When errors occur, ask what the root cause is, and how to fix it so it never happens again.  This doesn't mean try to fix it right away.  Instead, put it on some list of things to do, and sort it by priorities, as discussed above.  Don't try to make the improvements big.  Small improvements are the core of innovation, and lot of small improvements become big over time.
 
-Note that computer code is both an artifact and the codification of process.  To get bonus points for both artifacts and process improvement, automate a process and continually improve it.  It still needs documentation!  But often, well-built code produces much leaner documentation and processes and makes both better across time.
+Note that computer code is both an artifact and the codification of process.  To get bonus points for both artifacts and process improvement, automate a process and continually improve it.  It still needs documentation!  But often, well-built code produces much leaner documentation and processes and enables more efficient improvement across time.
 
 ---
 == Other Matters
