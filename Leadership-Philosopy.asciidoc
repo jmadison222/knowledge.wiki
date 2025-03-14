@@ -34,11 +34,11 @@ The astute reader will note that these are just good human behaviors even when y
 == Your Success Factors
 If you find yourself in a role where your success involves me, the following three behaviors are the ones most likely to maximize your success.
 
-* *Drive by Priorities* - The amount of work to do always exceeds the time available to do it.  Therefore, always be working in priority order.  Break tasks into pieces and prioritize the pieces--versus trying to have large units of work that might mix higher- and lower-priority items.
+* *Drive by Priorities* - The amount of work to do always exceeds the time available to do it.  Therefore, always be working in priority order.  Break tasks into pieces and prioritize the pieces--versus trying to have large units of work that might mix higher- and lower-priority items.  Make the underlying drivers of the priorities clear.  Add mechanisms to quickly and easily sort and filter your priorities.  Don't worry if your list is a mile long--just make sure the most important things are always at the top.
 
-* *Publish Artifacts* - TODO.
+* *Publish Artifacts* - All work must result in some artifact, such as documentation or code, that can be objectively measured and reviewed.  Produce the artifacts incrementally as part of all work--don't wait until the end, particularly for documentation.  Ensure the artifacts are highly discoverable--if you write something and no one can find it, then it may as well not exist.  Relying on verbal communication only is a strong anti-pattern.  If you are asked a question around your expertise, first write it in an artifact in a well-known location, then send that to the questioner; do this for all but the most trivial of questions.  Have an agenda for all meetings.  Publish minutes for all but the most trivial of meetings.
 
-* *Improve the Process* - TODO.
+* *Improve the Process* - Very few processes are perfect.  Actively seek out and identify inefficient processes, and propose a way to make them better.  A "process" can also mean software and code.  I don't even care if your proposal is right--I care much more that you identify opportunities and at least propose _something_; we'll get to the right answer later.  When errors occur, ask what the root cause is, and how to fix it so it never happens again.  This doesn't mean try to fix it right away.  Instead, put it on some list of things to do, and sort it by priorities, as discussed above.  Don't try to make the improvements big.  Small improvements are the core of innovation, and lot of small improvements become big over time.
 
 ---
 == Other Matters
