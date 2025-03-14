@@ -32,9 +32,9 @@ The astute reader will note that these are just good human behaviors even when y
 
 ---
 == Your Success Factors
-If you find yourself in a role where your success involves me, the following three behaviors are the best things to focus on.
+If you find yourself in a role where your success involves me, the following three behaviors are the ones most likely to maximize your success.
 
-* *Drive by Priorities* - TODO.
+* *Drive by Priorities* - The amount of work to do always exceeds the time available to do it.  Therefore, always be working in priority order.  Break tasks into pieces and prioritize the pieces--versus trying to have large units of work that might mix higher- and lower-priority items.
 
 * *Publish Artifacts* - TODO.
 
