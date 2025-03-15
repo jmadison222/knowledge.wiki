@@ -114,13 +114,16 @@ Here is the code we have to test it in Python and Bash:
 from util import util
 
 dictDates = util.getProcessingDates('month_previous', True)
-print ("Within, prev:    {}, {}, {}".format(dictDates['processing_date'], dictDates['start_date'], dictDates['end_date']))
+print ("Within, prev:    {}, {}, {}".format(dictDates['processing_date'], 
+    dictDates['start_date'], dictDates['end_date']))
 
 dictDates = util.getProcessingDates('month_current', True)
-print ("Within, curr:    {}, {}, {}".format(dictDates['processing_date'], dictDates['start_date'], dictDates['end_date']))
+print ("Within, curr:    {}, {}, {}".format(dictDates['processing_date'], 
+    dictDates['start_date'], dictDates['end_date']))
 
 dictDates = util.getProcessingDates()
-print ("Within, empty:   {}, {}, {}".format(dictDates['processing_date'], dictDates['start_date'], dictDates['end_date']))
+print ("Within, empty:   {}, {}, {}".format(dictDates['processing_date'], 
+    dictDates['start_date'], dictDates['end_date']))
 
 
 > cat getProcessingDates.sh
