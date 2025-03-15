@@ -16,7 +16,7 @@
 ---
 == Action Items
 
-* "Legacy" code means unmaintainable code, even if it was written yesterday, even if it is highly valuable to the business.
+* Know that "legacy code" means unmaintainable code, regardless of age or business value.
 * Modularize your designs.
 * Test pervasively.
 * Retrofit in small increments until the code is highly maintainable.
