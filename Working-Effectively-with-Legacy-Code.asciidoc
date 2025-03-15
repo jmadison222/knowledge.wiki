@@ -1,0 +1,33 @@
+:sectnums:
+:toc: macro
+:toc-title:
+:toclevels: 2
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :warning:
+:warning-caption: :fire:
+
+| link:Home[Home] 
+|
+
+[[top]]
+
+---
+== Action Items
+
+* TODO
+
+---
+== Rationale
+
+---
+== Source
+
+The rationale section above is taken from the following book:
+
+image:[]
+
+link:https://www.amazon.com/Working-Effectively-Legacy-Michael-Feathers/dp/0131177052[Working Effectively with Legacy Code]
+
+---
