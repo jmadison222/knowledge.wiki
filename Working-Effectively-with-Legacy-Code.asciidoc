@@ -26,7 +26,7 @@
 
 The rationale section above is taken from the following book:
 
-image:[]
+image:https://github.com/user-attachments/assets/c6f4712f-6dda-4f0c-9e03-3a15df66d3d2)[]
 
 link:https://www.amazon.com/Working-Effectively-Legacy-Michael-Feathers/dp/0131177052[Working Effectively with Legacy Code]
 
