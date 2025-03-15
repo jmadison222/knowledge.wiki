@@ -16,15 +16,22 @@
 ---
 == Action Items
 
-* TODO
-
 ---
 == Rationale
+Legacy code is not about age or business value, it's about maintainability.  Maintainability comes from three major actions:
+
+* Modularize your designs.  Large blocks of functionality are harder to understand, test, and maintain.  Modularized codes can, in particular, be tested well.
+* Test pervasively.  This is the core of the argument.  Code that can be thoroughly and easily tested can be maintained indefinitely.  Pervasive testing is most easily done on well modularized code.
+
+* Retrofit the above two notions in very small increments.  Legacy systems are easy to break.  Changing code is what breaks them.  It's a vicious circle, so make 
+
+That's it!  Other commentators summarize to more themes than I do.  And the book goes into great detail on the mechanics.  But I like short lists with items that have short definitions.  Modularize and test, and do it in baby steps--that is the 80/20 core of great software engineering in general, but in maintaining legacy code in particular.
+
 The topic is dry, so the book is dry.  For most people, the summary is enough.  Those with serious legacy code needs might benefit form the book, but for most, just read these two summaries and think for yourself from there:
 
-* *link:https://understandlegacycode.com/blog/key-points-of-working-effectively-with-legacy-code/[By Nicolas Carlo] - A good summary.
+* *link:https://understandlegacycode.com/blog/key-points-of-working-effectively-with-legacy-code/[By Nicolas Carlo]* - A good summary.
 
-* *link:https://www.briansnotes.io/book/working-effectively-with-legacy-code/[By Brian Haveri] - A good summary.
+* *link:https://www.briansnotes.io/book/working-effectively-with-legacy-code/[By Brian Haveri]* - A good summary.
 
 ---
 == Source
