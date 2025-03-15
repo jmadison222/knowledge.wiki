@@ -29,7 +29,7 @@ The first is modularity.  Large blocks of functionality are harder to understand
 
 Second is pervasive testing.  This is the core of the argument.  Code that can be thoroughly and easily tested can be maintained indefinitely.  Pervasive testing is most easily done on well modularized code.  
 
-Third is doing the previous two in very small increments.  Legacy systems are easy to break.  Changing code is what breaks them.  It's a vicious circle, so make the changes tiny and only do the next one when the current one is stable.
+Third is doing the previous two in very small increments.  Legacy systems are easy to break.  Changing code is a major culprit for breaking them.  But you have to change the code to make things modular and testable.  It's a vicious circle, so make the changes tiny and only do the next one when the current one is stable.  (And yes, you have to change code to make it testable.  Tests are not external.  Good testing needs hooks into the core code).
 
 That's it!  Other commentators summarize to more themes than I do.  And the book goes into great detail on the mechanics.  But I like short lists with items that have short definitions.  Modularize and test, and do it in baby steps--that is the 80/20 core of great software engineering in general, but in maintaining legacy code in particular.
 
