@@ -23,7 +23,13 @@
 
 ---
 == Rationale
-Legacy code is not about age or business value, it's about maintainability.  Maintainability comes from three major actions.  The first is modularity.  Large blocks of functionality are harder to understand, test, and maintain.  Modularized codes can, in particular, be tested well.  Second is pervasive testing.  This is the core of the argument.  Code that can be thoroughly and easily tested can be maintained indefinitely.  Pervasive testing is most easily done on well modularized code.  Third is doing the previous two in very small increments.  Legacy systems are easy to break.  Changing code is what breaks them.  It's a vicious circle, so make the changes tiny and only do the next one when the current one is stable.
+Legacy code is _not about age_; your team can literally be writing legacy code in real time.  It is _not about business value_; some terrible code can have high business value.  It is about _maintainability_.  Maintainability comes from three major things.  
+
+The first is modularity.  Large blocks of functionality are harder to understand, test, and maintain.  Modularized codes can, in particular, be tested well.  
+
+Second is pervasive testing.  This is the core of the argument.  Code that can be thoroughly and easily tested can be maintained indefinitely.  Pervasive testing is most easily done on well modularized code.  
+
+Third is doing the previous two in very small increments.  Legacy systems are easy to break.  Changing code is what breaks them.  It's a vicious circle, so make the changes tiny and only do the next one when the current one is stable.
 
 That's it!  Other commentators summarize to more themes than I do.  And the book goes into great detail on the mechanics.  But I like short lists with items that have short definitions.  Modularize and test, and do it in baby steps--that is the 80/20 core of great software engineering in general, but in maintaining legacy code in particular.
 
