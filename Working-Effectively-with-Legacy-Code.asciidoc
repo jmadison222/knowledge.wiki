@@ -16,18 +16,18 @@
 ---
 == Action Items
 
+* "Legacy" code means unmaintainable code, even if it was written yesterday, even if it is highly valuable to the business.
+* Modularize your designs.
+* Test pervasively.
+* Retrofit in small increments until the code is highly maintainable.
+
 ---
 == Rationale
-Legacy code is not about age or business value, it's about maintainability.  Maintainability comes from three major actions:
-
-* Modularize your designs.  Large blocks of functionality are harder to understand, test, and maintain.  Modularized codes can, in particular, be tested well.
-* Test pervasively.  This is the core of the argument.  Code that can be thoroughly and easily tested can be maintained indefinitely.  Pervasive testing is most easily done on well modularized code.
-
-* Retrofit the above two notions in very small increments.  Legacy systems are easy to break.  Changing code is what breaks them.  It's a vicious circle, so make 
+Legacy code is not about age or business value, it's about maintainability.  Maintainability comes from three major actions.  The first is modularity.  Large blocks of functionality are harder to understand, test, and maintain.  Modularized codes can, in particular, be tested well.  Second is pervasive testing.  This is the core of the argument.  Code that can be thoroughly and easily tested can be maintained indefinitely.  Pervasive testing is most easily done on well modularized code.  Third is doing the previous two in very small increments.  Legacy systems are easy to break.  Changing code is what breaks them.  It's a vicious circle, so make the changes tiny and only do the next one when the current one is stable.
 
 That's it!  Other commentators summarize to more themes than I do.  And the book goes into great detail on the mechanics.  But I like short lists with items that have short definitions.  Modularize and test, and do it in baby steps--that is the 80/20 core of great software engineering in general, but in maintaining legacy code in particular.
 
-The topic is dry, so the book is dry.  For most people, the summary is enough.  Those with serious legacy code needs might benefit form the book, but for most, just read these two summaries and think for yourself from there:
+The topic is dry, so the book is dry.  For most people, the summaries below are enough.  Those with serious legacy code needs might benefit form the book, but for most, just read these two summaries and think for yourself from there:
 
 * *link:https://understandlegacycode.com/blog/key-points-of-working-effectively-with-legacy-code/[By Nicolas Carlo]* - A good summary.
 
