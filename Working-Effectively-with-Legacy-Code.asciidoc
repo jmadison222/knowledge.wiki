@@ -20,6 +20,11 @@
 
 ---
 == Rationale
+The topic is dry, so the book is dry.  For most people, the summary is enough.  Those with serious legacy code needs might benefit form the book, but for most, just read these two summaries and think for yourself from there:
+
+* *link:https://understandlegacycode.com/blog/key-points-of-working-effectively-with-legacy-code/[By Nicolas Carlo] - A good summary.
+
+* *link:https://www.briansnotes.io/book/working-effectively-with-legacy-code/[By Brian Haveri] - A good summary.
 
 ---
 == Source
