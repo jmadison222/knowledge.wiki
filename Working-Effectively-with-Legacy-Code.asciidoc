@@ -17,8 +17,8 @@
 == Action Items
 
 * Know that "legacy code" means unmaintainable code, regardless of age or business value.
-* Modularize your designs.
-* Test pervasively.
+* Modularize your designs.  Interlaced code breaks easily and is hard to test.
+* Test pervasively.  This is the single biggest thing you can do.
 * Retrofit in small increments until the code is highly maintainable.
 
 ---
