@@ -158,7 +158,7 @@ python getProcessingDates.py
 ################################################################################
 ```
 
-Also about three dozen lines of code.
+That is about four dozen lines of code.  Even more than the amount for the main functionality.
 
 The more critical a piece of code is, the shorter it tends to be, and the more critical that the ratio of testing code be higher.
 
