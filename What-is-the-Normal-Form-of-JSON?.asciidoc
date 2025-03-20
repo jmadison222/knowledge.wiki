@@ -17,6 +17,6 @@
 == Article on StackOverflow
 Years ago, I submitted the following question on StackOverflow, the Software Engineering forum in particular, and it eventually earned the Notable Question badge, which is fun.  I'm connecting it here for reference:
 
-link:https://softwareengineering.stackexchange.com/questions/415833/what-is-the-normal-form-of-json[]
+link:https://softwareengineering.stackexchange.com/questions/415833/what-is-the-normal-form-of-json[Question on StackOverflow] - The original discussion.
 
 ---
