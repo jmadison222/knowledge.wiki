@@ -18,8 +18,7 @@
 
 * Know that JSON is in zero normal form.
 * Know that going down in normal form is easy, but going higher is very hard.
-* Don't try to automate JSON into normalized tables in a generalized manner since there is not enough information in the JSON structure to The summary is that JSON is zero normal form, so you can't automate its conversion to a relational structure in a generalized manner.
-
+* Don't try to automate JSON into normalized tables in a _generalized_ manner since there is not enough information in the JSON structure to do so.
 
 ---
 == Rationale
