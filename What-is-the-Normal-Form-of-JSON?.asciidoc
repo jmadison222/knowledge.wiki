@@ -14,11 +14,17 @@
 [[top]]
 
 ---
-== Article on Stack Exchange
+== Summary
+
+* Know that JSON is in zero normal form.
+* Know that going down in normal form is easy, but going higher is very hard.
+* Don't try to automate JSON into normalized tables in a generalized manner since there is not enough information in the JSON structure to The summary is that JSON is zero normal form, so you can't automate its conversion to a relational structure in a generalized manner.
+
+
+---
+== Rationale
 Years ago, I submitted the following question on Stack Exchange, and it eventually earned the Notable Question badge, which is fun.  I'm connecting it here for reference:
 
 * *link:https://softwareengineering.stackexchange.com/questions/415833/what-is-the-normal-form-of-json[Question on StackOverflow]* - The original discussion.
-
-The summary is that JSON is 0 normal form, so you can't automate its conversion to a relational structure in a generalized manner.
 
 ---
