@@ -71,7 +71,7 @@ Under review.
 link:#top[Top]
 
 === Standardize and provide a recommendation level
-Under review.
+In any significant knowledge repository, there will be a Pareto distribution of value among the topics.  Mark the important topics so that people know what they are.  Or create some kind of hub that connects to the most important pages.  If you don't have some mechanism of indicating the more or less important topics, the more important ones will get lost among the less important ones.  The front page is a special kind of hub, so use it to put the most important topics in front of the user.  If you're buying a platform, look for a mechanism to allow voting as that meets the recommendation function.
 
 link:#top[Top]
 
