@@ -61,9 +61,11 @@ Opinions will vary, but the main functions of an IDE that I believe are germane 
 * *Code execution* - Run the code in some type of execution environment.
 * *Code management* - Handle the many changes of the code in a source control system.
 * *Extension provisioning* - Extend the IDE to add functionality customized to your needs.
-* *Personal automation* - Add your own functionality based on your personal way of working.
 * *Environment hooks* - Call out to services like databases, storage networks, schedulers, etc.
 * *Lifecycle awareness* - Move projects across environments like development, testing, QA, production, etc.
+* *Personal automation* - Add your own functionality based on your personal way of working.
+
+TIP: Pay attention to "personal automation".  It is the one item that in the fullness of time crushes every other IDE.  All the other items in the list above can be automated in Linux with extreme efficiency.  When that happens, Linux-as-IDE simply can't be touched.  Envision an SR-71 racing a prop plane.  The prop plane will outrun the SR-71 for quite a few miles.  But once the SR-71 gets up to speed, it's game over.
 
 === Short Answer
 The summary answer of how Linux-as-IDE delivers these is:
@@ -73,9 +75,9 @@ The summary answer of how Linux-as-IDE delivers these is:
 * *Code execution* - TODO.
 * *Code management* - TODO.
 * *Extension provisioning* - TODO.
-* *Personal automation* - TODO.
 * *Environment hooks* - TODO.
 * *Lifecycle awareness* - TODO.
+* *Personal automation* - TODO.
 
 Each of these is expanded as its own section below.
 
@@ -97,13 +99,13 @@ TODO.
 === Extension provisioning
 TODO.
 
-=== Personal automation
-TODO.
-
 === Environment hooks
 TODO.
 
 === Lifecycle awareness
+TODO.
+
+=== Personal automation
 TODO.
 
 ---
