@@ -11,5 +11,15 @@
 | link:Home[Home] 
 |
 
-[[top]]
+---
+Linux is two things:
 
+. An operating system.
+. A productivity environment.
+
+Forget #1.  This topic is about #2.
+
+
+
+
+---
