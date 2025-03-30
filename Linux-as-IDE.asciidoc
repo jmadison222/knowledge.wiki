@@ -41,7 +41,7 @@ As I write this (2025), I work in an environment where VSCode, Jupyter Notebook,
 ---
 == Rationale
 
-=== Bifurcate Purposes
+=== Bifurcation of Purpose
 
 Linux serves two purposes:
 
