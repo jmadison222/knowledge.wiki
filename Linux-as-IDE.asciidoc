@@ -46,7 +46,12 @@ Linux serves two purposes:
 . *An operating system* - A place to connect networks, mount drives, run databases, and do infrastructure work in general.
 . *A productivity environment* - A place to leverage the infrastructure built in Purpose #1 to deliver business solutions.
 
-Forget Purpose #1. This topic is about Purpose #2.
+Forget Purpose #1. This topic is about Purpose #2.  For Purpose #2, the best reference I've found is this one:
+
+image:https://github.com/user-attachments/assets/a35cf07d-ad86-45c9-8080-ac20ee1b79a8[]
+
+It's fantastic.  If you want to use Linux as a productivity environment, you MUST get this book!
+
 
 === What is an IDE?
 
