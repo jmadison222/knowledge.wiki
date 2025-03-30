@@ -18,10 +18,19 @@
 * Consider using Linux as the single most powerful IDE that exists.
 
 ---
-== Disclaimer
-One of the ugliest cans of worms you can open with developers is dictating their personal productivity tools.  IF YOU CAN AVOID IT AT ALL, AVOID IT!  Just leave this topic alone!  
+== Disclaimers
 
-TODO.
+=== Minimize Intervention
+One of the ugliest cans of worms you can open with developers is dictating their personal productivity tools:
+
+WARRNING:  IF YOU CAN AVOID DICTATING DEVELOPER ENVIRONMENTS AT ALL, AVOID IT!  Just leave this topic alone!
+
+However, organizations gain efficiency of developers are working on a reasonably consistent tool set, so some level of standardization is needed.  But do as little as possible, then stop.
+
+Or get down to a multi-suite level then leave it at that, per the next point:
+
+=== Embrace the "And"
+As I write this (2025), I work in an environment where VSCode, Jupyter Notebook, and Linux-as-IDE are all supported.  I literally code with all three open and use Git as the communication vehicle to keep it all connected.  The three tools all have strengths and weaknesses.  I use all three for maximum productivity--but _by far_ the tool delivering the most power and speed is Linux-as-IDE, so let's explore why...
 
 ---
 == Rationale
@@ -50,6 +59,15 @@ Opinions will vary, but the main functions of an IDE that I believe are germane 
 
 The summary answer of how Linux-as-IDE delivers these is:
 
-TODO.
+* *Project navigation* - TODO.
+* *Code editing* - TODO.
+* *Code execution* - TODO.
+* *Code management* - TODO.
+* *Extension provisioning* - TODO.
+* *Personal automation* - TODO.
+* *Environment hooks* - TODO.
+* *Lifecycle awareness* - TODO.
+
+Each of these is expanded as its own section below.
 
 ---
