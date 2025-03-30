@@ -12,6 +12,14 @@
 |
 
 ---
+== Action Items
+
+* Know that Linux--the entire system--functions as an IDE.
+* Consider using Linux as the single most powerful IDE that exists.
+
+---
+== Rationale
+
 Linux serves two purposes:
 
 . *An operating system* - A place to connect networks, mount drives, run databases, and do infrastructure work in general.
