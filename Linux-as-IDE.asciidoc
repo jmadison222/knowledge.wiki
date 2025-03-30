@@ -67,6 +67,9 @@ Opinions will vary, but the main functions of an IDE that I believe are germane 
 
 TIP: Pay attention to "personal automation".  It is the one item that in the fullness of time crushes every other IDE.  All the other items in the list above can be automated in Linux with extreme efficiency.  When that happens, Linux-as-IDE simply can't be touched.  Envision an SR-71 racing a prop plane.  The prop plane will outrun the SR-71 for quite a few miles.  But once the SR-71 gets up to speed, it's game over.
 
+image:https://github.com/user-attachments/assets/50da1db5-843c-472b-ba9d-2dfdafece4bf[]
+
+
 === Short Answer
 The summary answer of how Linux-as-IDE delivers these is:
 
