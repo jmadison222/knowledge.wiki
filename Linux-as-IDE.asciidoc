@@ -48,7 +48,7 @@ Linux serves two purposes:
 
 Forget Purpose #1. This topic is about Purpose #2.  For Purpose #2, the best reference I've found is this one:
 
-image:https://github.com/user-attachments/assets/a846a94e-5bfc-4dc8-9b9b-06222685c203[]
+        image:https://github.com/user-attachments/assets/a846a94e-5bfc-4dc8-9b9b-06222685c203[]
 
 It's fantastic.  If you want to use Linux as a productivity environment, you MUST get this book!  If you think there is a better one; that works too; as long as it focuses on Linux for productivity, not just as an operating system.
 
