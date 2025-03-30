@@ -75,7 +75,7 @@ Opinions will vary, but the main functions of an IDE that I believe are germane 
 image:https://github.com/user-attachments/assets/930430b1-7c43-4a55-a24e-c41b7de3fdc3[]
 
 ++++
-<p align="center"><b><i>Linux-as-IDE, metaphorically speaking</i></b></p>
+<p align="center"><b><i>The SR-71 in flight--Linux-as-IDE, metaphorically speaking</i></b></p>
 ++++
 
 
