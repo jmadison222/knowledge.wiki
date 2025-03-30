@@ -31,9 +31,7 @@ One of the ugliest cans of worms you can open with developers is dictating their
 
 WARNING: *IF YOU CAN AVOID DICTATING DEVELOPER ENVIRONMENTS AT ALL, AVOID IT!*  Just leave this topic alone!
 
-However, organizations gain efficiency of developers are working on a reasonably consistent tool set, so some level of standardization is needed.  But do as little as possible, then stop.
-
-Or get down to a multi-suite level then leave it at that, per the next point:
+However, organizations gain efficiency from developers working on a reasonably consistent tool set, so some level of standardization is justified.  But do as little as possible, then stop.  Or get down to a multi-suite level then leave it at that, per the next point:
 
 === Embrace the "And"
 As I write this (2025), I work in an environment where VSCode, Jupyter Notebook, and Linux-as-IDE are all supported.  I literally code with all three open and use Git as the communication vehicle to keep it all connected.  The three tools all have strengths and weaknesses.  I use all three for maximum productivity--but _by far_ the tool delivering the most power and speed is Linux-as-IDE, so let's explore why...
