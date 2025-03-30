@@ -10,6 +10,9 @@
 
 | link:Home[Home] 
 |
+---
+
+toc::[]
 
 ---
 == Action Items
