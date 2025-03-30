@@ -33,9 +33,17 @@ To ask if something is an IDE, we start by asking what functions an IDE provides
 
 Opinions will vary, but the main functions of an IDE that I believe are germane are:
 
-* 
+* *Project navigation* - Create a collection of files in a structure that behaves as a cohesive unit.
+* *Code editing* - Modify files within the project.
+* *Code execution* - Run the code in some type of execution environment.
+* *Code management* - Handle the many changes of the code in a source control system.
+* *Extension provisioning* - Extend the IDE to add functionality customized to your needs.
+* *Personal automation* - Add your own functionality based on your personal way of working.
+* *Environment hooks* - Call out to services like databases, storage networks, schedulers, etc.
+* *Lifecycle awareness* - Move projects across environments like development, testing, QA, production, etc.
 
+The summary answer of how Linux-as-IDE delivers these is:
 
-
+TODO.
 
 ---
