@@ -50,7 +50,7 @@ Linux serves two purposes:
 
 Forget Purpose #1. This topic is about Purpose #1.
 
-=== Defined an IDE
+=== What is an IDE?
 
 As a productivity environment, I argue that Linux is effectively an Integrated Development Environment (IDE).  Not that it _has-a_ development environment, but that it _is-a_ development environment.
 
