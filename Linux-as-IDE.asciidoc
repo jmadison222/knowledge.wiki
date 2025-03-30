@@ -18,6 +18,12 @@
 * Consider using Linux as the single most powerful IDE that exists.
 
 ---
+== Disclaimer
+One of the ugliest cans of worms you can open with developers is dictating their personal productivity tools.  IF YOU CAN AVOID IT AT ALL, AVOID IT!  Just leave this topic alone!  
+
+TODO.
+
+---
 == Rationale
 
 Linux serves two purposes:
