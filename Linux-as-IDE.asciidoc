@@ -17,6 +17,7 @@
 * Know that Linux--the entire system--functions as an IDE.
 * Consider using Linux as the single most powerful IDE available.
 * Plan for the learning curve.  Linux-as-IDE is also the hardest paradigm, to be sure.
+* Tier your development tool portfolio; give graphical IDEs to all developers; but don't restrict you're Linux access.
 
 ---
 == Disclaimers
