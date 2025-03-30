@@ -27,9 +27,9 @@ toc::[]
 == Disclaimers
 
 === Minimize Intervention
-One of the ugliest cans of worms you can open with developers is dictating their personal productivity tools:
+One of the ugliest cans of worms you can open with developers is dictating their personal productivity tools.
 
-WARNING: IF YOU CAN AVOID DICTATING DEVELOPER ENVIRONMENTS AT ALL, AVOID IT!  Just leave this topic alone!
+WARNING: *IF YOU CAN AVOID DICTATING DEVELOPER ENVIRONMENTS AT ALL, AVOID IT!*  Just leave this topic alone!
 
 However, organizations gain efficiency of developers are working on a reasonably consistent tool set, so some level of standardization is needed.  But do as little as possible, then stop.
 
