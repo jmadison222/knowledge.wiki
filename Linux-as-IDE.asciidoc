@@ -50,7 +50,7 @@ Forget Purpose #1. This topic is about Purpose #2.  For Purpose #2, the best ref
 
 image:https://github.com/user-attachments/assets/c96b7fc0-90d1-42cb-97be-5dd376082569[]
 
-It's fantastic.  If you want to use Linux as a productivity environment, you MUST get this book!
+It's fantastic.  If you want to use Linux as a productivity environment, you MUST get this book!  If you think there is a better one; that works too; as long as it focuses on Linux for productivity, not just as an operating system.
 
 
 === What is an IDE?
