@@ -29,7 +29,7 @@ toc::[]
 === Minimize Intervention
 One of the ugliest cans of worms you can open with developers is dictating their personal productivity tools.
 
-WARNING: *IF YOU CAN AVOID DICTATING DEVELOPER ENVIRONMENTS AT ALL, AVOID IT!*  Just leave this topic alone!
+WARNING: *If you can avoid dictating developer environments, avoid it!*  Just leave this topic alone!
 
 However, organizations gain efficiency from developers working on a reasonably consistent tool set, so some level of standardization is justified.  But do as little as possible, then stop.  Or get down to a multi-suite level then leave it at that, per the next point:
 
