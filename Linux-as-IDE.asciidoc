@@ -128,7 +128,7 @@ TODO.
 
 ---
 == Anti-patterns
-I mentioned at the start that I tend to work with graphical IDEs and Linux-as-IDE together in real time.  Here are some of the things I do in graphical IDEs that would be inefficient or essentially impossible in Linux-as-IDE:
+I mentioned at the start that I tend to work with graphical IDEs and Linux-as-IDE together in real time.  Here are some of the things I do in graphical IDEs that would be much more difficult in Linux-as-IDE:
 
 * *Database result sets* - Most real-world database tables are very wide, at least in analytics, where I spend most of my time.  Wide result sets can be scrolled through in a windowing IDE most more efficiently.  And typically can be more easily saved to files like Excel on a Windows client.  I find VSCode to be very good at this.
 * *Open-ended experimentation* - When I don't know what I'm doing, I find Jupyter Notebooks particularly useful.  They are very forgiving and empowering for confused humans.  Once the confusion is settled, then things can be moved more elegantly to command-line Python.
