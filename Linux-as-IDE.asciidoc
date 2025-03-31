@@ -52,7 +52,7 @@ Forget Purpose #1. This topic is about Purpose #2.  For Purpose #2, the best ref
 
 It's fantastic.  If you want to use Linux as a productivity environment, you MUST get this book!  If you think there is a better one; that works too; as long as it focuses on Linux for productivity, not just as an operating system.
 
-TIP: We're talking about Linux as a productivity environment, not as an operating system.
+TIP: This article is about Linux as a productivity environment, not as an operating system.
 
 === What is an IDE?
 
