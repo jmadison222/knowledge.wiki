@@ -26,8 +26,11 @@ toc::[]
 ---
 == Disclaimers
 
+=== Organizational focus
+This article is written with an organizational lens.  Think of a large company with hundreds, even thousands of developers.  Individuals reading this article may also benefit.  But the focus is on making the case for Linux-as-IDE in front of groups like Enterprise Architecture or Software Governance.
+
 === Minimize Intervention
-One of the ugliest cans of worms you can open with developers is dictating their personal productivity tools.
+One of the ugliest cans of worms an organization can open with developers is dictating their personal productivity tools.
 
 WARNING: *If you can avoid dictating developer environments, avoid it!*  Just leave this topic alone!
 
@@ -87,7 +90,7 @@ TIP: *Pay attention to "personal automation"*.  It is the one item that in the f
 ---
 
 === Short Answer
-The summary answer of how Linux-as-IDE delivers these is:
+Out of the box, Linux is a confusing mess.  With the proper level of configuration and automation, its power emerges.  Assume we're talking about a Linux environment configured by a development architect with Linux savvy that is about a 8 on a scale of 1 to 10.  Given that, the summary answer of how Linux-as-IDE delivers IDE functionality is:
 
 * *Project navigation* - TODO.
 * *Code editing* - TODO.
