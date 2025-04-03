@@ -92,14 +92,14 @@ TIP: *Pay attention to "personal automation"*.  It is the one item that in the f
 === Short Answer
 Out of the box, Linux is a confusing mess.  With the proper level of configuration and automation, its power emerges.  Assume we're talking about a Linux environment configured by a development architect with Linux savvy that is about a 8 on a scale of 1 to 10.  Given that, the summary answer of how Linux-as-IDE delivers IDE functionality is:
 
-* *Project navigation* - Tools like Ranger and the use of directory bookmarking allow extremely fast navigation.
-* *Code editing* - - The vi editor turns your entire keyboard into commands resulting in very efficient editing.
-* *Code execution* - The command prompt is literally the execution of Linux itself and is precisely where you reside on Linux.
-* *Code management* - The command line integrates directly with Git and adding your own Bash commands make source control instant.
-* *Extension provisioning* - You can install packages to Linux and they become part of the platform.
-* *Environment hooks* - Nearly everything in the industry has a command line interface, making them live right at your command prompt.
-* *Lifecycle awareness* - Using environmental variables, soft links, and path variables, everything is both connected and loosely coupled.
-* *Personal automation* - Bash functions and scripts can automate everything above meaning almost nothing is manual after a while.
+* *Project navigation* - Tools like Ranger and directory bookmarking navigate very quickly.
+* *Code editing* - - The vi editor turns your entire keyboard into commands.
+* *Code execution* - The command prompt is literally the execution of Linux itself.
+* *Code management* - The command line integrates directly with Git.
+* *Extension provisioning* - Installing Linux packages makes them part of the OS itself.
+* *Environment hooks* - Nearly everything in the industry has a command line interface.
+* *Lifecycle awareness* - Environmental variables and soft links keep everything loosely coupled.
+* *Personal automation* - Your own Bash functions and scripts let you automate everything.
 
 Each of these is expanded as its own section below.
 
