@@ -152,7 +152,7 @@ With good configuration: Very good.
 
 *With a career's worth of configuration:* Infinite.  There is simply no end to how much you can automate Linux.  The main reason for this is that you can compose Bash functions and scripts of other Bash functions and scripts you've written, so the sky is the limit.  
 
-Just one example; the slickest thing I've ever written is a command prompt for S3 on AWS.  AWS S3 syntax is brutal.  But for me, it behaves just like a Linux prompt.  It does this because I wrote an `s3` function that mapped AWS S3 commands to something more POSIX-like.  But I also wrote a `prompt` function that wraps any other command of mine and adds things like showing dynamic information in the prompt and the ability to use the up arrow to recall commands.  I put the `prompt` function around the `s3` function and thus had an S3 prompt.  
+Just one example; one of the slickest things I've ever written is a command prompt for S3 on AWS (not the most important or most powerful, just an amazing time saver).  AWS S3 syntax is brutal.  But for me, it behaves just like a Linux prompt.  It does this because I wrote an `s3` function that mapped AWS S3 commands to something more POSIX-like.  But I also wrote a `prompt` function that wraps any other command of mine and adds things like showing dynamic information in the prompt and the ability to use the up arrow to recall commands.  I put the `prompt` function around the `s3` function and thus had an S3 prompt.  
 
 But there's a lot going on, so I needed to colorize it, so I used the `clr` function that I wrote.  This allows for things like showing the local Linux directory in one color and the S3 location in another color.
 
