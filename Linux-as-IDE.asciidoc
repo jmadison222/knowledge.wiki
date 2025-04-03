@@ -129,22 +129,22 @@ Out of the box: Good.
 With good configuration: Very good.
 
 === Extension provisioning
-Out of the box: Tricky.
+*Out of the box:* Tricky.
 
-With good configuration: 
+*With good configuration:*
 
 === Environment hooks
-Out of the box: Elegant, but some learning curve.
+*Out of the box:* Elegant, but some learning curve.
 
-With good configuration: 
+*With good configuration:*
 
 === Lifecycle awareness
-Out of the box: N/a.
+*Out of the box:* N/a.
 
-With good configuration: Fluid.
+*With good configuration:* Fluid.
 
 === Personal automation
-Out of the box: None.  By definition.
+*Out of the box: None.*  By definition.
 
 *With good configuration:* All value here is rolled into the "good configuration" items above.  This item doesn't stand alone--it makes stronger all the points above.
 
