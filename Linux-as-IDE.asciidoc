@@ -96,7 +96,7 @@ Out of the box, Linux is a confusing mess.  With the proper level of configurati
 * *Code editing* - - The vi editor turns your entire keyboard into commands.
 * *Code execution* - The command prompt is literally the execution of Linux itself.
 * *Code management* - The command line integrates directly with Git.
-* *Extension provisioning* - Installing Linux packages makes them part of the OS itself.
+* *Extension provisioning* - Installing Linux packages makes them part of the system itself.
 * *Environment hooks* - Nearly everything in the industry has a command line interface.
 * *Lifecycle awareness* - Environmental variables and soft links keep everything loosely coupled.
 * *Personal automation* - Your own Bash functions and scripts let you automate everything.
