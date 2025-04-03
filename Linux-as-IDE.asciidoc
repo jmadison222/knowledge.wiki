@@ -150,7 +150,10 @@ I mentioned at the start that I tend to work with graphical IDEs and Linux-as-ID
 * *Git commit history* - I find source control systems very confusing.  Visualizing them helps a great deal.  The biggest one is commit history.  The Github plugin for VSCode presents the history very elegantly.
 * *More to come* - There are some other use cases, but the above are the big ones.  I'll add more as they come up.
 
+---
+== More Disclaimers
 
+* *Typing speed* - It helps to be a very fast typist.  I can type 90 words per minute.  To really maximize the value of Linux-as-IDE, you need to be able to touch type at least 60 words per minute.  If you can't do that, or if you're trying to standardize an organization on the assumption that most people can't, then that will lean in the direction of graphical IDEs.  But if you can do that, then vi becomes much more powerful, and getting around directories gets much faster.
 
 ---
 
