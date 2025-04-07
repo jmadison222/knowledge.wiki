@@ -12,7 +12,7 @@
 |
 
 ---
-What is the difference between a manager and a leader?  The best perspective I've encountered is from this Harvard Business Review article:
+Not all managers can lead.  Some individual contributors can lead well.  It is useful to separate the two notions so they can be measured and utilized independently.  The best bifurcation I've found is from this Harvard Business Review article:
 
 * *link:https://hbr.org/2004/01/managers-and-leaders-are-they-different[Leaders and Managers: Are They Different?]*
 
