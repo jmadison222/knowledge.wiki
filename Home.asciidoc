@@ -24,7 +24,7 @@ toc::[]
 
 ---
 == Business
-* *link:Leaders-Versus-Managers[Leaders Versus Managers]* - TODO.
+* *link:Leaders-Versus-Managers[Leaders Versus Managers]* - Not all managers can lead.  Some individual contributors can lead well.  It is useful to separate the two notions so they can be measured and utilized independently.
 
 ---
 == Life
