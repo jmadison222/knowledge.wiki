@@ -12,6 +12,11 @@
 |
 
 ---
+What is the difference between a manager and a leader?  The best perspective I've encountered is from this article:
+
+* *link:https://hbr.org/2004/01/managers-and-leaders-are-they-different[Leaders and Managers: Are They Different?]*
+
+The points in the article lend themselves to an efficient summary table--which the authors did not provide, so I made my own.  My summary is:
 
 [options="header"]
 |===
@@ -27,5 +32,7 @@
 | Have professional associates | Have friends and enemies
 | Create win-win situations | Win
 |===
+
+
 
 ---
