@@ -23,6 +23,10 @@ toc::[]
 
 
 ---
+== Business
+* *link:Leaders-Versus-Managers[Leaders Versus Managers] - TODO.
+
+---
 == Life
 
 * *link:Apollo-12[Apollo 12]* - Thirty-six seconds after liftoff, the Apollo 12 spacecraft was struck by lightning. The resulting power surge caused instrument malfunction, communication system failure, and telemetry data distortion. Mission control engineers on the ground scrambled to find solutions. The flight director prepared to abort the mission.
