@@ -12,7 +12,7 @@
 |
 
 ---
-What is the difference between a manager and a leader?  The best perspective I've encountered is from this article:
+What is the difference between a manager and a leader?  The best perspective I've encountered is from this Harvard Business Review article:
 
 * *link:https://hbr.org/2004/01/managers-and-leaders-are-they-different[Leaders and Managers: Are They Different?]*
 
