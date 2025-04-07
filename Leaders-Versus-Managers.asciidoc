@@ -1,0 +1,30 @@
+:sectnums:
+:toc: macro
+:toc-title:
+:toclevels: 2
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :warning:
+:warning-caption: :fire:
+
+| link:Home[Home] 
+|
+
+---
+
+|===
+| Managers | Leaders
+| Embrace process | Tolerate process
+| Narrow choices | Expand choices
+| Mitigate risk | See risk as opportunity
+| Reconcile differences | Have spirited interactions
+| Relate by role | Relate to individuals
+| Focus on how to make decisions | Focus on what decisions to make
+| Show objectivity | Have empathy
+| Reach the goal | Define the goal
+| Have professional associates | Have friends and enemies
+| Create win-win situations | Win
+|===
+
+---
