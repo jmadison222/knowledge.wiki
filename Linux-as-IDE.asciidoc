@@ -126,7 +126,7 @@ With good configuration: Excellent.  There are many tools for high-speed directo
 
 * *My 'to' Command* - I wrote this myself and open-sourced it.  It bookmarks directories with aliases.  Go to some long path, say "to set xyz", and it remembers that alias.  Then do "to xyz" from anywhere and it goes back to that place.  You can set multiple aliases per location.  Disk space is the only limit to the number of bookmarks you can set.
 
-* My 'b' Command* - Where 'b' just stands for 'back'.  It's very common to need to do 'cd ..'.  Instead I just type 'b' and Enter in rapid succession and it backs off.
+* *My 'b' Command* - Where 'b' just stands for 'back'.  It's very common to need to do 'cd ..'.  Instead I just type 'b' and Enter in rapid succession and it backs off.  You can set up an alias for this easily with your own favorite letter.  I have about a half dozen one-letter commands that move around like this.  Imagine your own and make them.
 
 
 === Code editing
