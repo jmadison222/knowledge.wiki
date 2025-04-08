@@ -105,11 +105,29 @@ Each of these is expanded as its own section below.
 
 ---
 == Details
+For all these items, I'm not even considering the graphical layers that many Linux flavors provide.  I imagine there is lots of functionality there, and that there are many advocates of it.  I'm still just staying at the command line.
 
 === Project navigation
-Out of the box: Terrible!
+Out of the box: Terrible!  By default, get dropped off at a prompt and you have to do lots of typing.
 
-With good configuration: Excellent.
+With good configuration: Excellent.  There are many tools for high-speed directory navigation.  My favorites are:
+
+* *Tab Autocomplete* - Most systems will have this by default, but if you type the first few letters of what you need, then press tab, it will complete as much as it can.  If you press tab twice, it will list all things that match what you've typed so far.
+
+* *The 'pushd' and 'popd' Commands* - 
+
+* *The '!$' Alias - It is very common for the last token of the last command to be needed again in the current command.  If you do 'wc foobar.txt' then 'cat !$', it will know you mean foobar.txt.  This is very handy for complicated file names.
+
+* *The up arrow and 'history' command* - 
+
+(Note that even by default, all of the above will work on most systems, so the command prompt isn't quite that terrible.  But I'm assuming the worst, in part because many of these basics are not known by new Linux users.)
+
+* *Ranger* - Allows for full-screen navigation of files and directories.  You move around directories with the arrow keys.  You open files by pressing Enter.  You can multi-select files and perform group operations on them.  It is colorized to represent lots of information.
+
+* *My 'to' Command* - I wrote this myself and open-sourced it.  It bookmarks directories with aliases.  Go to some long path, say "to set xyz", and it remembers that alias.  Then do "to xyz" from anywhere and it goes back to that place.  You can set multiple aliases per location.  Disk space is the only limit to the number of bookmarks you can set.
+
+* My 'b' Command* - Where 'b' just stands for 'back'.  It's very common to need to do 'cd ..'.  Instead I just type 'b' and Enter in rapid succession and it backs off.
+
 
 === Code editing
 Out of the box: Big learning curve.
