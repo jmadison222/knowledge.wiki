@@ -12,11 +12,11 @@
 |
 
 ---
-Strategy and tactics are both valuable, but the line between the two can be fuzzy.  This article from Harvard Business Review was about CRM tools:
+Strategy and tactics are both valuable, but the line between the two can be fuzzy.  This article from Harvard Business Review was about CRM tools but provided a great contrast between strategy and tactics:
 
 * *link:https://hbr.org/2004/11/crm-done-right[CRM Done Right]*
 
-Forget the CRM tools.  This article buried a great way of looking at strategy versus tactics.  My summary of it is:
+Forget the CRM tools.  Consider the contrast of strategy and tactics, as provided in a table from the article:
 
 [options="header"]
 |===
