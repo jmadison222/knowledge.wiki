@@ -14,7 +14,7 @@
 [[top]]
 
 ---
-We live in a knowledge economy, yet most organizations are terrible at knowledge management (KM).  Here are my top learnings from decades of KM work in the technology domain in the financial services sector.  If you need to build a KM platform for your team, department, or enterprise, use this list as your starting point.  These are design, governance, and process recommendations.  What technology you may choose is up to you.
+We live in a knowledge economy, yet most organizations knowledge management (KM) challenging.  Here are my top learnings from decades of KM work in the technology domain in the financial services sector.  If you need to build a KM platform for your team, department, or enterprise, use this list as your starting point.  These are design, governance, and process recommendations.  What technology you may choose is up to you.
 
 toc::[] 
 
