@@ -189,7 +189,7 @@ For the sake of not bloating the automation topic above, only "personal automati
 
 By putting agreed upon automation into system directories (or hooking it into login profiles, etc.), such functionality becomes available to anyone on the Linux server, thus putting teams in a consistent state.
 
-By putting such functionality into the Linux machine images that build the servers, the functionality can be available across an entire fleet of Linux servers, thus putting large departments or the entire organization in a consistent development state.  This is not academic--we did precisely this in an organization and reached over 1,000 users, putting them all in a uniform Linux-as-IDE environment.
+By putting such functionality into the Linux machine images that build the servers, the functionality can be available across an entire fleet of Linux servers, thus putting large departments or the entire organization in a consistent development state.  This is not academic--we did precisely this in an organization and reached over 1,000 users, putting them all in a uniform Linux-as-IDE environment.  (TODO: Cite my two patents on this here.)
 
 And yet, the Linux paradigm in no way prevents teams from layering on their own specifics on top of the organizational consistency, nor does it prevent individual from layering on their specifics on top of the organizational and team consistency.  It provides the best of all worlds.  Again, this is not academic--my local team had a unified environment that ran on the enterprise environment and I put all my personal hooks on top of that, and it all ran as as one flat, integrated environment.  The elegance is hard to overstate.
 
