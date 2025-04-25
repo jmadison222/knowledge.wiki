@@ -20,7 +20,7 @@ toc::[]
 
 * Know that Linux--the entire system--functions as an IDE.
 * Consider using Linux as the single most powerful IDE available.
-* Plan for the learning curve.  Linux-as-IDE is also the hardest paradigm, to be sure.
+* Plan for the learning curve.  Linux-as-IDE is also the hardest IDE paradigm, to be sure.
 * Embrace the "and"; use both graphical IDEs and Linux-as-IDE, each for their respective strengths.
 
 ---
