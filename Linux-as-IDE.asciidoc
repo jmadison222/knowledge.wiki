@@ -198,6 +198,8 @@ WARNING: But wait!  There's still more...
 
 And yet, the Linux paradigm in no way prevents teams from layering on their own specifics on top of the organizational consistency, nor does it prevent individual from layering on their specifics on top of the organizational and team consistency.  It provides the best of all worlds.  Again, this is not academic--my local team had a unified environment that ran on the enterprise environment and I put all my personal hooks on top of that, and it all ran as as one flat, integrated environment.  The elegance is hard to overstate.
 
+image: https://github.com/user-attachments/assets/a4007e2e-f24f-4f8e-9205-c9b3cda03e3a[]
+
 ---
 == Anti-patterns
 I mentioned at the start that I tend to work with graphical IDEs and Linux-as-IDE together in real time.  Here are some of the things I do in graphical IDEs that would be much more difficult in Linux-as-IDE:
