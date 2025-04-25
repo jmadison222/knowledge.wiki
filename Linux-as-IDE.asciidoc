@@ -108,7 +108,7 @@ Each of these is expanded as its own section below.
 For all these items, I'm not even considering the graphical layers that many Linux flavors provide.  I imagine there is lots of functionality there, and that there are many advocates of it.  I'm still just staying at the command line.
 
 === Project navigation
-*Out of the box: Terrible!* - By default, get dropped off at a prompt and you have to do lots of typing.
+*Out of the box: Terrible!* - By default, you get dropped off at a prompt and you have to do lots of typing.
 
 *With good configuration: Excellent.* - There are many tools for high-speed directory navigation.  My favorites are:
 
