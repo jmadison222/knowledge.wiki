@@ -25,13 +25,15 @@ Some may be useful to you.  Some may not.
 * *The Mythical Man Month* by Fred Brooks - TODO.
 * *The Pragmatic Programmer* by Hunt and Thomas - TODO.
 * *The Little Book of Talent* by Daniel Coyle - TODO.
-* *Now, Discover Your Strengths
-* *The Linux Command Line
-* *Sources of Power
+* *Now, Discover Your Strengths* by TODO - TODO.
+* *The Linux Command Line* by TODO - TODO.
+* *9 Things Successful People Do Differently* by Harvard Business Review - TODO.
+* *Sources of Power* by TODO - TODO.
 * *The Essential Drucker* by Peter Drucker - TODO.
 * *Give and Take* by Adam Grant - TODO.
 * *English 2600* by Joseph C. Blumenthal - TODO.
 * *The Decision Book* by Krogerus and Tschappeler - TODO.
+* *The Oxford Essential Guide to Writing* by Thomas S. Kane - TODO.
 
 
 
