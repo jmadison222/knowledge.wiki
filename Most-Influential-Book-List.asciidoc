@@ -20,8 +20,11 @@ These are the most influential books I've read, ranked in order across my lifeti
 I have considered grouping them by topic, but decided to have a single ranking, though it causes many apples-and-oranges topic shifts.
 
 * *Animal Counting Book* by Golden Press - My first math book, as it were.  My mother said I would ask her to read it over and over and over and over.  I consider it the foundation of my love of math.
+
 * *The Lorax* by Dr. Seuss - The best business book for kids.  The book is framed as business versus the environment.  The real lesson is that a business that relies on natural resources, and then fails to manage those resources, puts itself out of business.  Good business management protects the slice of the environment it owns--because it is the self-interest of the business to do so.
-* *Renascence* by Edna St. Vincent Millay - TODO.
+
+* *Renascence* by Edna St. Vincent Millay - A poem of 256 lines with nearly perfect rhyme and meter.  Millay wrote it when she was only 14.  It is the story of death and rebirth with nothing but one's own mindset about the world.  I was in detention in high school and didn't bring anything to read--which was a requirement of being in detention.  So I picked a random book off the shelf, which contained this poem, and I have loved poetry ever since.
+
 * *Atlas Shrugged* by Ayn Rand - TODO.
 * *Computability Theory* - TODO.
 * *The Mythical Man Month* by Fred Brooks - TODO.
