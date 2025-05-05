@@ -39,7 +39,10 @@ I have considered grouping them by topic, but decided to have a single ranking, 
 * *English 2600* by Joseph C. Blumenthal - TODO.
 * *The Decision Book* by Krogerus and Tschappeler - TODO.
 * *The Oxford Essential Guide to Writing* by Thomas S. Kane - TODO.
-
+* *Power* by Jeffrey Pfeffer - TODO.
+* *David and Goliath* by Malcolm Gladwell - TODO.
+* *Superforecasting* by Philip E. Tetlock - TODO.
+* *Freakonomics* by Levitt and Dubner - TODO.
 
 
 
