@@ -14,6 +14,8 @@
 [[top]]
 
 ---
+== Publications and Presentations
+
 These are presentations and publications I've put into the public domain.  I did these early in my career, mostly to prove I could.  But publishing is brutal, and traveling gets old, so now I mostly get joy from just focusing on my day job.
 
 They are ranked in order of wow factor.  The first few I consider career-level accomplishments.  Some of the later ones were just interesting opportunities to share experiences.
@@ -21,7 +23,7 @@ They are ranked in order of wow factor.  The first few I consider career-level a
 These are all documents that will download.  After clicking, check the downloads section of your browser.
 
 ---
-== Really Awesome
+=== Really Awesome
 
 *link:https://github.com/jmadison222/knowledge/raw/main/content/writings/IEEE%20-%20Agile%20Architecture%20Interactions.pdf[IEEE - Agile Architecture Interactions]* - It was obvious in my college years that ACM and IEEE were the two most impressive places to be published.  Then IEEE had a call for papers on the topic of Agile and Architecture at the very time I was the main company trainer on Agile, and had been an architect on the Enterprise Architecture team for several years.  So I wrote a paper, and it got published!  Well, yeah, there was also that part about re-re-re-re-writing it only to get slammed by the peer review and re-re-re-re-write it.  I try to block that part out.
 
@@ -32,7 +34,7 @@ These are all documents that will download.  After clicking, check the downloads
 *link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Oracle%20Technical%20Network%20-%20Building%20a%20Hybrid%20Data%20Warehouse%20Model.pdf[Oracle Technical Network - Building a Hybrid Data Warehouse Model]* - My Master's thesis detailed how to combine normalized and dimensional modeling into a single schema.  It was 10,000 words.  I mashed it down under 3,000 to get it published on OTN--and didn't lose any content, which tells you how bloated academic writing is!  And they paid me $2,500, which I wasn't expecting at all--I just wanted bragging rights.
 
 ---
-== Pretty Cool
+=== Pretty Cool
 
 *link:https://github.com/jmadison222/knowledge/raw/main/content/writings/BIJ%20-%20SOA%20Versus%20Service%20Chaos.pdf[BIJ - SOA Versus Service Chaos]*
 
@@ -52,3 +54,8 @@ These are all documents that will download.  After clicking, check the downloads
 
 *link:https://github.com/jmadison222/knowledge/raw/main/content/writings/Oracle%20Technical%20Network%20-%20Multi-Terabyte%20Database%20Migration.pdf[Oracle Technical Network - Multi-Terabyte Database Migration]* - Back in the days when a terabyte was a large amount of data, a very skilled DBA and I did a number of migrations of large databases.  He was the brains of the operation, but I handled the application layer and organized the project, so we published the approach together on OTN.
 
+---
+== Patents
+I have thirteen patents.  Some pending.  Most active.  A few expired.  I'll list them here at some point.
+
+---
