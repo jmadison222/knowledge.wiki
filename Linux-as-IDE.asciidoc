@@ -49,7 +49,7 @@ Linux serves two purposes:
 . *An operating system* - A place to connect networks, mount drives, run databases, and do infrastructure work in general.
 . *A productivity environment* - A place to leverage the infrastructure built in Purpose #1 to deliver business solutions.
 
-Forget Purpose #1. This topic is about Purpose #2.  For Purpose #2, the best reference I've found is this one:
+Forget Purpose #1. This topic is about Purpose #2.  For Purpose #2, the best reference I've found is "The Linux Command Line" by William Shotts:
 
         image:https://github.com/user-attachments/assets/a846a94e-5bfc-4dc8-9b9b-06222685c203[]
 
