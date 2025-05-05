@@ -17,21 +17,21 @@
 == The List
 Some may be useful to you.  Some may not.
 
-* Animal Counting Book
-* The Lorax
-* Renascence
-* Atlas Shrugged
-* Computability Theory
-* The Mythical Man Month
-* The Pragmatic Programmer
-* The Little Book of Talent
-* Now, Discover Your Strengths
-* The Linux Command Line
-* Sources of Power
-* The Essential Drucker
-* Give and Take by Adam Grant - TODO.
-* English 2600 by Joseph C. Blumenthal - TODO.
-* The Decision Book by Krogerus and Tschappeler - TODO.
+* *Animal Counting Book* - 
+* *The Lorax
+* *Renascence
+* *Atlas Shrugged
+* *Computability Theory
+* *The Mythical Man Month
+* *The Pragmatic Programmer
+* *The Little Book of Talent
+* *Now, Discover Your Strengths
+* *The Linux Command Line
+* *Sources of Power
+* *The Essential Drucker* by Peter Drucker - TODO.
+* *Give and Take* by Adam Grant - TODO.
+* *English 2600* by Joseph C. Blumenthal - TODO.
+* *The Decision Book* by Krogerus and Tschappeler - TODO.
 
 
 
