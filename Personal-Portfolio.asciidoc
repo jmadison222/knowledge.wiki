@@ -36,7 +36,7 @@ These are all documents that will download.  After clicking, check the downloads
 ---
 === Pretty Cool
 
-*link:https://github.com/jmadison222/knowledge/raw/main/content/writings/BIJ%20-%20SOA%20Versus%20Service%20Chaos.pdf[BIJ - SOA Versus Service Chaos]*
+*link:https://github.com/jmadison222/knowledge/raw/main/content/writings/BIJ%20-%20SOA%20Versus%20Service%20Chaos.pdf[BIJ - SOA Versus Service Chaos]* - When service oriented architecture (SOA) was at the peak of the hype curve, I was doing lots of it--so was everyone else.  I was at a happy hour and ran into a former coworker who was now also doing SOA.  We both agreed that if you just publish lots of services, you don't have an architecture.  But what exactly did that mean?  We didn't have time to dig into it.  But it made me think.  The results of that thinking became this article.  It's the list of specific things to look for in a portfolio of services to determine if you have a planned architecture or general chaos.
 
 *link:https://github.com/jmadison222/knowledge/raw/main/content/writings/VLCS%20-%20Overview%20v2.0.pdf[VLCS - Overview v2.0]*
 
