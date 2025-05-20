@@ -28,6 +28,8 @@ toc::[]
 == Business
 * *link:Leaders-Versus-Managers[Leaders Versus Managers]* - Not all managers can lead.  Some individual contributors can lead well.  It is useful to separate the two notions so they can be measured and utilized independently.  The best bifurcation I've found is from this Harvard Business Review article.
 
+* *link:Strategy-Versus-Tactices[Strategy Versus Tactics]* - Strategy and tactics are both valuable, but the line between the two can be fuzzy. This article from Harvard Business Review was about CRM tools but provided a great contrast between strategy and tactics.  Forget the CRM tools. Consider the contrast of strategy and tactics, as provided in a table from the article.
+
 ---
 == Life
 
