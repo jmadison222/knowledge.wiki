@@ -10,6 +10,7 @@
 
 | link:Home[Home] 
 | link:https://www.accuweather.com/en/us/windsor/06095/daily-weather-forecast/2208581?page=0[Weather]
+| link:http://amazon.com[Amazon]
 |
 
 [[top]]
