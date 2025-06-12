@@ -180,9 +180,6 @@ Further, I had written a `cache` function that remembers things.  So I built tha
 
 The `cache` command is used by dozens of other scripts of mine, and the `clr` command is used by even more to colorize everything I do.  I'm at a point after 30 years on Linux that I can bang out new functions with slick functionality where much of what it does is just building on functions I've had stable for years.
 
-And this is not just personal, but departments and entire organizations can get this lift too.  The first thing I do when I come into a new team if install all these functions if nothing else is in place that does it.  Imagine the joy of junior people who need to navigate S3 when they learn how to use my prompt (which also echoes back all the underlying AWS syntax in case someone needs the native commands; great for learning).
-
-
 ---
 == Organizational Automation
 
