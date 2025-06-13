@@ -168,7 +168,7 @@ With good configuration: Very good.
 
 *With great configuration:* All value here is rolled into the "great configuration" items above.  This item doesn't stand alone--it makes stronger all the points above.
 
-WARNING: Watch this next item.  Here it comes...
+WARNING: Watch this next item, this is where it gets really powerful...
 
 *With a career's worth of configuration:* Infinite.  There is simply no end to how much you can automate Linux.  The main reason for this is that you can compose Bash functions and scripts of other Bash functions and scripts you've written, so the sky is the limit.  
 
@@ -180,10 +180,10 @@ Further, I had written a `cache` function that remembers things.  So I built tha
 
 The `cache` command is used by dozens of other scripts of mine, and the `clr` command is used by even more to colorize everything I do.  I'm at a point after 30 years on Linux that I can bang out new functions with slick functionality where much of what it does is just building on functions I've had stable for years.
 
+WARNING: Keep reading, it gets even more extreme...
+
 ---
 == Organizational Automation
-
-WARNING: Keep reading, this is gonna' get crazy!
 
 ++++
 <p align="center"><img src="https://github.com/user-attachments/assets/a4007e2e-f24f-4f8e-9205-c9b3cda03e3a"></p>
