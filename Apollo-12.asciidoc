@@ -19,30 +19,6 @@
 <p align="center"><img src="https://github.com/jmadison222/knowledge/blob/main/images/apollo/image001.jpg"></p>
 ++++
 
-++++
-<div class="container">
-    <img src="https://github.com/jmadison222/knowledge/blob/main/images/apollo/image001.jpg">
-    <p>Your text content goes here. This text will flow around the image.</p>
-</div>
-++++
-
-++++
-<style>
-.image-left {
-    float: left;
-    margin-right: 15px;
-}
-</style>
-
-    <img src="https://github.com/jmadison222/knowledge/blob/main/images/apollo/image001.jpg">
-<p>
-This is a paragraph of text that will wrap around the image on the left side.
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. ...
-</p>
-++++
-
-
-
 *Thirty-six seconds after liftoff, the Apollo 12 spacecraft was struck by lightning.*  The resulting power surge caused instrument malfunction, communication system failure, and telemetry data distortion. Mission control engineers on the ground scrambled to find solutions.  The flight director prepared to abort the mission.
 
 Engineer John Aaron calmly instructed the astronauts, "Flight, try SCE to 'Aux'".  Aaron's fellow mission control engineers were baffled.  The flight director on the ground and the communications astronaut in the spacecraft asked Aaron to repeat the instruction.
