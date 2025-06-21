@@ -137,8 +137,8 @@ Under review.
 
 
 
-=== Write in the pyramid style, put the most important things first
-Under review.
+=== Write in pyramid style, put the most important things first
+Whether within a site, a page, a paragraph--sometimes even a sentence, put the most important part first, then the second, third, and so on, with the least important things last.  This is the opposite of how most people write, where they build up the details before reaching the climax of the story.  People write this way because life tends to unfold this way--lots of little details that finally culminate in a big event.  When managing knowledge, this is not efficient.  Tell the reader the point first, then unfold the details in case they're interested.  This allows the reader to stop when they no longer care about the details.  Balance this rule with the one about story telling--since sometimes stories are better; but most of the time, write in pyramid style.
 
 
 
