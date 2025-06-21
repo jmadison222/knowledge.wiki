@@ -58,32 +58,20 @@ Who will be using this environment, and what does success look like for them?  T
 === Provide a view on recent changes
 When your knowledge platform is new and exciting, you'll show the whole thing off and everyone will have an ocean to explore.  Once consumers become stable and know the content, they won't want to wade through an ocean to see what changed.  Provide a mechanism to summarized what changed on some recurring basis such as monthly or quarterly.  It doesn't have to be fancy.  Just links to the new or changed thing and a brief description.
 
-
-
 === Require communications and operations through the knowledge platform
 Under review.
 
-
-
 === Fight junk using a proactive process.
-Under review.
-
-
+Most sites tend to accumulate obsolete or forever-draft content.  Get rid of this early and often.  Don't wait for "some day", which will never come.  Do such things as requiring the elimination of junk as part of routine publication or review processes.  If something has been draft forever, ask if it should be eliminated.  Rather than having junk scattered everywhere, put all the junk on one or a few pages specifically designed to manage junk and don't make it easily discover through the main user experience.  In general, just have an attitude of intolerance for the small flaws that are often ignored and get rid of them sooner rather than later.
 
 === Standardize and provide a recommendation level
 In any significant knowledge repository, there will be a Pareto distribution of value among the topics.  Mark the important topics so that people know what they are.  Or create some kind of hub that connects to the most important pages.  If you don't have some mechanism of indicating the more or less important topics, the more important ones will get lost among the less important ones.  The front page is a special kind of hub, so use it to put the most important topics in front of the user.  If you're buying a platform, look for a mechanism to allow voting as that meets the recommendation function.
 
-
-
 === Be aware of the knowledge producer/consumer paradox
 Under review.
 
-
-
 === Make knowledge management an explicit objective
 Under review.
-
-
 
 ---
 == Navigation
