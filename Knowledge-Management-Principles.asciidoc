@@ -26,17 +26,17 @@ In a knowledge economy, applying knowledge __is__ the work.  But often, the deli
 
 Within any given knowledge artifact, there are also lower-level details that are critical but can get lost.  Again with the accounting example, what are the formulas that generated those numbers?  Don't let knowledge work be "done" unless that lower-level knowledge is also captured.  This higher-level and lower-level knowledge is 80% of the knowledge you're missing without a serious knowledge management process.  Only 20% of knowledge is embedded in the core knowledge artifacts.
 
-link:#top[Top]
+
 
 === Allocate serious time to doing knowledge management right
 The capturing of that higher-level and lower-level knowledge is not trivial.  It will take some serious work, and needs to be called out as a deliverable.  Don't ask people to bury the work in their day job without making time in their day job.
 
-link:#top[Top]
+
 
 === Capture knowledge as it happens because it evaporates quickly
 Under review.
 
-link:#top[Top]
+
 
 === Know your customer and what they need
 Who will be using this environment, and what does success look like for them?  This will often define who you assign to the effort and how you pitch the value to the consuming areas when you're done.  This will also feed directly into the persona conversation later.  This customer work is directional, where the personas will be much more specific.  The thing you will deliver them, in the loosest sense, is knowledge.  But what will they do with that knowledge?  And then one step beyond that, how does that action make them more successful in their work?  That is where you'll be deriving value from all this work, so you need it as an anchor point early on.
@@ -53,37 +53,37 @@ Who will be using this environment, and what does success look like for them?  T
 (
 ```
 
-link:#top[Top]
+
 
 === Provide a view on recent changes
 When your knowledge platform is new and exciting, you'll show the whole thing off and everyone will have an ocean to explore.  Once consumers become stable and know the content, they won't want to wade through an ocean to see what changed.  Provide a mechanism to summarized what changed on some recurring basis such as monthly or quarterly.  It doesn't have to be fancy.  Just links to the new or changed thing and a brief description.
 
-link:#top[Top]
+
 
 === Require communications and operations through the knowledge platform
 Under review.
 
-link:#top[Top]
+
 
 === Fight junk using a proactive process.
 Under review.
 
-link:#top[Top]
+
 
 === Standardize and provide a recommendation level
 In any significant knowledge repository, there will be a Pareto distribution of value among the topics.  Mark the important topics so that people know what they are.  Or create some kind of hub that connects to the most important pages.  If you don't have some mechanism of indicating the more or less important topics, the more important ones will get lost among the less important ones.  The front page is a special kind of hub, so use it to put the most important topics in front of the user.  If you're buying a platform, look for a mechanism to allow voting as that meets the recommendation function.
 
-link:#top[Top]
+
 
 === Be aware of the knowledge producer/consumer paradox
 Under review.
 
-link:#top[Top]
+
 
 === Make knowledge management an explicit objective
 Under review.
 
-link:#top[Top]
+
 
 ---
 == Navigation
@@ -91,7 +91,7 @@ link:#top[Top]
 === Publish a single, well-defined entry point
 Under review.
 
-link:#top[Top]
+
 
 === Define personas and build user experiences around them
 Under review.  If nothing else, these are the three most common personas, so start here:
@@ -102,27 +102,27 @@ Under review.  If nothing else, these are the three most common personas, so sta
 
 You will pretty much always want the first one.  The second one is common.  The third one only happens when your widgets are big enough to be built and operated by different people or groups.
 
-link:#top[Top]
+
 
 === Define your dominate taxonomy and make it your physical storage structure
 Under review.
 
-link:#top[Top]
+
 
 === Define one to three secondary taxonomies and implement them as views
 Under review.
 
-link:#top[Top]
+
 
 === Favor flat over nested and space-adjacent over time-adjacent
 Under review.
 
-link:#top[Top]
+
 
 === Keep links stable across the draft/publish/history lifecycle
 Under review.
 
-link:#top[Top]
+
 
 ---
 == Authoring Content
@@ -130,42 +130,42 @@ link:#top[Top]
 === Allow community comments, rating, and editing.
 Under review.
 
-link:#top[Top]
+
 
 === Say any one piece of information exactly once then reuse it
 Under review.
 
-link:#top[Top]
+
 
 === Write in the pyramid style, put the most important things first
 Under review.
 
-link:#top[Top]
+
 
 === Tell people what to do, the purpose of knowledge is action
 Writing in the context of KM is not the same as writing a novel.  It's not even like writing a technical book.  Most KM work is for the purpose of making people productive in some context, typically a business environment.  Your reader is trying to get something done and is short on time.  They generally appreciate just being told what to do, so tell them.  If you're chosen to author KM content, it's because you're a trusted expert.  As the expert, get bossy.  Tell people what to do.  They will appreciate it.  The next two points are specific ways to do this.
 
-link:#top[Top]
+
 
 === Use strong verbs as they reinforce the sense of action.
 Under review.
 
-link:#top[Top]
+
 
 === Write in the second person so you're addressing the reader directly
 Under review.
 
-link:#top[Top]
+
 
 === Tell a compelling story, non-fiction doesn't have to be dry
 Under review.
 
-link:#top[Top]
+
 
 === Go on vacation without anyone having to call you
 Under review.
 
-link:#top[Top]
+
 
 ---
 == Authoring Mechanics
@@ -175,36 +175,36 @@ Consider the table of contents on this very page.  Consider the wording of the s
 
 The table of contents is a page level notion, but the concept extends to other hierarchical summary opportunities.  Things such as index pages or hub pages lend themselves to this pattern.  Don't just make your page-level tables of contents have this summarizing power, but do it with any construct that is well positioned to summarize the things to which it refers.
 
-link:#top[Top]
+
 
 === Explain every link so newbies don't have to guess
 Under review.
 
-link:#top[Top]
+
 
 === Add hot links at the top of the page so the experienced don't have to scroll
 Under review.
 
-link:#top[Top]
+
 
 === Make both a picture AND a thousand words as they tell different stories
 The old expression is, "A picture is worth a thousand words."  Actually, both are useful, and because they each serve a different purpose, both should be used.  A picture generally facilitates conceptual understanding.  Lots of well-written words facilitates precision, execution, and repeatability.  You need both.  Start with pictures to capture the essence and build understanding, and to satisfy those who only need that and really don't need to read your text.  Then build out the idea in detail with the text.
 
-link:#top[Top]
+
 
 === Don't hyperlink excessively since they are prone to breaking over time
 Links are a great way to connect information, but they can be overdone.  Resist the urge to put links everywhere.  Link in strategic locations, generally more toward the top of any given page.  Link to things that are generally expected to be stable.  Where a specific item is within a larger page, consider naming the location and linking to the higher level.  For example if "How to Polish a Widget" is on the "Widget" page, rather than link to the nested area, just link to the "Widget" page and tell the reader to find the "How to Polish a Widget" section.  When a knowledge environment is young, users will find this a bit more work, and it is, but it is more stable over time.  Even if you change the title of the topic to "How to Make a Widget Shiny", a reasonable reader can figure it out.  But a broken link is just broken.
 
-link:#top[Top]
+
 
 === Bullet and enumerate liberally to prevent wall-of-text experiences
 Under review.
 
-link:#top[Top]
+
 
 === Format consistently and beautifully, great content deserves great formatting
 Under review.
 
-link:#top[Top]
+
 
 ---
