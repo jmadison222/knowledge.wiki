@@ -151,9 +151,7 @@ Under review.
 
 
 === Go on vacation without anyone having to call you
-Under review.
-
-
+This is my favorite!  It's the measure of success.  If you've managed all your knowledge correctly, people should be able to leave you alone, including for days when you're away.  Knowledge management is, of course, good for the organization, and the value to the organization is why you're paid to do it.  But also, all the knowledge experts, having codified their knowledge in the platform, are now much less of a key person dependency and can go away without the organization hitting bumps without them.
 
 ---
 == Authoring Mechanics
