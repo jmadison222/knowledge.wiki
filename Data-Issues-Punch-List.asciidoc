@@ -47,5 +47,17 @@ toc::[]
 . Using min() or max() to conveniently ignore non-unique values when grouping data.
 . Painfully pivoting data in the database when fine-grain data would have done it elegantly in a BI tool.
 . Using the whole row as a key when trying to find an actual business key is too hard.
+. Manipulating data in a 3GL like Python when it would have been more elegant and understandable in SQL.
+. Data transformations with zero documentation.
+. Machine generated column names that give you no clue what the data is you're looking at.
+. Wedging data into brutally normalized models making Humpty Dumpty impossible to put back together.
+. Using Data Vault anywhere other than the 2% of the time it might be useful.
+. Control characters in text files.
+. Strange combinations of commas and quotes in CSV files that make it impossible to parse.
+. Fitting hierarchical structures like XML or JSON into a relational database.
+. EBCDIC data with packed decimals, implied decimals, redefines, occurs varying, and other space saving nightmares.
+
+
+
 
 
