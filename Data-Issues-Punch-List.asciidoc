@@ -46,6 +46,6 @@ toc::[]
 . Systems using the same codes to bucket different money across business lines then having to reconcile at the enterprise level.
 . Using min() or max() to conveniently ignore non-unique values when grouping data.
 . Painfully pivoting data in the database when fine-grain data would have done it elegantly in a BI tool.
-
+. Using the whole row as a key when trying to find an actual business key is too hard.
 
 
