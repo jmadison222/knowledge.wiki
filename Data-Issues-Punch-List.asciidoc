@@ -44,6 +44,8 @@ toc::[]
 * Having major highways run right through the beach and into the ocean in a geospatial system.
 * Having vehicle trips that never end or jump to random places in a vehicle monitoring system.
 * Systems using the same codes to bucket different money across business lines then having to reconcile at the enterprise level.
+* Using min() or max() to conveniently ignore non-unique values when grouping data.
+* Painfully pivoting data in the database when fine-grain data would have done it elegantly in a BI tool.
 
 
 
