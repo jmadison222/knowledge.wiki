@@ -43,7 +43,7 @@ toc::[]
 . Capturing the age of something instead of it's start date and then never updating the age.
 . Having major highways run right through the beach and into the ocean in a geospatial system.
 . Having vehicle trips that never end or jump to random places in a vehicle monitoring system.
-. Systems using the same codes to bucket different money across business lines then having to reconcile at the enterprise level.
+. Using the same codes to bucket different money across departments then having to do enterprise reconciliation.
 . Using min() or max() to conveniently ignore non-unique values when grouping data.
 . Painfully pivoting data in the database when fine-grain data would have done it elegantly in a BI tool.
 . Using the whole row as a key when trying to find an actual business key is too hard.
@@ -56,6 +56,9 @@ toc::[]
 . Strange combinations of commas and quotes in CSV files that make it impossible to parse.
 . Fitting hierarchical structures like XML or JSON into a relational database.
 . EBCDIC data with packed decimals, implied decimals, redefines, occurs varying, and other space saving nightmares.
+. Unicode being able to represent anything while the system you're on handles far less than "anything".
+
+
 
 
 
