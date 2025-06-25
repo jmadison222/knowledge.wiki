@@ -1,0 +1,40 @@
+:sectnums:
+:toc: macro
+:toc-title:
+:toclevels: 2
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :warning:
+:warning-caption: :fire:
+
+| link:Home[Home] 
+|
+
+---
+TODO.
+
+toc::[]
+
+---
+* Primary keys that don't match.
+* Hierarchies that don't roll up.
+* Not null fields with null values.
+* Data that should have loaded but didn't.
+* Data that should have loaded once but loaded twice.
+* Numeric fields with formatting in them.
+* Columns with multiple meanings.
+* Data with a proprietary encoding when an industry encoding was available.
+* Dates encoded as strings making date logic harder.
+* Structured data put into free-form text fields in various ways.
+* Strings being left-justified in some systems and right-justified in others.
+* Intelligent keys tightly coupled to the business process.
+* Surrogate keys with accidental intelligence actually used downstream.
+* Sequential numbers with gaps.
+* The number 1 being used to mean "option 1" or "1 dollar" in the same field.
+* An unexpectedly common value turning out to be the first one in the front-end drop down.
+* Not bothering to select an existing customer from an MDM system and just entering him again.
+* Finding that 12345 is a very common ZIP code in Connecticut, where all ZIPs start with "06".
+* Finding that 06111 is a very common ZIP code in Connecticut, when it's a fairly rural area.
+* Having different systems use similar wildcards, but with different characters.
+* Having only the aggregated value when you need the finer grain value.
