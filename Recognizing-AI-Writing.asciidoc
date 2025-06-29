@@ -27,7 +27,7 @@ The list is from the excellent video by Evan Edinger:
 
 * *No Personal Specifics* - The AI almost never tells you personal specifics because it has none.  Humans not only have them and tell you, but they will often _lead_ with the personal aspects.  My son and I rode on the train into Boston.  His favorite part of the ride was all the balls he saw on the side of the tracks where kids hit them in but couldn't retrieve them.  The AI would likely tell you how many millions of riders per year that train carries.
 
-* *Bad Metaphors* - The AI mixes metaphors because it doesn't understand the subtle nature of the interaction between the literal truth and implied meaning.
+* *Bad Metaphors* - Mixed metaphors are the black sheep of the literary toolbox that derail the train of thought before it even leaves the harbor.  The AI mixes metaphors because it doesn't understand the subtle nature of the interaction between the literal truth and implied meaning.  They're not usually as bad as the first sentence, which I got from ChatGPT by asking "what's an example of a mixed metaphor about mixed metaphors", but they are frequently subtly off.
 
 ---
 == General Problems
