@@ -18,7 +18,7 @@ toc::[]
 
 ---
 == Source
-The discussion here is inspired by the following video.  And the bullet list is taken almost entirely from it, then mixed in with my own thoughts.  The vido is here:
+The discussion here is inspired by the following video.  And the bullet list is taken almost entirely from it, then mixed in with my own thoughts, particularly my grouping and ranking around the bullet items.  The vido is here:
 
 * *link:https://www.youtube.com/watch?v=9Ch4a6ffPZY[I Can Spot AI Writing Instantly — Here’s How You Can Too]* - The video source for the list that follows.
 
