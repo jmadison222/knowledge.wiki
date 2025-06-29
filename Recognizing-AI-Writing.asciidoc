@@ -1,14 +1,40 @@
+:sectnums:
+:toc: macro
+:toc-title:
+:toclevels: 2
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :warning:
+:warning-caption: :fire:
 
+| link:Home[Home] 
+|
 
+---
+Introduction.
 
-https://www.youtube.com/watch?v=9Ch4a6ffPZY
+toc::[]
+
+---
+== Source
+The list is from the excellent video by Evan Edinger:
+
+* link:https://www.youtube.com/watch?v=9Ch4a6ffPZY[I Can Spot AI Writing Instantly — Here’s How You Can Too]* - The video source for the list that follows.
+
+---
+== Systemic Problems
 
 * *No Personal Specifics* - TODO.
-* *Use of the Em Dash* - TODO.
+* *Bad Metaphors* - TODO.
+
+---
+== General Problems
+
 * *Parallel Sentence Structure* - TODO.
+* *Praising the Reader* - TODO.
 * *Use of Triples* - TODO.
 * *Big Words* - TODO.
 * *Empty Words* - TODO.
-* *Praising the Reader* - TODO.
-* *Bad Metaphors* - TODO.
+* *Use of the Em Dash* - TODO.
 * *Repetition* - TODO.
