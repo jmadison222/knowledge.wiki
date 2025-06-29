@@ -20,7 +20,7 @@ toc::[]
 == Source
 The list is from the excellent video by Evan Edinger:
 
-* link:https://www.youtube.com/watch?v=9Ch4a6ffPZY[I Can Spot AI Writing Instantly — Here’s How You Can Too]* - The video source for the list that follows.
+* *link:https://www.youtube.com/watch?v=9Ch4a6ffPZY[I Can Spot AI Writing Instantly — Here’s How You Can Too]* - The video source for the list that follows.
 
 ---
 == Systemic Problems
