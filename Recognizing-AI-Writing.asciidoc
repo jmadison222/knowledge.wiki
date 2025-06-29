@@ -18,9 +18,11 @@ toc::[]
 
 ---
 == Source
-The list is from the excellent video by Evan Edinger:
+The discussion here is inspired by the following video.  And the bullet list is taken almost entirely from it, then mixed in with my own thoughts.  The vido is here:
 
 * *link:https://www.youtube.com/watch?v=9Ch4a6ffPZY[I Can Spot AI Writing Instantly — Here’s How You Can Too]* - The video source for the list that follows.
+
+Great thanks to Evan for his insights and production.  Please leave a like on the video if you find it useful.
 
 ---
 == Systemic Problems
