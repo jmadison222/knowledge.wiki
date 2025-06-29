@@ -24,6 +24,7 @@ The list is from the excellent video by Evan Edinger:
 
 ---
 == Systemic Problems
+These are problems I believe will be inherent in the AI for a long time.  They stem from the AI having no direct physical understanding of the world--only what it can infer from text or from physical sensors that are far behind our senses.
 
 * *No Personal Specifics* - The AI almost never tells you personal specifics because it has none.  Humans not only have them and tell you, but they will often _lead_ with the personal aspects.  My son and I rode on the train into Boston.  His favorite part of the ride was all the balls he saw on the side of the tracks where kids hit them in but couldn't retrieve them.  The AI would likely tell you how many millions of riders per year that train carries.
 
@@ -31,6 +32,7 @@ The list is from the excellent video by Evan Edinger:
 
 ---
 == General Problems
+These are problems that I believe can be fixed in the near-term years with a bit of fine tuning.  Even just getting rid of so many em dashes feels like a simple enough programming fix.  Same for overuse of triples.  Etc.
 
 * *Parallel Sentence Structure* - Not only is AI not intelligent--sometimes it hallucinates terribly.  See that sentence.  It's parallel structure.  Read it again.  Feel the cheesy salesman feel to it.  Humans rarely write that way.  The AI uses it frequently, often at the start of a response.
 
