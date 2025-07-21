@@ -19,8 +19,8 @@ What follows is the list of all the things that can go wrong in creating data th
 toc::[]
 
 ---
+. Primary keys that aren't unique.
 . Primary keys that don't match.
-. Duplicate values in a key field.
 . Hierarchies that don't roll up.
 . Not null fields with null values.
 . Data that should have loaded but didn't.
