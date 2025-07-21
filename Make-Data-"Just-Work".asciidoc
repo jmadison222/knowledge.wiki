@@ -12,7 +12,9 @@
 |
 
 ---
-TODO.
+Data doesn't "just work"!  Data is a mess, then you have to fix it.  What you then end up with is data that is both ready for business use, and able to be composed with other data for larger and larger business solutions; what is known as "composable data" or what I like to call "lego brick data".
+
+What follows is the list of all the things that can go wrong in creating data that is fit for use.  It can serve as a checklist for any data asset you have to ensure it's really ready to go.
 
 toc::[]
 
