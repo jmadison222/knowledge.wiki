@@ -21,10 +21,10 @@ None of these are theoretical.  They are all real examples from my 30 years of w
 toc::[]
 
 ---
-. Primary keys that aren't unique.
-. Primary keys that don't match.
-. Hierarchies that don't roll up.
-. Not null fields with null values.
+== Primary keys that aren't unique.
+== Primary keys that don't match.
+== Hierarchies that don't roll up.
+== Not null fields with null values.
 . Data that should have loaded but didn't.
 . Data that should have loaded once but loaded twice.
 . Numeric fields with formatting in them.
