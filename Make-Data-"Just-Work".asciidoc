@@ -18,6 +18,8 @@ What follows is the list of all the things that can go wrong in creating data th
 
 None of these are theoretical.  They are all real examples from my 30 years of working with data.
 
+Items that are self-evident won't have descriptions or examples.
+
 toc::[]
 
 ---
@@ -26,12 +28,22 @@ toc::[]
 === Primary keys that don't match.
 === Hierarchies that don't roll up.
 === Intelligent keys tightly coupled to the business process.
+=== Painfully pivoting data in the database when fine-grain data would have done it elegantly in a BI tool.
+=== Fitting hierarchical structures like XML or JSON into a relational database.
+=== Using the whole row as a key when trying to find an actual business key is too hard.
+=== Wedging data into brutally normalized models making Humpty Dumpty impossible to put back together.
+=== Machine generated column names that give you no clue what the data is you're looking at.
 
 == Content
 === Not null fields with null values.
+=== Having major highways run right through the beach and into the ocean in a geospatial system.
 === Numeric fields with formatting in them.
 === Columns with multiple meanings.
+=== Capturing the age of something instead of it's start date and then never updating the age.
+=== Strange combinations of commas and quotes in CSV files that make it impossible to parse.
 === Data with a proprietary encoding when an industry encoding was available.
+=== Notes in just about any free-form field regardless of the field's original intent.
+=== Having only the aggregated value when you need the finer grain value.
 === Dates encoded as strings making date logic harder.
 === Structured data put into free-form text fields in various ways.
 === Key fields being left-justified in some systems and right-justified in others so they don't join.
@@ -46,10 +58,11 @@ I worked in a small company that had 12 locations.  We were about to add the 13t
 === Using min() or max() to conveniently ignore non-unique values when grouping data.
 === EBCDIC data with packed decimals, implied decimals, redefines, occurs varying, and other space saving nightmares.
 === Unicode being able to represent anything while the system you're on handles far less than "anything".
+=== Manipulating data in a 3GL like Python when it would have been more elegant and understandable in SQL.
 === Data that should have loaded but didn't.
 === Data that should have loaded once but loaded twice.
 === Having different systems use similar wildcards, but with different characters.
-
+=== Having vehicle trips that never end or jump to random places in a vehicle monitoring system.
 
 == Business Process
 === An unexpectedly common value turning out to be the first one in the front-end drop down.
@@ -57,29 +70,10 @@ I worked in a small company that had 12 locations.  We were about to add the 13t
 === Finding that 12345 is a very common ZIP code in Connecticut, where all ZIPs start with "06".
 === Finding that 06111 is a very common ZIP code in Connecticut, when it's a fairly rural area.
 
-== Architecture
+== Portfolio & Architecture
 === Surrogate keys with accidental intelligence actually used downstream.
-
-== Other
-=== Having only the aggregated value when you need the finer grain value.
-=== Notes in just about any free-form field regardless of the field's original intent.
-=== Capturing the age of something instead of it's start date and then never updating the age.
-=== Having major highways run right through the beach and into the ocean in a geospatial system.
-=== Having vehicle trips that never end or jump to random places in a vehicle monitoring system.
-=== Using the same codes to bucket different money across departments then having to do enterprise reconciliation.
-=== Painfully pivoting data in the database when fine-grain data would have done it elegantly in a BI tool.
-=== Using the whole row as a key when trying to find an actual business key is too hard.
-=== Manipulating data in a 3GL like Python when it would have been more elegant and understandable in SQL.
-=== Data transformations with zero documentation.
-=== Machine generated column names that give you no clue what the data is you're looking at.
-=== Wedging data into brutally normalized models making Humpty Dumpty impossible to put back together.
 === Using Data Vault anywhere other than the 2% of the time it might be useful.
-=== Strange combinations of commas and quotes in CSV files that make it impossible to parse.
-=== Fitting hierarchical structures like XML or JSON into a relational database.
-
-
-
-
-
+=== Data transformations with zero documentation.
+=== Using the same codes to bucket different money across departments then having to do enterprise reconciliation.
 
 
