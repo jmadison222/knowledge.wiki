@@ -23,7 +23,7 @@
 
 *Roll Up* - Aggregating metrics up the grain hierarchy.  This is the easy case.  Business Intelligence tools do this automatically.
 
-*Allocation Rules* - 
+*Allocation Rules* - Dividing metrics down the grain hierarchy.  This is the VERY hard case.  Business rules must be used and often involve logic against a number of non-key columns.
 
 *One to One*
 
