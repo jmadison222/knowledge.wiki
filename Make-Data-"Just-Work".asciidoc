@@ -37,25 +37,30 @@ toc::[]
 === Key fields being left-justified in some systems and right-justified in others so they don't join.
 === The number 1 being used to mean "option 1" or "1 dollar" in the same field.
 
-== ETL & Programming
+== Data Processing
 === Control characters in text files.
+
+=== Sequential numbers with gaps.
+I worked in a small company that had 12 locations.  We were about to add the 13th.  My coworker who was responsible for adding new locations asked if we should skip 13 because it's bad luck.  I said, let me tell you what bad luck is--giving an out-of-sequence number to a sequential numbering system!  He used 13.
+
 === Using min() or max() to conveniently ignore non-unique values when grouping data.
 === EBCDIC data with packed decimals, implied decimals, redefines, occurs varying, and other space saving nightmares.
 === Unicode being able to represent anything while the system you're on handles far less than "anything".
-
-
-== Process
 === Data that should have loaded but didn't.
 === Data that should have loaded once but loaded twice.
+=== Having different systems use similar wildcards, but with different characters.
+
+
+== Business Process
+=== An unexpectedly common value turning out to be the first one in the front-end drop down.
 === Not bothering to select an existing customer from an MDM system and just entering him again.
+=== Finding that 12345 is a very common ZIP code in Connecticut, where all ZIPs start with "06".
+=== Finding that 06111 is a very common ZIP code in Connecticut, when it's a fairly rural area.
+
+== Architecture
 === Surrogate keys with accidental intelligence actually used downstream.
 
 == Other
-=== Sequential numbers with gaps.
-=== An unexpectedly common value turning out to be the first one in the front-end drop down.
-=== Finding that 12345 is a very common ZIP code in Connecticut, where all ZIPs start with "06".
-=== Finding that 06111 is a very common ZIP code in Connecticut, when it's a fairly rural area.
-=== Having different systems use similar wildcards, but with different characters.
 === Having only the aggregated value when you need the finer grain value.
 === Notes in just about any free-form field regardless of the field's original intent.
 === Capturing the age of something instead of it's start date and then never updating the age.
