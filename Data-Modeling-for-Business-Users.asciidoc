@@ -12,6 +12,8 @@
 |
 
 ---
+Modeling data is a technical domain, but business users who need data do well to know just-enough data modeling.  This is the list of concepts and language a business user specifying a data model should be familiar with and use in specifying what they need if they reasonably can.
+
 
 *Table* - Any set of rows and columns that helps a user gain insight and make decisions.  Doesn't matter whether it's in a database, a spreadsheet, a CSV file.
 
