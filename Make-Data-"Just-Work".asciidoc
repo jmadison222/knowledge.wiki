@@ -16,6 +16,8 @@ Data doesn't "just work"!  Data is a mess, then you have to fix it.  What you th
 
 What follows is the list of all the things that can go wrong in creating data that is fit for use.  It can serve as a checklist for any data asset you have to ensure it's really ready to go.
 
+None of these are theoretical.  They are all real examples from my 30 years of working with data.
+
 toc::[]
 
 ---
