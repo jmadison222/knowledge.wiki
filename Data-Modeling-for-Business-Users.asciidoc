@@ -14,6 +14,9 @@
 ---
 Modeling data is a technical domain, but business users who need data do well to know just-enough data modeling.  This is the list of concepts and language a business user specifying a data model should be familiar with and use in specifying what they need if they reasonably can.
 
+toc::[] 
+
+---
 == Core Structure
 
 *Table* - Any set of rows and columns that helps a user gain insight and make decisions.  Doesn't matter whether it's in a database, a spreadsheet, a CSV file.
@@ -22,6 +25,7 @@ Modeling data is a technical domain, but business users who need data do well to
 
 *Primary Key* - The columns or set of columns in a table that identify exactly one row.  In many simple cases, Grain and Business Key are the same, such as VIN for vehicle.  For Geography, State/County is the key for the County grain.  You need both since a county name like "Madison" occurs in many states.
 
+---
 == Relationships
 
 *One-to-One* - When you have two tables, and a row in one table is related to exactly one row in another table.
@@ -34,6 +38,7 @@ Modeling data is a technical domain, but business users who need data do well to
 
 *Many-to-Many* - When you have two tables, and many rows in one table can relate to many rows in another table.  Under the covers, it's actually two one-to-many relationships and a third table has to be put in the middle.  But in design discussions, we may hide the third table.
 
+---
 == Metrics
 
 *Metrics* - Any numerical values that you need to do math on.
