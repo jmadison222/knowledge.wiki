@@ -17,7 +17,7 @@
 
 *Grain* - How detailed or aggregated a table is.  For example, Geography.  State is very aggregated.  County is more detailed.  Town even more.  Street even more.  Street address even more.  Perhaps even lat/long which is different on every corner of a building.  Another example, Vehicle.  VIN identifies exactly one vehicle--it is the most detailed grain.  Year/Make/Model is a set of many vehicles--it is more aggregated.
 
-*Business Key* - The columns or set of columns in a table that identify exactly one row.  In many simple cases, Grain and Business Key are the same, such as VIN for vehicle.  For Geography, State/County is the key for the County grain.  You need both since a county name like "Madison" occurs in many states.
+*Primary Key* - The columns or set of columns in a table that identify exactly one row.  In many simple cases, Grain and Business Key are the same, such as VIN for vehicle.  For Geography, State/County is the key for the County grain.  You need both since a county name like "Madison" occurs in many states.
 
 *Metrics* - Any numerical values that you need to do math on.
 
@@ -25,20 +25,18 @@
 
 *Allocation Rules* - Dividing metrics down the grain hierarchy.  This is the VERY hard case.  Business rules must be used and often involve logic against a number of non-key columns.
 
-*One to One*
+*One to One* - When you have two tables, and a row in one table is related to exactly one row in another table.
 
-One to Many
+*One to Many* - When you have two tables, and a row in one table is related to many rows in another table.
 
-Many to Many
+*Parent/Child* - When you have a one-to-many relationship, the table on the "one" side is the Parent, and the table on the "many" side is the Child.  You have to put the key of the parent in the row of the child.
 
-Parent/Child
+*Foreign Key* - When you put the Parent key in the Child table, it is called a Foreign Key in the child.  It is still the Primary Key of the parent.
 
-Hierarchy
+*Many-to-Many* - When you have two tables, and many rows in one table can relate to many rows in another table.  Under the covers, it's actually two one-to-many relationships and a third table has to be put in the middle.  But in design discussions, we may hide the third table.
 
-Additive
+*Hierarchy* - When the relationship of two or more columns is such that a given value in one column always has exactly one value in another column.  State/County/Town is a hierarchy.  Note that Primary Keys with multiple columns can have a Hierarchy in them.  But many types of Hierarchies are not Primary Keys.
 
-
-
-
+*Additive* - When you can sum a metric across all levels of a Hierarchy, it's Additive.  If it can be summed across only some levels, it's Semi-Additive.  If it's numeric but you can't sum it, it's called Non-Numeric.
 
 ---
