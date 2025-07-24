@@ -25,14 +25,14 @@ toc::[]
 === Primary keys that don't match.
 === Hierarchies that don't roll up.
 === Not null fields with null values.
-. Data that should have loaded but didn't.
-. Data that should have loaded once but loaded twice.
-. Numeric fields with formatting in them.
-. Columns with multiple meanings.
-. Data with a proprietary encoding when an industry encoding was available.
-. Dates encoded as strings making date logic harder.
-. Structured data put into free-form text fields in various ways.
-. Key fields being left-justified in some systems and right-justified in others so they don't join.
+=== Data that should have loaded but didn't.
+=== Data that should have loaded once but loaded twice.
+=== Numeric fields with formatting in them.
+=== Columns with multiple meanings.
+=== Data with a proprietary encoding when an industry encoding was available.
+=== Dates encoded as strings making date logic harder.
+=== Structured data put into free-form text fields in various ways.
+=== Key fields being left-justified in some systems and right-justified in others so they don't join.
 . Intelligent keys tightly coupled to the business process.
 . Surrogate keys with accidental intelligence actually used downstream.
 . Sequential numbers with gaps.
