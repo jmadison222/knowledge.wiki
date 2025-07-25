@@ -82,22 +82,35 @@ I worked in a small company that had 12 locations.  We were about to add the 13t
 These constructions were slick in their day--they saves space when space as at a premium.  Now space is cheap (whether RAM or disk), and people's time (which is the tradeoff that was made) is more expensive than ever.  To this day, if you have old mainframe feeds, you have to shred all these ancient constructs into their proper form.  It can be ugly and time consuming.
 
 *Unicode being able to represent anything while the system you're on handles far less than "anything"*
+
 *Manipulating data in a 3GL like Python when it would have been more elegant and understandable in SQL*
+
 *Data that should have loaded but didn't*
+
 *Data that should have loaded once but loaded twice*
+
 *Having different systems use similar wildcards, but with different characters*
+
 *Having vehicle trips that never end or jump to random places in a vehicle monitoring system*
 
 == Business Process
+
 *An unexpectedly common value turning out to be the first one in the front-end drop down*
+
 *Not bothering to select an existing customer from an MDM system and just entering him again*
+
 *Finding that 12345 is a very common ZIP code in Connecticut, where all ZIPs start with "06"*
+
 *Finding that 06111 is a very common ZIP code in Connecticut, when it's a fairly rural area*
 
 == Portfolio & Architecture
+
 *Surrogate keys with accidental intelligence actually used downstream*
+
 *Using Data Vault anywhere other than the 2% of the time it might be useful*
+
 *Data transformations with zero documentation*
+
 *Putting different money in the same bucket by improper reuse of codes across departments*
 
 
