@@ -38,7 +38,7 @@ select some_supposed_key, count(*)
 
 Such that the result set needs to be empty.  
 
-_Action:_ Check the keys on every table as soon as you encounter them.  Fix it if it's broken.
+_Action:_ Check the keys on each table as soon as you encounter it.  Fix it if it's broken.  Add the check to your permanent quality checking process.
 
 *Primary keys that don't match*
 
