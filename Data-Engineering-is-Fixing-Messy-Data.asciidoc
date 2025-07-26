@@ -40,7 +40,7 @@ select some_supposed_key, count(*)
 
 Such that the result set needs to be empty.  
 
-_Action_: Check the keys on each table as soon as you encounter it.  Fix it if it's broken.  Add the check to your permanent quality checking process.
+TIP: Check the keys on each table as soon as you encounter it.  Fix it if it's broken.  Add the check to your permanent quality checking process.
 
 *Primary keys that don't match*
 
