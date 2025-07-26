@@ -143,7 +143,7 @@ TODO.
 
 These constructions were slick in their day--they saves space when space as at a premium.  Now space is cheap (whether RAM or disk), and people's time (which is the tradeoff that was made) is more expensive than ever.  To this day, if you have old mainframe feeds, you have to shred all these ancient constructs into their proper form.  It can be ugly and time consuming.
 
-*Unicode being able to represent anything while the system you're on handles far less than "anything"*
+*Unicode representing "anything" while your system handles far less than "anything"
 
 TODO.
 
