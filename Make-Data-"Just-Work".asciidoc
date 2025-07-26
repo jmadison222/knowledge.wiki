@@ -147,7 +147,7 @@ These constructions were slick in their day--they saves space when space as at a
 
 TODO.
 
-*Manipulating data in a 3GL like Python when it would have been more elegant and understandable in SQL*
+*Processing data in a programming language when SQL would make it more elegant and maintainable*
 
 TODO.
 
@@ -185,7 +185,19 @@ TODO.
 
 TODO.
 
+*Dropping the zero off ZIP code*
+
+TODO.
+
 == Portfolio & Architecture
+
+*Using a Push architecture when a Pull architecture was readily doable*
+
+TODO.
+
+*Making the consumer do the publisher's job*
+
+TODO.  The publisher has the power but the consumer has the incentive.  The publisher lets the mess flow because of their lack of incentive.  But the consumer has to fix it because they lack the power.
 
 *Surrogate keys with accidental intelligence actually used downstream*
 
