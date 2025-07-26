@@ -132,6 +132,7 @@ TODO.
 TODO.
 
 *Sequential numbers with gaps*
+
 I worked in a small company that had 12 locations.  We were about to add the 13th.  My coworker who was responsible for adding new locations asked if we should skip 13 because it's bad luck.  I said, let me tell you what bad luck is--giving an out-of-sequence number to a sequential numbering system!  He used 13.
 
 *Using min() or max() to conveniently ignore non-unique values when grouping data*
@@ -139,6 +140,7 @@ I worked in a small company that had 12 locations.  We were about to add the 13t
 TODO.
 
 *EBCDIC data with packed decimals, implied decimals, redefines, and occurs varying*
+
 These constructions were slick in their day--they saves space when space as at a premium.  Now space is cheap (whether RAM or disk), and people's time (which is the tradeoff that was made) is more expensive than ever.  To this day, if you have old mainframe feeds, you have to shred all these ancient constructs into their proper form.  It can be ugly and time consuming.
 
 *Unicode being able to represent anything while the system you're on handles far less than "anything"*
