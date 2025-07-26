@@ -12,13 +12,15 @@
 |
 
 ---
-Data doesn't "just work"!  Data is a mess, then you have to fix it.  The result is data that is both ready for business use and able to be composed with other data for larger and larger business solutions--sometimes called "tidy data" or "composable data" or what I like to call "lego brick data" since you can click the data sets together like the famous toy bricks.
+Most data is a mess.  Then you have to fix it.  That's my definition of data engineering--Fixing Messy Data.
+
+The result is data that is both ready for business use and able to be composed with other data for larger and larger business solutions--sometimes called "tidy data" or "composable data" or what I like to call "lego brick data" since when it's done right you can click the data sets together like the famous toy bricks.
 
 What follows is a list of the many things that can go wrong in making data fit for use.  Use the items as a checklist to ensure it's really ready to go.
 
-None of these are theoretical.  They are all real examples from my 30 years of working with data.
+None of these are theoretical.  They are all real examples from my professional data experience starting in 1991 in Desert Storm and still rolling as of 2025.
 
-Items that are self-evident won't have descriptions or examples.
+There are many TODO items, but the headings are pretty complete and can be used as a punch list even in the current form.
 
 toc::[]
 
@@ -57,6 +59,12 @@ TODO.
 TODO.
 
 *Fitting hierarchical structures like XML or JSON into a relational database*
+
+This is a perfectly legitimate need, but it's harder than most people think.  It's legitimate because transactional system benefit heavily from flexible storage like XML or JSON.  You want your operational system to take advantage of that from a cost-of-ownership, maintainability, and similar architectural perspectives.  But it's also legitimate to say that downstream analytics and and data science benefit from relational data, and often very denormalized or "flat and wide" data.  Between the two, something has to do the transforming--usually a big program with a price tag that no one likes.  
+
+It is often asked whether there is some generalized programmatic way to make the conversion.  No.  The flexible structure as in zero normal form.  The relational structures need to typically be in second or higher normal form.  Going from lower to higher normal form is not possible in a generalized manner because of Information Theory--you cannot go from a lower information state to a higher information state without intelligent intervention.  See also: Entropy.
+
+_Action_: Expect your transactional systems to use flexible data structures.  Expect your analytics systems to need flattened relational data.  Expect to pay a big bill in between.  Use automation that augments the humans, but don't expect to find complete automation.
 
 TODO.
 
@@ -106,7 +114,7 @@ TODO.
 
 TODO.
 
-*Having only the aggregated value when you need the finer grain value*
+*Having only the aggregated values when you need the finer grain value*
 
 TODO.
 
