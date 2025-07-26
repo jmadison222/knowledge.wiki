@@ -38,7 +38,7 @@ select some_supposed_key, count(*)
 
 Such that the result set needs to be empty.  
 
-_Action:_ Check the keys on each table as soon as you encounter it.  Fix it if it's broken.  Add the check to your permanent quality checking process.
+_Action_: Check the keys on each table as soon as you encounter it.  Fix it if it's broken.  Add the check to your permanent quality checking process.
 
 *Primary keys that don't match*
 
@@ -64,7 +64,7 @@ TODO.
 
 TODO.
 
-*Wedging data into brutally normalized models making Humpty Dumpty impossible to put back together*
+*Brutally normalized models making Humpty Dumpty impossible to put back together*
 
 TODO.
 
@@ -203,9 +203,11 @@ TODO.  The publisher has the power but the consumer has the incentive.  The publ
 
 TODO.
 
-*Using Data Vault anywhere other than the 2% of the time it might be useful*
+*Using Data Vault anywhere other than the 5% of the time it might be useful*
 
 TODO.
+
+_Action_: Make sure you're in a Formula 1 race and have Formula 1 staff before building this Formula 1 model.  Literally the book on this topic has a race car on the cover.  It's an apt metaphor.
 
 *Data transformations with zero documentation*
 
