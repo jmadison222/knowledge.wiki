@@ -25,6 +25,18 @@ toc::[]
 ---
 == Structure
 *Primary keys that aren't unique*
+For me, the single most important aspect of good data is that all tables are reliably keyed.  Keys must be unique across all rows.  Frequently the aren't.  Most analytical data set don't turn on enforcement in the database, so it's up to the processing of the data to keep the keys unique.  With painful frequency, this doesn't happen.  Fortunately, there is one tight query in SQL that checks this.  I use this as a question in almost every data interview I conduct, and the candidate rarely gets it right.  Here is the query:
+
+```
+select some_supposed_key, count(*)
+  from some_table
+ group by some_supposed_key key
+ having count(*) > 1
+;
+```
+Such that the result set needs to be empty.  
+
+Do this on every table you ever encounter; fix it if it's broken; you've already won half the battle.
 
 *Primary keys that don't match*
 
