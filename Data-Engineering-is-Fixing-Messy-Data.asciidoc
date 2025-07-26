@@ -12,7 +12,7 @@
 |
 
 ---
-Most data is a mess.  Then you have to fix it.  That's my definition of data engineering--Fixing Messy Data.
+Most data is a mess.  Then you have to fix it.  That's my definition of data engineering--*Fixing Messy Data*.
 
 The result is data that is both ready for business use and able to be composed with other data for larger and larger business solutions--sometimes called "tidy data" or "composable data" or what I like to call "lego brick data" since when it's done right you can click the data sets together like the famous toy bricks.
 
