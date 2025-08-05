@@ -12,18 +12,18 @@
 |
 
 ---
-Modeling data is a technical domain, but business users who need data do well to know just-enough data modeling.  This is the list of concepts and language a business user specifying a data model should be familiar with and use in specifying what they need if they reasonably can.
+Data modeling data is a technical domain, but business users can get better data from the technical staff if the business users know just enough data modeling as provided in the list of concepts and language here.
 
 toc::[] 
 
 ---
 == Core Structure
 
-*Table* - Any set of rows and columns that helps a user gain insight and make decisions.  Doesn't matter whether it's in a database, a spreadsheet, a CSV file.
+*Table* - Any set of rows and columns that helps a user gain insight and make decisions.  The form doesn't matter.  It can be in a database, a spreadsheet, a CSV file, or similar technical format.
 
-*Grain* - How detailed or aggregated a table is.  For example, Geography.  State is very aggregated.  County is more detailed.  Town even more.  Street even more.  Street address even more.  Perhaps even lat/long which is different on every corner of a building.  Another example, Vehicle.  VIN identifies exactly one vehicle--it is the most detailed grain.  Year/Make/Model is a set of many vehicles--it is more aggregated.
+*Grain* - The level of detail or aggregation in a table.  For example, geography.  In geography, state is very aggregated.  County is more detailed.  Town even more.  Street even more.  Street address even more.  Perhaps even lat/long which is different on every corner of a building.  Another example, vehicle.  VIN identifies exactly one vehicle--it is the most detailed grain.  Year/Make/Model is a set of many vehicles--it is more aggregated.
 
-*Primary Key* - The columns or set of columns in a table that identify exactly one row.  In many simple cases, Grain and Business Key are the same, such as VIN for vehicle.  For Geography, State/County is the key for the County grain.  You need both since a county name like "Madison" occurs in many states.
+*Primary Key* - The columns or set of columns in a table that identify exactly one row.  In many simple cases, grain and business key are the same, such as VIN for vehicle.  For geography, state/county is the key for the county grain.  You need both since a county name like "Madison" occurs in many states.
 
 ---
 == Relationships
