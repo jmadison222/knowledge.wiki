@@ -218,9 +218,9 @@ TODO.
 
 *Using Data Vault anywhere other than the 5% of the time it might be useful*
 
-TODO.
+TIP: Make sure you're in a Formula 1 race and have Formula 1 staff before building this Formula 1 model.  Literally the book on this topic has a race car on the cover.  It's an apt metaphor.
 
-_Action_: Make sure you're in a Formula 1 race and have Formula 1 staff before building this Formula 1 model.  Literally the book on this topic has a race car on the cover.  It's an apt metaphor.
+TODO.
 
 *Data transformations with zero documentation*
 
