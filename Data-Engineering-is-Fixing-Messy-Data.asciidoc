@@ -123,7 +123,9 @@ TODO.
 
 *Dates encoded as strings making date logic harder*
 
-TODO.
+Dates can be fussy, mostly because invalid formats get rejected, leading to ETL jobs having troubles.  A workaround is to use numbers or strings, such that the date 1776-07-04 can be stored as the number 17760704 or the string '17760704'.  This is convenient for ETL processing, and it will at least still sort correctly as long as you do year/month/day in that order.  But it is very common to need to calculate time windows, which is not at all reasonable to do with numbers and dates.  I once worked in a warehouse where all dates were stored as numbers as a "best practice" in pursuit of ETL fault tolerance and a [questionable] performance gain.  Calculating data spans required always doing type conversions, which was not the end of the world, but it made for clutter and was a bit more error prone.  
+
+TIP: Store dates as dates.  If this causes ETL ingestion troubles, fix the trouble some other way--or do it only on the far left edge of the ETL process only.
 
 *Structured data put into free-form text fields in various ways*
 
