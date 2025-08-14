@@ -26,13 +26,18 @@ toc::[]
 
 === Big Data (80% hype)
 
-=== The Internet (70% hype)
-
 === Self-Driving Cars (60% hype)
 
 === Data Mesh (70% hype)
 
 === Data Vault (70% hype)
+
+== Disappointing Hype
+These are the events that really were game changes, and if they had been allowed to run and succeed without any hype, it would have made things much better.  Thus I don't want to criticize the event because of the hype.  But the event then got hyped.  The hype was a problem.  But the event itself was really solid.
+
+=== The Internet
+
+=== Agile Methodologies
 
 == Reasonable Hype
 
