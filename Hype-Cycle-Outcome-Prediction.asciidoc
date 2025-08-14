@@ -1,0 +1,51 @@
+:sectnums:
+:toc: macro
+:toc-title:
+:toclevels: 2
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :warning:
+:warning-caption: :fire:
+
+| link:Home[Home] 
+|
+
+---
+== Too Much Hype
+
+=== EAV Databases (95% hype)
+
+=== Blockchain (90% hype)
+
+=== AI in the LLM Era (80% hype)
+
+=== Big Data (80% hype)
+
+=== The Internet (70% hype)
+
+=== Self-Driving Cars (60% hype)
+
+=== Data Mesh (70% hype)
+
+=== Data Vault (70% hype)
+
+== Reasonable Hype
+
+=== SOA (40% hype)
+
+=== Cloud (40% hype)
+
+=== Dimensional Modeling (20% hype)
+
+=== Geospatial Enablement (10% hype)
+
+=== Client/Server (10% hype)
+
+
+
+
+
+
+---
+
