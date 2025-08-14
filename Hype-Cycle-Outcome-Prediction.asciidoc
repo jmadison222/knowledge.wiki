@@ -12,6 +12,10 @@
 |
 
 ---
+
+toc::[] 
+
+---
 == Too Much Hype
 
 === EAV Databases (95% hype)
