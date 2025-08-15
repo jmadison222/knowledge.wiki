@@ -46,8 +46,11 @@ These are the events that really were game changes, and if they had been allowed
 === Cloud (40% hype)
 
 === Unstructured Data (30% hype)
+
 *The Hype:* - The industry figured out that 90% of data is unstructured and that if you tap into it, you can get business value.
+
 *The Balance:* - The reality is that while only 10% of data may be structured, it's most of the important things.  Finances, for example, are extremely structured.  So while unstructured data is vast, it's noise content is extremely high.  The win is to use unstructured for the things it does well, and write the rest off as noise.
+
 *The Clue:* - Regular expressions and tokenization are the heart and soul of unstructured text work and they're decades old.  There are now engines that can generate them and do lots of tricks with them.  But crushing unstructured data was a thing well before the hype, and it hasn't change much, other than some useful AI automation around it.
 
 
