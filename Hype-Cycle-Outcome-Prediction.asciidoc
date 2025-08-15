@@ -45,6 +45,8 @@ These are the events that really were game changes, and if they had been allowed
 
 === Cloud (40% hype)
 
+=== Unstructured Data (30% hype)
+
 === Dimensional Modeling (20% hype)
 
 === Geospatial Enablement (10% hype)
