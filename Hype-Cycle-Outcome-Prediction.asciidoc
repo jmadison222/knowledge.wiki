@@ -47,7 +47,7 @@ These are the events that really were game changes, and if they had been allowed
 
 === Unstructured Data (30% hype)
 
-*The Hype* - The industry figured out that 90% of data is unstructured and that if you tap into it, you can get business value.
+*The Hype* - The industry figured out that 90% of data is unstructured and that if you tap into it you can get business value.
 
 *The Balance* - The reality is that while only 10% of data may be structured, it's most of the important things.  Finances, for example, are extremely structured.  So while unstructured data is vast, it's noise content is extremely high.  The win is to use unstructured for the things it does well, write the rest off as noise, and never take your eye off the ball of structured data where most of your critical things remain.
 
