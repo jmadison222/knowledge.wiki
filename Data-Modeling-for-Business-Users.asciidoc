@@ -32,23 +32,23 @@ toc::[]
 
 *One-to-Many* - When you have two tables, and a row in one table is related to many rows in another table.
 
-*Parent/Child* - When you have a one-to-many relationship, the table on the "one" side is the Parent, and the table on the "many" side is the Child.  You have to put the key of the parent in the row of the child.
+*Parent/Child* - When you have a one-to-many relationship, the table on the "one" side is the parent, and the table on the "many" side is the child.  You have to put the key of the parent in the row of the child.
 
-*Foreign Key* - When you put the Parent key in the Child table, it is called a Foreign Key in the child.  It is still the Primary Key of the parent.
+*Foreign Key* - When you put the parent key in the child table, it is called a foreign key in the child.  It is still the primary key of the parent.
 
 *Many-to-Many* - When you have two tables, and many rows in one table can relate to many rows in another table.  Under the covers, it's actually two one-to-many relationships and a third table has to be put in the middle.  But in design discussions, we may hide the third table.
 
 ---
 == Metrics
 
-*Metrics* - Any numerical values that you need to do math on.
+*Metrics* - Any numerical values that can be used in a math operations.
 
-*Hierarchy* - When the relationship of two or more columns is such that a given value in one column always has exactly one value in another column.  State/County/Town is a hierarchy.  Note that Primary Keys with multiple columns can have a Hierarchy in them.  But many types of Hierarchies are not Primary Keys.
+*Hierarchy* - When the relationship of two or more columns is such that a given value in one column always has exactly one value in another column.  State/County/Town is a hierarchy.  Note that primary keys with multiple columns can have a hierarchy in them.  But many hierarchies are not primary keys.
 
-*Roll Up* - Aggregating metrics up the grain hierarchy.  This is the easy case.  Business Intelligence tools do this automatically.
+*Roll Up* - Aggregating metrics up a hierarchy.  This is the easy case.  Business intelligence tools do this automatically.
 
-*Allocation Rules* - Dividing metrics down the grain hierarchy.  This is the VERY hard case.  Business rules must be used and often involve logic against a number of non-key columns.
+*Allocation Rules* - Dividing metrics down a hierarchy.  This is the VERY hard case.  Business rules must be used and often involve logic using a number of non-key columns.
 
-*Additive* - When you can sum a metric across all levels of a Hierarchy, it's Additive.  If it can be summed across only some levels, it's Semi-Additive.  If it's numeric but you can't sum it, it's called Non-Numeric.
+*Additive* - When you can sum a metric across all levels of a hierarchy, it's additive.  If it can be summed across only some levels, it's semi-additive.  If it's numeric but you can't sum it, it's non-numeric even though it looks like a number.
 
 ---
