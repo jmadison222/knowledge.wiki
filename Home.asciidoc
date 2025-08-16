@@ -11,7 +11,7 @@ toc::[]
 ---
 == Engineering
 
-* *link:Data-Engineering-is-Fixing-Messy-Data[Data Engineering is Fixing Messy Data]* - 
+* *link:Data-Engineering-is-Fixing-Messy-Data[Data Engineering is Fixing Messy Data]* - Most data is a mess. Then you have to fix it. That’s my definition of data engineering--Fixing Messy Data.  The result is data that is both ready for business use and able to be composed with other data for larger and larger business solutions—​sometimes called "tidy data" or "composable data" or what I like to call "lego brick data" since when it’s done right you can click the data sets together like the famous toy bricks.
 
 * *link:Data-Quality-Issue-Resolution-Options[Data Quality Issue Resolution Options]* - When a batch of data is being processed and a data error occurs, there are only four courses of action.  They all have down sides, so the question is not whether you like or dislike a particular course of action, but do you dislike it better than the other three alternatives.  
 
