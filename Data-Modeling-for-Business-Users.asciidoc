@@ -12,7 +12,7 @@
 |
 
 ---
-Data modeling data is a technical domain, but business users can get better data from the technical staff if the business users know just enough data modeling as provided in the list of concepts and language here.
+Data modeling data is a technical domain, but business users can get better data from the technical staff if the business users know just enough data modeling.  This topic provides that just-enough list with a level of accuracy that is sufficient for working discussions.
 
 toc::[] 
 
