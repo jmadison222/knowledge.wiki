@@ -28,15 +28,17 @@ toc::[]
 ---
 == Relationships
 
-*One-to-One* - When you have two tables, and a row in one table is related to exactly one row in another table.
+*One-to-One* - When you have two tables, and a row in one table is related to exactly one row in another table.  this is not very common for tables as it would typically be flattened into a single table.  This can also apply to elements, such as code/description pairs.
 
-*One-to-Many* - When you have two tables, and a row in one table is related to many rows in another table.
+*One-to-Many* - When you have two tables, and a row in one table is related to many rows in another table.  This can also apply to elements, and when it does, you're probably stepping into the notion of a hierarchy as discussed below.
+
+*Many-to-Many* - When you have two tables, and many rows in one table can relate to many rows in another table.  Under the covers, it's actually two one-to-many relationships and a third table has to be put in the middle.  But in design discussions, we may hide the third table.
 
 *Parent/Child* - When you have a one-to-many relationship, the table on the "one" side is the parent, and the table on the "many" side is the child.  You have to put the key of the parent in the row of the child.
 
 *Foreign Key* - When you put the parent key in the child table, it is called a foreign key in the child.  It is still the primary key of the parent.
 
-*Many-to-Many* - When you have two tables, and many rows in one table can relate to many rows in another table.  Under the covers, it's actually two one-to-many relationships and a third table has to be put in the middle.  But in design discussions, we may hide the third table.
+*Flat* - Computers like when data is in lots of little pieces.  This is for processing efficiency.  Humans like when data is all on one row.  This is for ease of understanding.  This tension never goes away.  When you see data in lots of pieces and it gets confusing, ask to have a flattened table.  Flattening is the process of taking the "to many" relationships and squishing them into one table.  This comes with compromises, but the compromises are often worth the easier understanding.
 
 ---
 == Metrics
