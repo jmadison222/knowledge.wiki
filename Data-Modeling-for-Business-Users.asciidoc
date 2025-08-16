@@ -38,7 +38,7 @@ toc::[]
 
 *Foreign Key* - When you put the parent key in the child table, it is called a foreign key in the child.  It is still the primary key of the parent.
 
-*Flat* - Computers like when data is in lots of little pieces.  This is for processing efficiency.  Humans like when data is all on one row.  This is for ease of understanding.  This tension never goes away.  When you see data in lots of pieces and it gets confusing, ask to have a flattened table.  Flattening is the process of taking the "to many" relationships and squishing them into one table.  This comes with compromises, but the compromises are often worth the easier understanding.
+*Flattening* - Computers like when data is in lots of little pieces.  This is for processing efficiency.  Humans like when data is all on one row.  This is for ease of understanding.  This tension never goes away.  When you see data in lots of pieces and it gets confusing, ask to have a flattened table.  Flattening is the process of taking the "to many" relationships and squishing them into one table.  This comes with compromises, but the compromises are often worth the easier understanding.
 
 ---
 == Metrics
