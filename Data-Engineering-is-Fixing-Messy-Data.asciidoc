@@ -67,7 +67,7 @@ TIP: Expect your transactional systems to use flexible data structures.  Expect 
 
 This is a perfectly legitimate need, but it's harder than most people think.  It's legitimate because transactional system benefit heavily from flexible storage like XML or JSON.  You want your operational system to take advantage of that from a cost-of-ownership, maintainability, and similar architectural perspectives.  But it's also legitimate to say that downstream analytics and and data science benefit from relational data, and often very denormalized or "flat and wide" data.  Between the two, something has to do the transforming--usually a big program with a price tag that no one likes.  
 
-It is often asked whether there is some generalized programmatic way to make the conversion.  No.  The flexible structure as in zero normal form.  The relational structures need to typically be in second or higher normal form.  Going from lower to higher normal form is not possible in a generalized manner because of Information Theory--you cannot go from a lower information state to a higher information state without intelligent intervention.  See also: Entropy.
+It is often asked whether there is some generalized programmatic way to make the conversion.  No.  The flexible structure as in zero normal form.  The relational structures need to typically be in second or higher normal form.  Going from lower to higher normal form is not possible in a generalized manner because of Information Theory--you cannot go from a lower information state to a higher information state without intelligent intervention.
 
 *Using the whole row as a key when trying to find an actual business key is too hard*
 
@@ -76,6 +76,8 @@ TODO.
 *Brutally normalized models making Humpty Dumpty impossible to put back together*
 
 TODO.
+
+See also: _Using Data Vault anywhere other than the 5% of the time it might be useful*_
 
 *Machine generated column names that give you no clue what the data is you're looking at*
 
@@ -99,17 +101,26 @@ TODO.
 
 TODO.
 
+See also: _Putting different money in the same bucket by improper reuse of codes across departments_.
+
+
 *Capturing the age of something instead of it's start date and then never updating the age*
+
+TIP: Always capture start date, not age.  Age can always be derived.
 
 TODO.
 
 *Strange combinations of commas and quotes in CSV files that make it impossible to parse*
 
+TIP: Try to get the data changed to a more descriptive format like JSON or XML.  If you must use CSV, try to use quoting more aggressively.  If you must use troubled CSV data, use an ETL tool with modules made to handle this.
+
 TODO.
 
 *Data with a proprietary encoding when an industry encoding was available*
 
-TODO.
+TIP: Gather and report the long-term costs of using a proprietary encoding and ensure that the organization is not making a bad decision based only on near-term costs.
+
+TODO: Tell the ICD-9/ICD-10 story.
 
 *Notes in just about any free-form field regardless of the field's original intent*
 
@@ -232,4 +243,4 @@ TODO.
 
 TODO.
 
-
+See also: _Columns with multiple meanings_.
