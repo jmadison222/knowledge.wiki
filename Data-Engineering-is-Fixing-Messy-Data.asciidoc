@@ -14,9 +14,9 @@
 ---
 Most data is a mess.  Then you have to fix it.  That's my definition of data engineering--*Fixing Messy Data*.
 
-The result is data that is both ready for business use and able to be composed with other data for larger and larger business solutions--sometimes called "tidy data" or "composable data" or what I like to call "lego brick data" since when it's done right you can click the data sets together like the famous toy bricks.
+Once fixed, the data is both ready for business use and able to be composed with other data for larger and larger business solutions.  Such data is sometimes called "tidy data" or "composable data" or what I like to call "lego brick data" since when it's done right you can click the data sets together like the famous toy bricks.
 
-What follows is a list of the many things that can go wrong in making data fit for use.  Use the items as a checklist to ensure it's really ready to go.
+What follows is a list of the many things that can go wrong with data and usually must be corrected to make the data fit for use.  Use the items as a checklist to ensure it's really ready to go.
 
 None of these are theoretical.  They are all real examples from my professional data experience starting in 1991 in Desert Storm and still rolling as of 2025.  
 
@@ -28,7 +28,8 @@ toc::[]
 
 ---
 == Structure
-*Primary keys that aren't unique*
+
+=== Primary keys that aren't unique
 
 TIP: Check the keys on each table as soon as you encounter the table.  Fix the key if it's broken.  Add the key check to your permanent quality checking process.
 
@@ -45,23 +46,29 @@ select some_supposed_key, count(*)
 
 Such that the result set needs to be empty.  
 
-*Primary keys that don't match*
+=== Primary keys that don't match
+
+TIP: Once you have keys, make sure they match when the data entity is the same, both throughout the database, and across systems in the enterprise.
+
+We were in the middle of a $4,000,000 consulting engagement.  The consulting architect had our major enterprise systems on the whiteboard.  The warehouse was in the middle.  He explained how the data would flow in from the systems and be joined in the warehouse.  One of our best internal tech leads quickly pointed out that the keys across the systems don't match--they use different identifiers for the same notions.  While the keys are unique within the systems (they are legitimate primary keys in isolation), they aren't the same across systems and thus can't be joined without significant (massive?!) effort, if they can be joined at all.
+
+The consultant said we'd get to that later--blowing past the single biggest problem we had and never getting back to it.  With the non-matching key problem never addressed, the $4,000,000 consulting engagement recommended a $75,000,000 multi-year program that was quickly shot down.  The consulting firm and all the internal leaders who sponsored the engagement were gone within six months.  They keys were never fixed--nor was there even a proposal on how to do so in the 4-inch-thick binder we paid $4,000,000 for.
+
+The tech lead who pointed out the problem and was junior to me at the time went on to be my AVP some years later.  Excellent promotions.
+
+=== Hierarchies that don't roll up
 
 TODO.
 
-*Hierarchies that don't roll up*
+=== Intelligent keys tightly coupled to the business process
 
 TODO.
 
-*Intelligent keys tightly coupled to the business process*
+=== Painfully pivoting data in the database when fine-grain data would have done it elegantly in a BI tool
 
 TODO.
 
-*Painfully pivoting data in the database when fine-grain data would have done it elegantly in a BI tool*
-
-TODO.
-
-*Fitting hierarchical structures like XML or JSON into a relational database*
+=== Fitting hierarchical structures like XML or JSON into a relational database
 
 TIP: Expect your transactional systems to use flexible data structures.  Expect your analytics systems to need flattened relational data.  Expect to pay a big bill in between.  Use automation that augments the humans, but don't expect to find complete automation.
 
@@ -69,7 +76,7 @@ This is a perfectly legitimate need, but it's harder than most people think.  It
 
 It is often asked whether there is some generalized programmatic way to make the conversion.  No.  The flexible structure as in zero normal form.  The relational structures need to typically be in second or higher normal form.  Going from lower to higher normal form is not possible in a generalized manner because of Information Theory--you cannot go from a lower information state to a higher information state without intelligent intervention.
 
-*Using the whole row as a key when trying to find an actual business key is too hard*
+=== Using the whole row as a key when trying to find an actual business key is too hard
 
 TODO.
 
