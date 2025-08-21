@@ -63,13 +63,11 @@ TODO.
 
 *Fitting hierarchical structures like XML or JSON into a relational database*
 
+TIP: Expect your transactional systems to use flexible data structures.  Expect your analytics systems to need flattened relational data.  Expect to pay a big bill in between.  Use automation that augments the humans, but don't expect to find complete automation.
+
 This is a perfectly legitimate need, but it's harder than most people think.  It's legitimate because transactional system benefit heavily from flexible storage like XML or JSON.  You want your operational system to take advantage of that from a cost-of-ownership, maintainability, and similar architectural perspectives.  But it's also legitimate to say that downstream analytics and and data science benefit from relational data, and often very denormalized or "flat and wide" data.  Between the two, something has to do the transforming--usually a big program with a price tag that no one likes.  
 
 It is often asked whether there is some generalized programmatic way to make the conversion.  No.  The flexible structure as in zero normal form.  The relational structures need to typically be in second or higher normal form.  Going from lower to higher normal form is not possible in a generalized manner because of Information Theory--you cannot go from a lower information state to a higher information state without intelligent intervention.  See also: Entropy.
-
-_Action_: Expect your transactional systems to use flexible data structures.  Expect your analytics systems to need flattened relational data.  Expect to pay a big bill in between.  Use automation that augments the humans, but don't expect to find complete automation.
-
-TODO.
 
 *Using the whole row as a key when trying to find an actual business key is too hard*
 
