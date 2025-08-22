@@ -76,11 +76,13 @@ This is a perfectly legitimate need, but it's harder than most people think.  It
 
 It is often asked whether there is some generalized programmatic way to make the conversion.  No.  The flexible structure as in zero normal form.  The relational structures need to typically be in second or higher normal form.  Going from lower to higher normal form is not possible in a generalized manner because of Information Theory--you cannot go from a lower information state to a higher information state without intelligent intervention.
 
-=== Using the whole row as a key when trying to find an actual business key is too hard
+=== Using the whole row as a key when finding a business key is too hard
 
 TODO.
 
-*Brutally normalized models making Humpty Dumpty impossible to put back together*
+=== Normalized models making Humpty Dumpty impossible to put back together
+
+TIP: Right-size your data normalization.  More is not always better.  Default your thinking to third normal form then work from there.  Favor more normalization if you have diverse sources, diverse use cases, or many unknowns; otherwise lean toward less.
 
 TODO.
 
