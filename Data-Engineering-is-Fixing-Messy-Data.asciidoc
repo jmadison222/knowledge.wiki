@@ -181,7 +181,7 @@ TIP: Decide early to either build your whole system around unicode, or to downgr
 
 TODO.
 
-=== Processing data in a programming language when SQL would have been better.
+=== Processing structured data in a programming language instead of SQL
 
 TODO.
 
@@ -207,15 +207,15 @@ TODO.
 
 TODO.
 
-=== Not selecting an existing customer from an MDM system and just entering him again
+=== Not selecting an existing customer from an MDM system and just entering them again
 
 TODO.
 
-=== Finding that 12345 is a very common ZIP code in Connecticut, where all ZIPs start with "06"
+=== ZIP code 12345 frequently occurring in a state where ZIP codes start with "06"
 
 TODO.
 
-=== Finding that 06111 is a very common ZIP code in Connecticut, when it's a fairly rural area
+=== ZIP code 06111 having urban density despite being in a rural area
 
 TODO.
 
