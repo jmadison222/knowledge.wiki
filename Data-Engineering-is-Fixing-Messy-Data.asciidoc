@@ -207,7 +207,7 @@ TODO.
 
 TODO.
 
-=== Not selecting an existing customer from an MDM system and just entering them again
+=== Not selecting an existing customer from an MDM system and entering them again
 
 TODO.
 
@@ -235,7 +235,9 @@ TODO.  The publisher has the power but the consumer has the incentive.  The publ
 
 === Surrogate keys with accidental intelligence actually used downstream
 
-TODO.
+TIP: Go ahead and put some rudimentary intelligence in your surrogate keys if it seems valuable--such intelligence can be very useful for basic traceability and troubleshooting.  I believe it is worth the risk.  Supplement that intelligence with actual fields that carry the same information.  Govern data use to ensure downstream areas use the explicit fields not the implied intelligence.
+
+TODO: Describe the situation.
 
 === Using Data Vault anywhere other than the 5% of the time it might be useful
 
