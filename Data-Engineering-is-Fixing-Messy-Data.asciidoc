@@ -20,7 +20,7 @@ What follows is a list of the many things that can go wrong with data and usuall
 
 None of these are theoretical.  They are all real examples from my professional data experience starting in 1991 in Desert Storm and still rolling as of 2025.  
 
-95% of may data experience is in the space of the lake, warehouse, analytics, and data science.  Consider the items from that perspective.  The transactional layer presents a different set of data challenges.  I'll leave those challenges to the application experts since those data issues are really more about application behavior.
+95% of my data experience is in the space of the lake, warehouse, analytics, and data science.  Consider the items from that perspective.  The transactional layer presents a different set of data challenges.  I'll leave those challenges to the application experts since those data issues are really more about application behavior.
 
 There are many TODO items, but the headings are pretty complete and can be used as a punch list even in the current form.
 
