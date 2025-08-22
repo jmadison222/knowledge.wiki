@@ -117,7 +117,7 @@ TIP: Always capture start date, not age.  Age can always be derived.
 
 TODO.
 
-=== Strange combinations of commas and quotes in CSV files making it impossible to parse
+=== Bad commas and quotes in CSV files making it impossible to parse
 
 TIP: Try to get the data changed to a more descriptive format like JSON or XML.  If you must use CSV, try to use quoting more aggressively.  If you must use troubled CSV data, use an ETL tool with modules made to handle this.
 
