@@ -64,7 +64,7 @@ TODO.
 
 TODO.
 
-=== Painfully pivoting data in the database when fine-grain data would have done it elegantly in a BI tool
+=== Pivoting data in the database when fine-grain data would have been better in a BI tool
 
 TODO.
 
@@ -86,81 +86,82 @@ TODO.
 
 See also: _Using Data Vault anywhere other than the 5% of the time it might be useful*_
 
-*Machine generated column names that give you no clue what the data is you're looking at*
+=== Machine generated column names that give you no clue what the data is
 
 TODO.
 
 == Content
 
-*Not null fields with null values*
+=== Not null fields with null values
 
 TODO.
 
-*Having major highways run right through the beach and into the ocean in a geospatial system*
+=== Having major highways running into the ocean in a geospatial system
 
 TODO.
 
-*Numeric fields with formatting in them*
+=== Numeric fields with formatting in them
 
 TODO.
 
-*Columns with multiple meanings*
+=== Columns with multiple meanings
 
 TODO.
 
 See also: _Putting different money in the same bucket by improper reuse of codes across departments_.
 
 
-*Capturing the age of something instead of it's start date and then never updating the age*
+=== Capturing age instead of start date and then never updating the age
 
 TIP: Always capture start date, not age.  Age can always be derived.
 
 TODO.
 
-*Strange combinations of commas and quotes in CSV files that make it impossible to parse*
+=== Strange combinations of commas and quotes in CSV files making it impossible to parse
 
 TIP: Try to get the data changed to a more descriptive format like JSON or XML.  If you must use CSV, try to use quoting more aggressively.  If you must use troubled CSV data, use an ETL tool with modules made to handle this.
 
 TODO.
 
-*Data with a proprietary encoding when an industry encoding was available*
+=== Data with a proprietary encoding when an industry encoding was available
 
 TIP: Gather and report the long-term costs of using a proprietary encoding and ensure that the organization is not making a bad decision based only on near-term costs.
 
 TODO: Tell the ICD-9/ICD-10 story.
 
-*Notes in just about any free-form field regardless of the field's original intent*
+=== Notes in just about any free-form field regardless of the field's original intent
 
 TODO.
 
-*Having only the aggregated values when you need the finer grain value*
+=== Having only the aggregated values when you need the finer grain value
 
 TODO.
 
-*Dates encoded as strings making date logic harder*
+=== Dates encoded as strings making date logic harder
 
 TIP: Store dates as dates.  If this causes ETL ingestion troubles, fix the trouble some other way--or do it only on the far left edge of the ETL process only.
 
 Dates can be fussy, mostly because invalid formats get rejected, leading to ETL jobs having troubles.  A workaround is to use numbers or strings, such that the date 1776-07-04 can be stored as the number 17760704 or the string '17760704'.  This is convenient for ETL processing, and it will at least still sort correctly as long as you do year/month/day in that order.  But it is very common to need to calculate time windows, which is not at all reasonable to do with numbers and dates.  I once worked in a warehouse where all dates were stored as numbers as a "best practice" in pursuit of ETL fault tolerance and a [questionable] performance gain.  Calculating data spans required always doing type conversions, which was not the end of the world, but it made for clutter and was a bit more error prone.  
 
-*Structured data put into free-form text fields in various ways*
+=== Structured data put into free-form text fields in various ways
 
 TODO.
 
-*Key fields being left-justified in some systems and right-justified in others so they don't join*
+=== Key fields being left-justified in some systems and right-justified in others
 
 TODO.
 
-*The number 1 being used to mean "option 1" or "1 dollar" in the same field*
+=== The number 1 being used to mean "option 1" or "1 dollar" in the same field
 
 TODO.
 
 == Data Processing
-*Control characters in text files*
+
+=== Control characters in text files
 
 TODO.
 
-*Sequential numbers with gaps*
+=== Sequential numbers with gaps
 
 I worked in a small company that had 12 locations.  We were about to add the 13th.  My coworker who was responsible for adding new locations asked if we should skip 13 because it's bad luck.  I said, let me tell you what bad luck is--giving an out-of-sequence number to a sequential numbering system!  He used 13.
 
@@ -168,19 +169,19 @@ I worked in a small company that had 12 locations.  We were about to add the 13t
 
 TODO.
 
-*EBCDIC data with packed decimals, implied decimals, redefines, and occurs varying*
+=== EBCDIC data with packed decimals, implied decimals, redefines, and occurs varying
 
 TIP: Use an ETL tool to rip the format to something more modern.  While such formats are old, they are rigorously defined by a copybook.  The ETL tool will know how to translate the copybook into something modern.  If you've lost the copybook, cry--then plan to allocate many person hours to translating the data.
 
 These constructions were slick in their day--they saves space when space as at a premium.  Now space is cheap (whether RAM or disk), and people's time (which is the tradeoff that was made) is more expensive than ever.  To this day, if you have old mainframe feeds, you have to shred all these ancient constructs into their proper form.  It can be ugly and time consuming.
 
-*Unicode representing "anything" while your system handles far less than "anything"*
+=== Unicode representing "anything" while your system handles far less than "anything"
 
 TIP: Decide early to either build your whole system around unicode, or to downgrade your unicode to a more basic data set and accept the data loss as the price of easier processing.  Whatever you decide, commit to it.
 
 TODO.
 
-*Processing data in a programming language when SQL would make it more elegant and maintainable*
+=== Processing data in a programming language when SQL would make it more elegant and maintainable
 
 TODO.
 
