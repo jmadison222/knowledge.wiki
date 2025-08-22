@@ -197,13 +197,13 @@ TODO.
 
 TODO.
 
-=== Vehicle trips that never end or jump to random places in a vehicle monitoring system*
+=== Vehicle trips that never end or jump to random places
 
 TODO.
 
 == Business Process
 
-=== An frequent value turning out to be the first one in the front-end drop down
+=== An frequent value turning out to be the first one in a drop-down list
 
 TODO.
 
