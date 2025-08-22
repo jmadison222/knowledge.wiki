@@ -247,7 +247,7 @@ TODO.
 
 TODO.
 
-=== Putting different money in the same bucket by improper reuse of codes across departments
+=== Bucketing different money into the same codes across departments
 
 TODO.
 
