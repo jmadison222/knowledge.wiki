@@ -181,73 +181,73 @@ TIP: Decide early to either build your whole system around unicode, or to downgr
 
 TODO.
 
-=== Processing data in a programming language when SQL would make it more elegant and maintainable
+=== Processing data in a programming language when SQL would have been better.
 
 TODO.
 
-*Data that should have loaded but didn't*
+=== Data that should have loaded but didn't
 
 TODO.
 
-*Data that should have loaded once but loaded twice*
+=== Data that should have loaded once but loaded twice
 
 TODO.
 
-*Having different systems use similar wildcards, but with different characters*
+=== Having different systems use similar wildcards, but with different characters
 
 TODO.
 
-*Having vehicle trips that never end or jump to random places in a vehicle monitoring system*
+=== Vehicle trips that never end or jump to random places in a vehicle monitoring system*
 
 TODO.
 
 == Business Process
 
-*An unexpectedly common value turning out to be the first one in the front-end drop down*
+=== An frequent value turning out to be the first one in the front-end drop down
 
 TODO.
 
-*Not bothering to select an existing customer from an MDM system and just entering him again*
+=== Not selecting an existing customer from an MDM system and just entering him again
 
 TODO.
 
-*Finding that 12345 is a very common ZIP code in Connecticut, where all ZIPs start with "06"*
+=== Finding that 12345 is a very common ZIP code in Connecticut, where all ZIPs start with "06"
 
 TODO.
 
-*Finding that 06111 is a very common ZIP code in Connecticut, when it's a fairly rural area*
+=== Finding that 06111 is a very common ZIP code in Connecticut, when it's a fairly rural area
 
 TODO.
 
-*Dropping the zero off ZIP code*
+=== Dropping the zero off ZIP code
 
 TODO.
 
 == Portfolio & Architecture
 
-*Using a Push architecture when a Pull architecture was readily doable*
+=== Using a Push architecture when a Pull architecture was readily doable
 
 TODO.
 
-*Making the consumer do the publisher's job*
+=== Making the consumer do the publisher's job
 
 TODO.  The publisher has the power but the consumer has the incentive.  The publisher lets the mess flow because of their lack of incentive.  But the consumer has to fix it because they lack the power.
 
-*Surrogate keys with accidental intelligence actually used downstream*
+=== Surrogate keys with accidental intelligence actually used downstream
 
 TODO.
 
-*Using Data Vault anywhere other than the 5% of the time it might be useful*
+=== Using Data Vault anywhere other than the 5% of the time it might be useful
 
 TIP: Make sure you're in a Formula 1 race and have Formula 1 staff before building this Formula 1 model.  Literally the book on this topic has a race car on the cover.  It's an apt metaphor.
 
 TODO.
 
-*Data transformations with zero documentation*
+=== Data transformations with zero documentation
 
 TODO.
 
-*Putting different money in the same bucket by improper reuse of codes across departments*
+=== Putting different money in the same bucket by improper reuse of codes across departments
 
 TODO.
 
