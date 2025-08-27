@@ -53,4 +53,18 @@ toc::[]
 
 *Additive* - When you can sum a metric across all levels of a hierarchy, it's additive.  If it can be summed across only some levels, it's semi-additive.  If it's numeric but you can't sum it, it's non-numeric even though it looks like a number.
 
+
+---
+== Attribution
+
+*Attribution* - Having lots of other fields not otherwise classified as something more specific like keys and metrics.  Most of the time you want lots of attribution.  An attribute is often a column in a table, if that helps you think more concretely.  But don't use the term "grain" to mean "attribution", which is sometimes done.
+
+*Source/Derived* - Attributes generally come from some source or are derived with some algorithm.  If it comes from somewhere, call it a source attribute.  If you use some number of source attributes to then derive more attributes, those are derived attributes.  You can use derived attributes to derive more attributes.
+
+*Business Intelligence* - If you keep doing enough deriving, you have to decide whether that should be in the database or in some tool, typically a business intelligence (BI) tool.  Watch for deviations that are best done in a BI tool and avoid putting them in a database unless you really need to.  Remember that most modern BI tools can be published to a community.  That is often the best way to create and reuse advanced derivations.
+
+
+
+
+
 ---
