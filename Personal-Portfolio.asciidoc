@@ -60,7 +60,7 @@ These are all documents that will download.  After clicking, check the downloads
 == Patents
 I have thirteen patents.  Some pending.  Most active.  A few expired.  I'll list them here at some point.
 
-link:https://ppubs.uspto.gov/api/pdf/downloadPdf/10026051?requestToken=eyJzdWIiOiIzNjhiYTljNy05OGQ4LTRlM2EtOTE1ZC1jYTlkNWE2YWMwNDQiLCJ2ZXIiOiI3NzYyNzE5MS0wYjdjLTRjZmEtYTY4YS1lZTk0MWQwODljMzgiLCJleHAiOjB9[10026051] - System for accessing business metadata within a distributed network.
+* *link:https://ppubs.uspto.gov/api/pdf/downloadPdf/10026051?requestToken=eyJzdWIiOiIzNjhiYTljNy05OGQ4LTRlM2EtOTE1ZC1jYTlkNWE2YWMwNDQiLCJ2ZXIiOiI3NzYyNzE5MS0wYjdjLTRjZmEtYTY4YS1lZTk0MWQwODljMzgiLCJleHAiOjB9[10026051]* - System for accessing business metadata within a distributed network.
 
 link:https://ppubs.uspto.gov/pubwebapp/static/pages/ppubsbasic.html[Patent Search Site]
 
