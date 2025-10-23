@@ -68,6 +68,8 @@ While the greater problem in our industry is too much hype, it is also the case 
 
 === Refactoring Legacy Code (5x more)
 
+=== Wikis for Knowledge Management (4x more)
+
 === SQL (3x more)
 
 === Regular Expressions (2x more)
