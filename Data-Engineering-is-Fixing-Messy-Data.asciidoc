@@ -147,7 +147,10 @@ Dates can be fussy, mostly because invalid formats get rejected, leading to ETL 
 
 === Structured data put into free-form text fields in various ways
 
-TODO.
+TIP: Ensure that all system left- or right- align a given field the same way.
+
+The company had a four-part policy identifier.  One of the parts was three characters.  But it could start out as just two characters since not enough was known about the policyholder early in the lifecycle to fill in the third character.  Some system would left-justify the field within the three positions when it was in its two-character form.  Some would right-justify it.  People new to the environment were constantly bitten by this issue since the policy identifiers always had the three positions, and with the same name for the four parts--so it was a perfectly clear join...except it didn't work.
+
 
 === Key fields being left-justified in some systems and right-justified in others
 
