@@ -248,7 +248,7 @@ TODO: Describe the situation.
 
 TIP: Make sure you're in a Formula 1 race and have Formula 1 staff before building this Formula 1 model.  Literally the book on this topic has a race car on the cover.  It's an apt metaphor.
 
-TODO.
+Data Vault is a brilliant modeling approach.  It is highly generalized and scalable.  But it comes with a price--it is conceptually advanced and mechanically sophisticated.  The advanced conceptual nature is easy to miss because it seems so simple--it turns all data sets into one of three constructs that just repeat.  But it's actually really hard to abstract to this level of thinking for those without a strong engineering background.  The mechanical sophistication is a side effect of the attempted simplification--by making everything just one of three constructs, the edge and corner cases take on much of the complexity, resulting in some really hard problems in the last few situations it attempts to address.  I believe such an approach is useful if it is justified, but you need a REALLY large, advanced problem to justify such an advanced approach.  Most of the time, it's overkill.
 
 === Data transformations with zero documentation
 
