@@ -61,6 +61,13 @@ These are the events that really were game changers, and if they had been allowe
 === Client/Server (10% hype)
 
 ---
+== Just the Right Hype
+Some things looked promising, and had obvious limitations, and it delivered pretty much right at the intersection of the promises and limitations.
+
+=== Open Source (0% hype)
+The benefits of open source were obvious--it's free.  It grew in the industry quickly and many organizations jumped on.  But the limitations were obvious too, mostly around security and support.  Commercial organizations filled in those limitations, open source remained cheap, quality high, and it delivered to its sweet spot.  A rare hype outcome indeed.
+
+---
 == Needs More Hype!
 While the greater problem in our industry is too much hype, it is also the case that some things don't get enough attention.  Here is my short list of power tools that need to get way more popularity in the industry and advanced use by technologists.
 
