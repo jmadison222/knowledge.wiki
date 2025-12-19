@@ -71,18 +71,19 @@ The benefits of open source were obvious--it's free.  It grew in the industry qu
 == Needs More Hype!
 While the greater problem in our industry is too much hype, it is also the case that some things don't get enough attention.  Here is my short list of power tools that need to get way more popularity in the industry and advanced use by technologists.
 
-=== Linux (10x more)
-
-=== Refactoring Legacy Code (5x more)
-
-=== Wikis for Knowledge Management (4x more)
-
-=== SQL (3x more)
+=== The vi Editor (2x more)
+Yeah, I had to put add it.  It has a brutal learning curve.  But once you get good at it, it's shockingly productive.  If a person is going to spend up to four decades of their career editing files, it's well worth the few months of learning curve to get all that productivity.
 
 === Regular Expressions (2x more)
 
-=== The vi Editor (2x more)
-Yeah, I had to put add it.  It has a brutal learning curve.  But once you get good at it, it's shockingly productive.  If a person is going to spend up to four decades of their career editing files, it's well worth the few months of learning curve to get all that productivity.
+=== SQL (3x more)
+
+=== Wikis for Knowledge Management (4x more)
+
+=== Refactoring Legacy Code (5x more)
+
+=== Linux (10x more)
+And finally, we reach THE KING OF ALL TECHNOLOGIES!  Linux is THE platform of the technological world.  95% of the top million web sites run Linux.  100% of the top 500 super computers run Linux.  For the developer, it's a toolbox of every possible tool--where you can constantly make new tools that multiply your power indefinitely.  For the system administrator, it's a rock solid platform.  However great you think it is, it's 10x better.  Yeah, I'm biased, but I really don't know how anyone becomes a high-power technologist without being extremely skilled in the core platform of our industry.
 
 ---
 
