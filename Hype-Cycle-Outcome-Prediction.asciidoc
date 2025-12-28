@@ -129,4 +129,8 @@ Something already has a proven track record.  If a new technology uses it and ad
 === Invest in the Future
 Hype tends to promise something easy in the short term.  Life just isn't like that.  Watch for things that look too good to be true and reject them.  Look for effort that takes time to pay off and make the steady investment.
 
+=== Mountain out of a Mole Hill
+TODO.
+
+
 ---
