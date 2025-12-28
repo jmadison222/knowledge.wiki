@@ -25,7 +25,7 @@ toc::[]
 
 *My Experience* - Two departments in the company I was in were considering an EAV solution.  I was responsible for one of those departments.  I fought it successfully, so my department didn't do it.  The other department did it.  Within eight years, they brought it in, watched if fail, and ran it off.
 
-*The Clue* - Almost every flexible design trades off 
+*The Clues* - Almost every flexible design trades off against performance.  If extremely high flexibility is being promised, worry about extremely bad performance.  Most technologies serve some broader purpose.  Even if it works in a silo, ask how it works in an enterprise context, particularly with other technologies that don't share the same traits.
 
 === Blockchain (90% hype)
 
