@@ -130,7 +130,9 @@ Something already has a proven track record.  If a new technology uses it and ad
 Hype tends to promise something easy in the short term.  Life just isn't like that.  Watch for things that look too good to be true and reject them.  Look for effort that takes time to pay off and make the steady investment.
 
 === Mountain out of a Mole Hill
-TODO.
+The technology really does do something useful, but not more than that.  Yet the hype seems to be promising much more than what can be concretely demonstrated.
 
+=== No Means of Monetization
+TODO.
 
 ---
