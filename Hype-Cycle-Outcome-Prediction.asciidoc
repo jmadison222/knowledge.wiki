@@ -19,6 +19,13 @@ toc::[]
 == Too Much Hype
 
 === EAV Databases (95% hype)
+*The Hype* - Entity/Attribute/Value databases essentially transpose all the columns you can think of into rows.  Conceptually, it's one big table with three columns: the name of the entity, the name of the attribute on that entity, and the value for that attribute on that entity.  Long story short, you can represent the entire universe and everything in it in one table.  It's a little more complicated than that, but not much.  If you do this, you have an infinitely flexible model.  No more structure changes in your database, it's all just rows, so all your change is just INSERT, UPDATE, and DELETE statements.  
+
+*The Balance* - Two problems.  First problem is performance.  While there are very few tables (it comes out closer to a dozen than one, but close enough), they are extremely long.  You then have to impose some type of schema over them--think views over tables.  Trouble is, every time you query those views, it has to grab data from those very long tables.  You can materialize the views, but that mostly just punts the problem.  Second problem is that while the EAV database is, yes, super flexible, the ecosystem around it is not.  Once you publish those views, your enterprise bolts itself to them.  So could you change them or publish new ones super-fast.  Absolutely.  But that's not the longest pole in the tent.  If the enterprise around the EAV database is brittle (and it is), then all that flexibility doesn't matter.  At best, if you have a small environment with a lot of control of the things around the database, EAV could work.
+
+*My Experience* - Two departments in the company I was in were considering an EAV solution.  I was responsible for one of those departments.  I fought it successfully, so my department didn't do it.  The other department did it.  Within eight years, they brought it in, watched if fail, and ran it off.
+
+*The Clue* - Almost every flexible design trades off 
 
 === Blockchain (90% hype)
 
@@ -42,6 +49,9 @@ These are the events that really were game changers, and if they had been allowe
 == Reasonable Hype
 
 === SOA (40% hype)
+TODO.
+
+See next: Microservices Architecture
 
 === Cloud (40% hype)
 
@@ -84,6 +94,17 @@ Yeah, I had to put add it.  It has a brutal learning curve.  But once you get go
 
 === Linux (10x more)
 And finally, we reach THE KING OF ALL TECHNOLOGIES!  Linux is THE platform of the technological world.  95% of the top million web sites run Linux.  100% of the top 500 super computers run Linux.  For the developer, it's a toolbox of every possible tool--where you can constantly make new tools that multiply your power indefinitely.  For the system administrator, it's a rock solid platform.  However great you think it is, it's 10x better.  Yeah, I'm biased, but I really don't know how anyone becomes a high-power technologist without being extremely skilled in the core platform of our industry.
+
+== Incoming
+These are candidates I'm still thinking about.
+
+=== Microservices Architecture
+TODO.  I might just mash this one into SOA.
+
+See next: Event-Driven Architecture.
+
+=== Event-Driven Architecture
+TODO.  I might just mash this one into SOA.
 
 ---
 
