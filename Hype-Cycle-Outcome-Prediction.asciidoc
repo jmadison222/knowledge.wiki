@@ -61,7 +61,9 @@ See next: Microservices Architecture
 
 *The Balance* - The reality is that while only 10% of data may be structured, it's most of the important things.  Finances, for example, are extremely structured.  So while unstructured data is vast, it's noise content is extremely high.  The win is to use unstructured for the things it does well, write the rest off as noise, and never take your eye off the ball of structured data where most of your critical things remain.
 
-*The Clue* - Regular expressions and tokenization are the heart and soul of unstructured text work and they're decades old.  There are now engines that can generate them and do lots of tricks with them.  But crushing unstructured data was a thing well before the hype, and it hasn't change much, other than some useful AI automation around it.
+*The Clues*
+
+_History Repeats Itself_ - Regular expressions and tokenization are the heart and soul of unstructured text work and they're decades old.  There are now engines that can generate them and do lots of tricks with them.  But crushing unstructured data was a thing well before the hype, and it hasn't change much, other than some useful AI automation around it.
 
 
 === Dimensional Modeling (20% hype)
@@ -82,7 +84,11 @@ The benefits of open source were obvious--it's free.  It grew in the industry qu
 While the greater problem in our industry is too much hype, it is also the case that some things don't get enough attention.  Here is my short list of power tools that need to get way more popularity in the industry and advanced use by technologists.
 
 === The vi Editor (2x more)
-Yeah, I had to put add it.  It has a brutal learning curve.  But once you get good at it, it's shockingly productive.  If a person is going to spend up to four decades of their career editing files, it's well worth the few months of learning curve to get all that productivity.
+*The [Negative] Hype* - Vi has a brutal learning curve.  What kind of craziness is it to have every key on the keyboard be a command?  And how do you keep your head on straight when you have to constantly swap back and forth between the edit and command modes.  And it's all text based in a graphical world.  What a mess!
+
+*The Clues*
+
+_Invest in the Future_ - Once you get good at it, it's shockingly productive.  If a person is going to spend up to four decades of their career editing files, it's well worth the few months of learning curve to get all that productivity. When every key is a command, the path to any given command is vastly shorter.  The mode switching becomes very intuitive over time.  And all that graphical noise in a typical IDE just isn't needed.
 
 === Regular Expressions (2x more)
 
@@ -93,7 +99,11 @@ Yeah, I had to put add it.  It has a brutal learning curve.  But once you get go
 === Refactoring Legacy Code (5x more)
 
 === Linux (10x more)
-And finally, we reach THE KING OF ALL TECHNOLOGIES!  Linux is THE platform of the technological world.  95% of the top million web sites run Linux.  100% of the top 500 super computers run Linux.  For the developer, it's a toolbox of every possible tool--where you can constantly make new tools that multiply your power indefinitely.  For the system administrator, it's a rock solid platform.  However great you think it is, it's 10x better.  Yeah, I'm biased, but I really don't know how anyone becomes a high-power technologist without being extremely skilled in the core platform of our industry.
+*The [Negative] Hype* - 
+
+*The Clues*
+
+_Cult Following of Real Engineers_ - And finally, we reach THE KING OF ALL TECHNOLOGIES!  Linux is THE platform of the technological world.  95% of the top million web sites run Linux.  100% of the top 500 super computers run Linux.  For the developer, it's a toolbox of every possible tool--where you can constantly make new tools that multiply your power indefinitely.  For the system administrator, it's a rock solid platform.  However great you think it is, it's 10x better.  Yeah, I'm biased, but I really don't know how anyone becomes a high-power technologist without being extremely skilled in the core platform of our industry.
 
 == Incoming
 These are candidates I'm still thinking about.
@@ -107,4 +117,16 @@ See next: Event-Driven Architecture.
 TODO.  I might just mash this one into SOA.
 
 ---
+== Summary of Clues
+The list of clues given above, stated in generalized form.
+
+_History Repeats Itself_ - Something already has a proven track record.  If a new technology uses it and admits it, that's a strengths.  If a new technology uses it and rebrands it as something new, it's hype.  Just use the proven part.
+
+_Cult Following of Real Engineers_ - Cynical engineers with a proven track record hate hype.  They tend to hate ANYTHING new, so that part doesn't help.  But if they LIKE a new technology, that's a very positive indicator.  Keep an eye on the things they have a positive view toward.
+
+_Invest in the Future_ - Hype tends to promise something easy in the short term.  Life just isn't like that.  Watch for things that look too good to be true and reject them.  Look for effort that takes time to pay off and make the steady investment.
+
+---
+
+
 
