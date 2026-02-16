@@ -26,7 +26,7 @@ toc::[]
 * *link:https://www.youtube.com/watch?v=XxvanByR9E4[LLMs Will Keep Producing Bugs Forever]* - Video by Zoran.
 
 * *link:https://arxiv.org/pdf/2510.26787[Remote Labor Index: Measuring AI Automation of Remote Work]* - AI underperforms humans 95% of the time.
-** *link:https://www.youtube.com/watch?v=z3kaLM8Oj4o[Summary Video]*
+** *link:https://www.youtube.com/watch?v=z3kaLM8Oj4o[Summary Video]* - Summary of the paper by ColdFusion.
 
 
 
