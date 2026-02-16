@@ -12,7 +12,7 @@
 |
 
 ---
-General AI papers for reference.
+General AI discussions for reference.
 
 toc::[] 
 
@@ -23,6 +23,6 @@ toc::[]
 
 * *link:https://courses.cs.umbc.edu/471/papers/turing.pdf[Computing Machinery and Intelligence]* - By Alan Turing.  Includes "The Imitation Game".
 
-* *link:https://www.youtube.com/watch?v=XxvanByR9E4[LLMs Will Keep Producing Bugs Forever] - Video by Zoran.
+* *link:https://www.youtube.com/watch?v=XxvanByR9E4[LLMs Will Keep Producing Bugs Forever]* - Video by Zoran.
 
 ---
