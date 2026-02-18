@@ -29,6 +29,9 @@ toc::[]
 
 ** *link:https://www.youtube.com/watch?v=z3kaLM8Oj4o[Summary Video]* - Summary of the paper by ColdFusion.
 
+* *link:https://www.pwc.com/gx/en/ceo-survey/2026/pwc-ceo-survey-2026.pdf[PWC's 29th Global CEO Survey - Leading Through Uncertainty in the Age of AI]* -  According to a recent survey by professional services network PwC, more than half of the 4,454 CEO respondents said “their companies aren’t yet seeing a financial return from investments in AI.  Only 30 percent reported increased revenue from AI in the last 12 months. However, a far more significant 56 percent said AI has failed to either boost revenue or lower costs. A mere 12 percent of CEOs reported that it’d accomplished both goals.
+
+** *link:https://futurism.com/artificial-intelligence/ceos-ai-returns[Summary Article]* - Summary of the paper by Futurism.
 
 
 
