@@ -16,6 +16,8 @@ General AI discussions for reference.
 
 toc::[] 
 
+_Summaries on this page were either taken from the original work or written by AI._
+
 ---
 == General
 
