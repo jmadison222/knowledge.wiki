@@ -25,7 +25,7 @@ toc::[]
 
 * *link:https://arxiv.org/pdf/2507.00788[Echoes of AI: Investigating the Downstream Effects of AI Assistants on Software Maintainability]* - AI assistants like GitHub Copilot and Cursor improve developer speed, but their impact on maintainability is less understood. This preregistered, two‑phase experiment with 151 mostly professional developers tested whether AI‑assisted code is harder or easier for others to evolve. Developers first added a feature with or without AI, and then new developers later modified those solutions without AI. The study found no meaningful differences in evolution time or code quality between AI‑assisted and non‑assisted code. While AI users in Phase 1 were significantly faster, the resulting code showed no systematic maintainability advantages or drawbacks. The authors note that future work should examine risks such as code bloat and cognitive offloading.
 
-** link:https://www.youtube.com/watch?v=b9EbCb5A408[Summary Video]* - Summary of the paper by Modern Software Engineering.
+** *link:https://www.youtube.com/watch?v=b9EbCb5A408[Summary Video]* - Summary of the paper by Modern Software Engineering.
 
 * *link:https://www.youtube.com/watch?v=XxvanByR9E4[LLMs Will Keep Producing Bugs Forever]* - Video by Zoran.  Large language models will always produce bugs, and not because of poor training or careless engineering, but because of the mathematics that governs how they work. LLMs generate text by predicting the next most likely token, which means they operate on probability rather than logic. That probabilistic nature guarantees that some portion of their output will always be wrong, especially in fields like programming where precision is non‑negotiable.
 
