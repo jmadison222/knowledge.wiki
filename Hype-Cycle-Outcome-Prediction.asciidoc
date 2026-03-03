@@ -33,18 +33,18 @@ toc::[]
 
 === Big Data (80% hype)
 
-=== Self-Driving Cars (60% hype)
-
 === Data Mesh (70% hype)
 
 === Data Vault (70% hype)
 
+=== Self-Driving Cars (60% hype)
+
 == Disappointing Hype
 These are the events that really were game changers, and if they had been allowed to run and succeed without any hype, it would have made things much better.  Thus I don't want to criticize the event because of the hype.  But the event then got hyped.  The hype was a problem.  But the event itself was really solid.
 
-=== The Internet
+=== The Internet (50% hype)
 
-=== Agile Methodologies
+=== Agile Methodologies (50% hype)
 
 == Reasonable Hype
 
@@ -54,6 +54,15 @@ TODO.
 See next: Microservices Architecture
 
 === Cloud (40% hype)
+
+=== Data Science & Machine Learning (30%)
+*The Hype* - 
+
+*The Balance* - These technologies were really interesting and making a difference before they got on the hype radar.  Usually things don't get as much of a chance to mature before the hype starts.
+
+*The Clues*
+
+_Bread and Butter Delivery_ - The technology was working at a small scale on practical matters.  A major study, I believe by IBM, found that large attempts at DS & ML failed, but that it was also quietly succeeding in many small places around most enterprises.
 
 === Unstructured Data (30% hype)
 
