@@ -32,10 +32,6 @@ toc::[]
 * *link:http://www.pdfcalendar.com/monthly/[Printed Calendars]* - 10 pt.  No months in boxes.  Print several months at a time.
 
 ---
-== Personal Computing
-* *link:https://one.google.com/storage[Google Storage]* - 15GB free, but that includes everything.
-
----
 == Candidates
 https://townofwindsorct.com/report/ - Report an issue to the town of Windsor.
 
