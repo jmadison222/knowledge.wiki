@@ -14,8 +14,6 @@
 | link:https://www.accuweather.com/en/us/windsor/06095/daily-weather-forecast/2208581?page=0[Weather]
 |
 
-[[top]]
-
 ---
 These are my personal links.  You really don't need them.  :-)
 
@@ -33,6 +31,10 @@ toc::[]
 
 * *link:http://www.pdfcalendar.com/monthly/[Printed Calendars]* - 10 pt.  No months in boxes.  Print several months at a time.
 
+---
+* *link:one.google.com/storage[Google Storage] - 15GB free, but that includes everything.
+
+---
 == Candidates
 https://townofwindsorct.com/report/ - Report an issue to the town of Windsor.
 
