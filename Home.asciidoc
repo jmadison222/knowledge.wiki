@@ -4,7 +4,8 @@
 :sectnums:
 
 ---
-641971-625449-027104-616121-411994-673959-608828-060885
+sudo wipefs -a /dev/sdX
+sudo dd if=/dev/zero of=/dev/sdX bs=1M count=10
 
 This repository is various bodies of information I like to share.  I hope you find it useful.  Major themes are:
 
