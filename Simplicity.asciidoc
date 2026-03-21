@@ -23,6 +23,8 @@ Instead, consider simplicity a dependent variables and seek independent variable
 
 The list is in order of power with the most powerful on top, such that if several work as a cluster, the cluster stays together.  For example, consistency leads to standardization which leads to generalization, so those three are clustered together.
 
+My personal engineering field is data, which is malleable.  Engineering fields that are more physical might change the order.  For example, in a malleable field, you can standardize first then generalize (which I do at work).  In a more physical field, you have to generalize before standardizing since manufacturing locks solutions in at a point in time (since bridges are set in concrete).
+
 toc::[]
 
 ---
@@ -58,7 +60,7 @@ Publish processes and methodologies that are based in consistency.
 Standardize concerns to a higher level of abstraction to solve a broader collection of problems both now and in the future.
 
 * In Linux, everything is a file, where a file is defined as a stream of bytes.  Viewed this way, everything from a keyboard to the Internet can be handled 
-* _Stems from "standardization".
+* _Emerges from "standardization".
 
 
     USER/SYSTEM TRADEOFF - If the complexity cannot be eliminated, make a
