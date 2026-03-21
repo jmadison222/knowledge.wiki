@@ -19,17 +19,20 @@ toc::[]
 
 ---
 *Terminal Complexity*
+
 Put any necessary complexity at the end of the process and put all the consistent elements before that.
 
 * Ben & Jerry's ice cream makes a general ice cream base and puts in the
   different flavors at the end.
 
 *Bloated Comprehensiveness*
+
 Expand the process to cover many situations even if the expansion performs too much work in simple situations.
 
 * Source control has a few common patterns needing different combinations of basic commands.  Put all those commands together in a script, even if a good number of those commands are not needed in various situations.
 
 *Consistency*
+
 Do similar things the same way.  
 
 * In a portfolio of 100 batch jobs to run, put the run books for each one along the same navigation path in the central knoweldge repostitory.  
