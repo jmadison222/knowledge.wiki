@@ -93,12 +93,12 @@ XML/JSON, HTML v CSS markup, SOAP v REST.
 == Progressive Disclosure
 
 
-== Reduce Precision
+== Reduced Precision
 
 * Equal temperment system
 * Chinese letters
 
-== Constrain Options
+== Constrained Options
 
 * Python and whitespace.
 
@@ -106,7 +106,7 @@ XML/JSON, HTML v CSS markup, SOAP v REST.
 
 * Tell the user what to do.
 
-== Reduce to the Essence
+== Essence
 
 * Dilbert
 * Kung Fu
@@ -115,9 +115,7 @@ XML/JSON, HTML v CSS markup, SOAP v REST.
 
 * JavaScript
 
-== Sort!
-
-In any collection of objects of two or more, sort them in some logical order.
+== Sort - In any collection of objects of two or more, sort them in some logical order.
 
 * Alphabetical or better.
 
