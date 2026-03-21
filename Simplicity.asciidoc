@@ -30,9 +30,7 @@ DRAFT: 20% done.  Just a brain dump at this point.  Several themes are redundant
 toc::[]
 
 ---
-== Deferred Complexity
-
-Put the simple elements of a process at the beginning and put any _necessary_ complexity at the end of the process.
+== DEFERRED COMPLEXITY - Put the simple elements of a process at the start and necessary complexity at the end.
 
 * Ben & Jerry's ice cream makes a consistent and low-cost ice cream base used in all flavors at the beginning of the process then puts the differentiating flavors that are more costly at the end.
 
