@@ -31,7 +31,7 @@ toc::[]
 
 ---
 == DEFERRED COMPLEXITY
-=== Put the easy parts of a process at the start and the hard parts at the end.
+=== Put the easy parts of a process at the start and the hard parts at the end
 
 * Ben & Jerry's ice cream makes a consistent and low-cost ice cream base used in all flavors at the beginning of the process then puts the differentiating flavors that are more costly at the end.
 
