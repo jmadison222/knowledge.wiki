@@ -25,6 +25,8 @@ The list is in order of power with the most powerful on top, such that if severa
 
 My personal engineering field is data, which is malleable.  Engineering fields that are more physical might change the order.  For example, in a malleable field, you can standardize first then generalize (which I do at work).  In a more physical field, you have to generalize before standardizing since manufacturing locks solutions in at a point in time (since bridges are set in concrete).
 
+DRAFT: 20% done.  Just a brain dump at this point.  Several themes are redundant or should be merged to a more general theme.
+
 toc::[]
 
 ---
@@ -62,20 +64,25 @@ Standardize concerns to a higher level of abstraction to solve a broader collect
 * In Linux, everything is a file, where a file is defined as a stream of bytes.  Viewed this way, everything from a keyboard to the Internet can be handled 
 * _Emerges from "standardization".
 
+== User/System Tradeoff
 
-    USER/SYSTEM TRADEOFF - If the complexity cannot be eliminated, make a
-    rational decision to either expose it to the user or embed it in the
-    system.  For example, vehicle transmissions need some complexity; manual
-    transmissions are internally simple but hard for the user; automatic
-    transmissions are internally complex but easy for the user.
+If the complexity cannot be eliminated, make a rational decision to either expose it to the user or embed it in the system.  For example, vehicle transmissions need some complexity; manual transmissions are internally simple but hard for the user; automatic transmissions are internally complex but easy for the user.
 
-    DEFAULTS - Least destructive actions.
+== Use Safe Defaults
+
+Make the system use the least destructive action when more specific user guidance is not available.
+
+== Visibility
+
+* Costco.
+* _Leads to "self-reporting"_.
 
 
-    VISIBILITY - Costco.  Leads to "self-reporting".
+== Self-Reporting
 
-    SELF-REPORTING - TODO.  Versus having an outside agent have to do it.
-    Stems from "visibility"
+Versus having an outside agent have to do it.
+
+Stems from "visibility"
 
     SUFFICIENCY - XML/JSON, HTML v CSS markup, SOAP v REST.  
 
@@ -84,27 +91,36 @@ Standardize concerns to a higher level of abstraction to solve a broader collect
     PROGRESSIVE DISCLOSURE
 
 
-Reduce Precision
+== Reduce Precision
+
 * Equal temperment system
 * Chinese letters
 
-Constrain Options
+== Constrain Options
+
 * Python and whitespace.
 
-Guideposts
+== Guideposts
+
 * Tell the user what to do.
 
-Essence
+== Reduce to the Essence
+
 * Dilbert
 * Kung Fu
 
-Pass the Buck
+== Pass the Buck
+
 * JavaScript
 
-Sorting
+== Sort!
+
+In any collection of objects of two or more, sort them in some logical order.
+
 * Alphabetical or better.
 
-Feedback
+== Feedback
+
 * Tell the user how things are going.
 
 
