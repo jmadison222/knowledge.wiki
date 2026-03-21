@@ -17,7 +17,9 @@ You cannot control your way out of complexity.  You must build it in from the st
 * Simplicity scales.
 * Complexity does not.
 
-Simplicity is best treated as a dependent variable.  You can try to create it directly, but that risks dropping below the level of _necessary_ complexity per Einstein's tongue-in-check observation that, "everything should be as simple, but no simpler."  Instead, consider simplicity a dependent variables and seek independent variables that lead to complexity, such as those below.  These are factors you can engineer into your solution to produce simplicity, and therefore scale.
+Simplicity is best treated as a dependent variable.  You can try to create it directly, but that risks dropping below the level of _necessary_ complexity per Einstein's tongue-in-check observation that, "everything should be as simple, but no simpler."  
+
+Instead, consider simplicity a dependent variables and seek independent variables that lead to complexity, such as those below.  These are factors you can engineer into your solution to produce simplicity, and therefore scale.
 
 toc::[]
 
