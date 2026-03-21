@@ -68,7 +68,7 @@ Standardize concerns to a higher level of abstraction to solve a broader collect
 
 If the complexity cannot be eliminated, make a rational decision to either expose it to the user or embed it in the system.  For example, vehicle transmissions need some complexity; manual transmissions are internally simple but hard for the user; automatic transmissions are internally complex but easy for the user.
 
-== Use Safe Defaults
+== Safe Defaults
 
 Make the system use the least destructive action when more specific user guidance is not available.
 
@@ -84,11 +84,13 @@ Versus having an outside agent have to do it.
 
 Stems from "visibility"
 
-    SUFFICIENCY - XML/JSON, HTML v CSS markup, SOAP v REST.  
+== Sufficiency
 
-    INCREMENTAL FEEDBACK
+XML/JSON, HTML v CSS markup, SOAP v REST.  
 
-    PROGRESSIVE DISCLOSURE
+== Incremental Feedback
+
+== Progressive Disclosure
 
 
 == Reduce Precision
