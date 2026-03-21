@@ -43,25 +43,33 @@ toc::[]
 * Source control has a few common patterns needing different combinations of basic commands.  Put all those commands together in a script, even if a good number of those commands are not needed in various situations.
 
 == Consistency
-
-Do similar things the same way.  
+=== Do similar things the same way.  
 
 * In a portfolio of 100 batch jobs to run, put the run books for each one along the same navigation path in the central knoweldge repostitory.  
 * _Leads to "standardization"_.
 
 == Standardization
+=== Publish processes and methodologies that are based in consistency.
 
-Publish processes and methodologies that are based in consistency.
+Examples:
 
 * Every 120V outlet in the U.S. takes the same plug.
+
+See Also:
+
 * _Emerges from "consistency"_.  
 * _Leads to "generalization"_.
 
 == Generalization
+== Standardize to a higher level of abstraction to solve a broader collection of problems.
 
-Standardize concerns to a higher level of abstraction to solve a broader collection of problems both now and in the future.
 
-* In Linux, everything is a file, where a file is defined as a stream of bytes.  Viewed this way, everything from a keyboard to the Internet can be handled 
+Examples:
+
+* In Linux, everything is a file, where a file is defined as a stream of bytes.  Viewed this way, everything from a keyboard to the Internet can be handled.
+
+See Also:
+
 * _Emerges from "standardization".
 
 == User/System Tradeoff
@@ -115,7 +123,8 @@ XML/JSON, HTML v CSS markup, SOAP v REST.
 
 * JavaScript
 
-== SORTING - In any collection of objects of two or more, sort objects in a logical order.
+== Sorting
+=== In any collection of objects of two or more, sort objects in a logical order.
 
 This is a freebee.  I've been amazed throughout my career how many collections of objects are in no logical order.  This forces people to traverse the entire list.  With a sorted list, people essentially do a binary search.  
 
