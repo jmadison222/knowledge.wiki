@@ -115,9 +115,11 @@ XML/JSON, HTML v CSS markup, SOAP v REST.
 
 * JavaScript
 
-== SORT - In any collection of objects of two or more, sort objects in a logical order.
+== SORTING - In any collection of objects of two or more, sort objects in a logical order.
 
-* Alphabetical or better.
+This is a freebee.  I've been amazed throughout my career how many collections of objects are in no logical order.  This forces people to traverse the entire list.  With a sorted list, people essentially do a binary search.  
+
+As a default, use a naturally collating order such as alphabetical or numerical.  If there is a better order, use it, and tell the reader.  If your better order might be your opinion, versus a general notion, fall back to the more general collation.
 
 == Feedback
 
