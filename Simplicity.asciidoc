@@ -12,6 +12,12 @@
 |
 
 ---
+You cannot control your way out of complexity.  You must build it in from the start or refactor it in later.  While simplicity can be its own value proposition, its primary value is scale:
+
+* Simplicity scales.
+* Complexity does not.
+
+Simplicity is a dependent variable.  You can't create it directly.  The items below are independent variables.  They are factors you can engineer into your solution to produce simplicity, and therefore scale.
 
 toc::[]
 
