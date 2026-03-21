@@ -115,7 +115,7 @@ XML/JSON, HTML v CSS markup, SOAP v REST.
 
 * JavaScript
 
-== Sort - In any collection of objects of two or more, sort them in some logical order.
+== SORT - In any collection of objects of two or more, sort objects in a logical order.
 
 * Alphabetical or better.
 
