@@ -30,7 +30,7 @@ DRAFT: 20% done.  Just a brain dump at this point.  Several themes are redundant
 toc::[]
 
 ---
-== DEFERRED COMPLEXITY
+== Deferred Complexity
 === Put the easy parts of a process at the start and the hard parts at the end
 
 * Ben & Jerry's ice cream makes a consistent and low-cost ice cream base used in all flavors at the beginning of the process then puts the differentiating flavors that are more costly at the end.
@@ -38,8 +38,7 @@ toc::[]
 * _Leads to "Pass the Buck"_.
 
 == Intentional Overengineering
-
-Expand the process to cover many situations even if the expansion performs too much work in simple situations.
+=== Expand the process to cover many situations even if complicates simple situations.
 
 * Source control has a few common patterns needing different combinations of basic commands.  Put all those commands together in a script, even if a good number of those commands are not needed in various situations.
 
