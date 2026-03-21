@@ -21,6 +21,8 @@ Simplicity is best treated as a dependent variable.  You can try to create it di
 
 Instead, consider simplicity a dependent variables and seek independent variables that lead to simplicity, such as those below.  These are factors you can engineer into your solution to produce simplicity, and therefore scale.
 
+The list is in order of power with the most powerful on top, such that if several work as a cluster, the cluster stays together.  For example, consistency leads to standardization which leads to generalization, so those three are clustered together.
+
 toc::[]
 
 ---
@@ -79,6 +81,29 @@ Standardize concerns to a higher level of abstraction to solve a broader collect
 
     PROGRESSIVE DISCLOSURE
 
+
+Reduce Precision
+* Equal temperment system
+* Chinese letters
+
+Constrain Options
+* Python and whitespace.
+
+Guideposts
+* Tell the user what to do.
+
+Essence
+* Dilbert
+* Kung Fu
+
+Pass the Buck
+* JavaScript
+
+Sorting
+* Alphabetical or better.
+
+Feedback
+* Tell the user how things are going.
 
 
 
