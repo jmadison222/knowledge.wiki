@@ -87,10 +87,9 @@ Make the system use the least destructive action when more specific user guidanc
 
 
 == Self-Reporting
+=== Have the system publish its health as an integral part of its operations.
 
-Versus having an outside agent have to do it.
-
-Stems from "visibility"
+* _Emerges from "visibility"_.
 
 == Sufficiency
 
@@ -102,9 +101,16 @@ XML/JSON, HTML v CSS markup, SOAP v REST.
 
 
 == Reduced Precision
+Provide features at a lower level of fidelity.
 
-* Equal temperment system
+* The 12 notes of the western music scale are equal distances apart but they are not mathematically aligned.  The 5 notes of the eastern music scale are perfectly mathematically aligned.  Not sure how this is simplicity. :-)  
+
 * Chinese letters
+
+== Reduced Functionality
+Make the deliberate choice to give the system fewer features.
+
+* Undo/redo is a common feature of software.  It is very difficult to implement.  I was on a project that needed it.  It was 30% of the total project cost.  A new project manager was hired.  He asked why we needed undo/redo.  The user said it was nice to have.  The feature was pulled.  The 30% was saved.
 
 == Constrained Options
 
