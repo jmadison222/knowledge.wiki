@@ -17,12 +17,32 @@
 toc::[] 
 
 ---
-= Requirements
+= System Requirements
 
 * Linux is the operating system
 * Python is the programming language.
 * Invocation is from the command line.
-* The invocation from the command line is done with "python agent-bus.py"
+* Key components of the system are shown in all capitals in the requirements for clarity.
+* Do not use all capitals for objects in the code.  Favor camel case where reasonable.
+
+---
+= Message Structure
+* The PRODUCER and CONSUMER will pass a MESSAGE.
+* The MESSAGE contains an OPERATION and OPERAND-1 and OPERAND-2.
+* The format of the MESSAGE is JSON.
+
+---
+= Producer
+* The invocation of the PRODUCER from the command line is done with "python producer.py"
+* The PRODUCER listens to TCP/IP port 30101.
+* The PRODUCER consumes a MESSAGE from the TCP/IP port.
+* The PRODUCER finds the OPERATION in the MESSAGE.
+* If the OPERATION
+
+---
+= Consumer
+
+* The invocation of the consumer from the command line is done with "python consumer.py"
 * Some number of parameters may be passed on the command line.
 * The first parameter is the name of an operation.
 * The second parameter is an operand of the operation stated in the first parameter.
