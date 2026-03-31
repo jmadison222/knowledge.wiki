@@ -37,10 +37,15 @@ toc::[]
 * The PRODUCER listens to TCP/IP port 30101.
 * The PRODUCER consumes a MESSAGE from the TCP/IP port.
 * The PRODUCER finds the OPERATION in the MESSAGE.
-* If the OPERATION is "multiply", the PRODUCER returns the product of OPERAND-1 and OPERAND-2 over the TCP/IP port.
-* If the OPERATION is "add", the PRODUCER returns the sum of OPERAND-1 and OPERAND-2 over the TCP/IP port.
-* The outcome of the OPERATION on the OPERANDS is the RESULT.
-* The PRODUCER runs indefinitely until a user sends Control-C.
+* If the OPERATION is "multiply", the PRODUCER determines the product of OPERAND-1 and OPERAND-2 as the ANSWER
+* If the OPERATION is "add", the PRODUCER determines the sum of OPERAND-1 and OPERAND-2 as the ANSWER.
+* The PRODUCER builds a message to return in the manner prescribed next.
+* The PRODUCER puts all the original parts of the message it received so that the inputs are traceable.
+* The PRODUCER puts the ANSWER into the MESSAGE.
+* The PRODUCER shows the message on the command line so the USER can see the content.
+* The PRODUCER sends the MESSAGE over the TCP/IP port so the CONSUMER can receive it.
+* The PRODUCER waits for another message.
+* The PRODUCER runs indefinitely until a USER sends Control-C.
 
 ---
 = Consumer
@@ -59,6 +64,8 @@ toc::[]
 ---
 = User
 
+* The USER is a human at the Linux command line.
+* The USER will invoke each of the PRODUCER and CONSUMER.
 
 
 
