@@ -70,4 +70,8 @@ toc::[]
 * The USER will invoke the CONSUMER each time it needs an ANSWER by running "python consumer.py" with parameters.
 * The USER may provide different parameters to the CONSUMER each time the CONSUMER is run.
 
+---
+== Notes
+Ignore everything in this section and the remainder of the page.  These are notes not requirements.
 
+for i in {1..1000}; do python consumer.py add $(( (RANDOM % 10) + 1 )) $(( (RANDOM % 10) + 1 )) ; done
