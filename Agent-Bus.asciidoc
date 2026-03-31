@@ -53,23 +53,21 @@ toc::[]
 * The invocation of the CONSUMER from the command line is done with "python consumer.py"
 * Some number of parameters may be passed on the command line.
 * The first parameter is the name of an OPERATION.
-* The second parameter is OPERAND-1
-* The third parameter is OPERAND-2
+* The second parameter is OPERAND-1.
+* The third parameter is OPERAND-2.
 * If any parameters are not present, the user is given a help message on how to properly pass parameters.
 * The CONSUMER puts the OPERATION, OPERAND-1, and OPERAND-2 into the MESSAGE format that is common to both the PRODUCER and CONSUMER.
 * The CONSUMER leaves the ANSWER blank.
 * The CONSUMER connects to TCP/IP port 30101 and sends the MESSAGE it has built.
-* The CONSUMER runs indefinitely until a user sends Control-C.
+* The CONSUMER waits for a MESSAGE from the PRODUCER to come over the TCP/IP port.
+* When a return MESSAGE is received from the PRODUCER, the CONSUMER displays it on the screen for the USER.
 
 ---
 = User
 
 * The USER is a human at the Linux command line.
-* The USER will invoke each of the PRODUCER and CONSUMER.
-
-
-
-
-
+* The USER will invoke the PRODUCER for it to run indefinitely.
+* The USER will invoke the CONSUMER each time it needs an ANSWER by running "python consumer.py" with parameters.
+* The USER may provide different parameters to the CONSUMER each time the CONSUMER is run.
 
 
