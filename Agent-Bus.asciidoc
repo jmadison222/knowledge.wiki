@@ -27,7 +27,7 @@ toc::[]
 
 ---
 = Message Structure
-* The PRODUCER and CONSUMER will pass a MESSAGE.
+* The AGENT, PRODUCER, and CONSUMER can each pass a MESSAGE.
 * The format of the MESSAGE is JSON.
 * The MESSAGE contains the following fields:
 ** AGENT_NAME - A string that uniquely identifies an AGENT.
@@ -38,15 +38,22 @@ toc::[]
 ** ANSWER - A number that is produced from an OPERATION.
 * The AGENT_TYPE must have exactly one of the values "producer" or "consumer".
 * Any AGENT_TYPE that is not one of the allowed values must cause the process to terminate with a graceful message.
-* The OPERATIONS must have exactly one of the values "add", "multiply", or "answer".
+* The OPERATIONS must have exactly one of the values "add", "multiply", "retrieve", or "answer".
 
 ---
 = Message Bus
 * The purpose of the MESSAGE_BUS is to facilitate the passing of MESSAGES among AGENTS, PRODUCERS, and CONSUMERS.
 * The invocation of the MESSAGE_BUS from the command line is done with "python bus.py"
 * The MESSAGE_BUS maintains a FIFO queue of messages.
-* The MESSAGE_BUS puts all MESSAGES on the FIFO queue when the AGENT_TYPE in the message is "consumer".
 * The MESSAGE_BUS listens on TCP/IP for AGENTS, PRODUCERS, or CONSUMERS to send MESSAGES or request MESSAGES.
+* When the AGENT_TYPE in the MESSAGE is "consumer", the MESSAGE_BUS puts the MESSAGE on the FIFO queue.
+* When a MESSAGE has an AGENT_TYPE of producer "producer" and and an OPERATION of "retrieve", the MESSAGE_BUS takes the following actions:
+** Search from the front of the FIFO queue for the first message that contains and OPERATION of "add" or "multiply".
+** Provide the MESSAGE from the FIFO queue to the AGENT that sent the MESSAGE with an OPERATION of "retrieve".
+** Remove the MESSAGE from the FIFO queue that was just sent to the AGENT that sent the MESSAGE with an OPERATION of "retrieve".
+
+
+fines the first message in the FIFO queue that has "add" or "multiply" as the OPERATION, 
 * The MESSAGE_BUS runs indefinitely until a USER sends Control-C.
 
 ---
