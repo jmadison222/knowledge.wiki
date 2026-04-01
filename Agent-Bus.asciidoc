@@ -19,22 +19,34 @@ toc::[]
 ---
 = System Requirements
 
-* Linux is the operating system
+* Linux is the operating system.
 * Python is the programming language.
 * Invocation is from the command line.
-* Key components of the system are shown in all capitals in the requirements for clarity.
-* Do not use all capitals for objects in the code.  Favor camel case where reasonable.
+* All communication among AGENTS, PRODUCERS, and CONSUMERS is over TCP/IP.
+* The TCP/IP ports used start at 30000 and may range up to 31000.
+
+---
+= Message Bus
+* The purpose of the MESSAGE_BUS is to facilitate the passing of MESSAGES among AGENTS, PRODUCERS, and CONSUMERS.
+* The invocation of the MESSAGE_BUS from the command line is done with "python bus.py"
+
+* The MESSAGE_BUS runs indefinitely until a USER sends Control-C.
 
 ---
 = Message Structure
 * The PRODUCER and CONSUMER will pass a MESSAGE.
-* The MESSAGE contains the fields OPERATION, OPERAND-1, OPERAND-2, ANSWER.
 * The format of the MESSAGE is JSON.
+* The MESSAGE contains the following fields:
+** AGENT_NAME - A string that uniquely identifies an AGENT.
+** OPERATION - A string that describes an ACTION performed by an AGENT.
+** OPERAND-1 - A number that participates in an OPERATION.
+** OPERAND-2 - A number that participates in an OPERATION.
+** ANSWER - A number that is produced from an OPERATION.
 
 ---
 = Producer
 * The invocation of the PRODUCER from the command line is done with "python producer.py"
-* The PRODUCER listens to TCP/IP port 30101.
+* The PRODUCER listens to the TCP/IP port.
 * The PRODUCER consumes a MESSAGE from the TCP/IP port.
 * The PRODUCER finds the OPERATION in the MESSAGE.
 * If the OPERATION is "multiply", the PRODUCER determines the product of OPERAND-1 and OPERAND-2 as the ANSWER
@@ -51,12 +63,13 @@ toc::[]
 = Consumer
 
 * The invocation of the CONSUMER from the command line is done with "python consumer.py"
-* Some number of parameters may be passed on the command line.
-* The first parameter is the name of an OPERATION.
-* The second parameter is OPERAND-1.
-* The third parameter is OPERAND-2.
+* The command line takes the following positional parameters:
+** AGENT_NAME
+** OPERATION
+** OPERAND-1
+** OPERAND-2
 * If any parameters are not present, the user is given a help message on how to properly pass parameters.
-* The CONSUMER puts the OPERATION, OPERAND-1, and OPERAND-2 into the MESSAGE format that is common to both the PRODUCER and CONSUMER.
+* The CONSUMER puts AGENT_NAME, OPERATION, OPERAND-1, OPERAND-2 into the MESSAGE format that is common to both the PRODUCER and CONSUMER.
 * The CONSUMER leaves the ANSWER blank.
 * The CONSUMER connects to TCP/IP port 30101 and sends the MESSAGE it has built.
 * The CONSUMER waits for a MESSAGE from the PRODUCER to come over the TCP/IP port.
