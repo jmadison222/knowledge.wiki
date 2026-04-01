@@ -26,22 +26,28 @@ toc::[]
 * The TCP/IP ports used start at 30000 and may range up to 31000.
 
 ---
-= Message Bus
-* The purpose of the MESSAGE_BUS is to facilitate the passing of MESSAGES among AGENTS, PRODUCERS, and CONSUMERS.
-* The invocation of the MESSAGE_BUS from the command line is done with "python bus.py"
-
-* The MESSAGE_BUS runs indefinitely until a USER sends Control-C.
-
----
 = Message Structure
 * The PRODUCER and CONSUMER will pass a MESSAGE.
 * The format of the MESSAGE is JSON.
 * The MESSAGE contains the following fields:
 ** AGENT_NAME - A string that uniquely identifies an AGENT.
+** AGENT_TYPE - A string that provides the type of AGENT.  
 ** OPERATION - A string that describes an ACTION performed by an AGENT.
 ** OPERAND-1 - A number that participates in an OPERATION.
 ** OPERAND-2 - A number that participates in an OPERATION.
 ** ANSWER - A number that is produced from an OPERATION.
+* The AGENT_TYPE must have exactly one of the values "producer" or "consumer".
+* Any AGENT_TYPE that is not one of the allowed values must cause the process to terminate with a graceful message.
+* The OPERATIONS must have exactly one of the values "add", "multiply", or "answer".
+
+---
+= Message Bus
+* The purpose of the MESSAGE_BUS is to facilitate the passing of MESSAGES among AGENTS, PRODUCERS, and CONSUMERS.
+* The invocation of the MESSAGE_BUS from the command line is done with "python bus.py"
+* The MESSAGE_BUS maintains a FIFO queue of messages.
+* The MESSAGE_BUS puts all MESSAGES on the FIFO queue when the AGENT_TYPE in the message is "consumer".
+* The MESSAGE_BUS listens on TCP/IP for AGENTS, PRODUCERS, or CONSUMERS to send MESSAGES or request MESSAGES.
+* The MESSAGE_BUS runs indefinitely until a USER sends Control-C.
 
 ---
 = Producer
