@@ -38,21 +38,37 @@ toc::[]
 ** ANSWER - A number that is produced from an OPERATION.
 * The AGENT_TYPE must have exactly one of the values "producer" or "consumer".
 * Any AGENT_TYPE that is not one of the allowed values must cause the process to terminate with a graceful message.
-* The OPERATIONS must have exactly one of the values "add", "multiply", "retrieve", or "answer".
+* The OPERATIONS must have exactly one of the values "buy", "retrieve", or "sell".
+
 
 ---
 = Message Bus
-* The purpose of the MESSAGE_BUS is to facilitate the passing of MESSAGES among AGENTS, PRODUCERS, and CONSUMERS.
+* The MESSAGE_BUS uses the design pattern of message passing using a bus architecture as commonly found in industry literature.
+* The purpose of the MESSAGE_BUS is to facilitate the passing of MESSAGES among AGENTS.
 * The invocation of the MESSAGE_BUS from the command line is done with "python bus.py"
 * The MESSAGE_BUS maintains a FIFO queue of messages.
-* The MESSAGE_BUS listens on TCP/IP for AGENTS, PRODUCERS, or CONSUMERS to send MESSAGES or request MESSAGES.
-* When the AGENT_TYPE in the MESSAGE is "consumer", the MESSAGE_BUS puts the MESSAGE on the FIFO queue.
+** Additions to the FIFO queue occur at the end of the queue only.
+** Removals from the FIFO queue occur at the front of the queue by default.
+** If a search is performed on the FIFO queue, a removal from the queue may occur for the message that was found in the search.
+** There is exactly one FIFO queue in the MESSAGE_BUS.
 
-* When a MESSAGE has an AGENT_TYPE of producer "producer" and and an OPERATION of "retrieve", the MESSAGE_BUS takes the following actions:
+* When inside the MESSAGE_BUS, a MESSAGE can take on the role of incoming MESSAGE, existing MESSAGE, or outgoing MESSAGE:
+** A MESSAGE is an incoming MESSAGE when it comes from an AGENT and is sent to the MESSAGE_BUS.
+** A MESSAGE is an existing MESSAGE when it is stored in the FIFO queue.
+** A MESSAGE becomes an outgoing MESSAGE when it has been removed from the FIFO queue and is being provided to an AGENT by the MESSAGE_BUS.
+
+* The MESSAGE_BUS listens on TCP/IP for AGENTS to provide incoming MESSAGES.
+
+* When an incoming MESSAGE has an AGENT_TYPE of "consumer" and an OPERATION of "buy", the MESSAGE_BUS takes the following actions:
+** Search from the front of the FIFO queue for the first existing message that matches the AGENT_NAME and OPERATION of the MESSAGE.
+** If the search finds an existing MESSAGE already on the FIFO queue, return it to the AGENT immediately and take no further action.
+** If the search does not find an existing MESSAGE already on the FIFO queue, place the incoming MESSAGE at the end of the FIFO queue.
+
+* When an incoming MESSAGE has an AGENT_TYPE of "producer" and an OPERATION of "retrieve", the MESSAGE_BUS takes the following actions:
 ** If the FIFO queue is empty, return the MESSAGE back to the AGENT that made the request with no changes and skip the remaining steps.
-** Search from the front of the FIFO queue for the first message that contains and OPERATION of "add" or "multiply".
-** Provide the MESSAGE from the FIFO queue to the AGENT.
-** Remove the MESSAGE from the FIFO queue that was just sent to the AGENT.
+** Search from the front of the FIFO queue for the first existing MESSAGE that contains an OPERATION of "buy".
+** Remove the existing MESSAGE from the FIFO queue and provide it to the AGENT.
+
 
 * The MESSAGE_BUS runs indefinitely until a USER sends Control-C.
 
