@@ -15,6 +15,11 @@
 
 toc::[] 
 
+
+---
+== Context
+I have lived through many hype cycles in my 30+ years in technology.  I decided after the first dozen or so to start getting good at reading hype cycles while they're still happening.  Someone who can do this can embrace the parts that are real, and not waste time on the parts that are just hype.  If you can avoid the hype portion in cycle after cycle, year after year, decade after decade, you come out with the best of each new technology that gets hyped; you can cover more technologies since you're only taking the parts that work; and best of all, you have time to constantly reinforce fundamentals that never go away.
+
 ---
 == Too Much Hype
 
