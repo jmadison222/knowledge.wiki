@@ -86,23 +86,25 @@ Two departments in the company I was in were considering an EAV solution.  I was
 
 === Big Data (80% hype)
 
-*Algorithm Analysis* (CON) - Map/reduce is limited.
+*The Clues* 
 
-*Fails the Steve Jobs Test* (CON) - Would I want to use it.
+* *Algorithm Analysis* (CON) - Map/reduce is limited.
+
+* *Fails the Steve Jobs Test* (CON) - Would I want to use it.
 
 === Data Mesh (70% hype)
 
 *The Clues* 
 
-*Repackaging* (CON) - If you do data well, you already do all this.
+* *Repackaging* (CON) - If you do data well, you already do all this.
 
 === Data Vault (70% hype)
 
-*Unicorn Staffing* - 
+* *Unicorn Staffing* - 
 
 === Self-Driving Cars (60% hype)
 
-*Reverse Paredo*
+* *Reverse Paredo* - It breaks in the last 1%, but the last 1% is all that matters.
 
 ---
 == Disappointing Hype
