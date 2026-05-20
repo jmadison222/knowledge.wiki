@@ -28,10 +28,10 @@ I have lived through many hype cycles in my 30+ years in technology.  I decided 
 The items below are organized into these categories:
 
 * *Too Much Hype* - Given far more attention than the capability deserved.
-* *Disappointing Hype* - The capability really was great, it was just unfortunate to deal with the hype too.
-* *Reasonable Hype* - The capability was solid, and a little extra hype helps adoption, so it's not so bad.
-* *Just the Right Hype* - The rare sweet spot where the capability came with just the right energy.
-* *Needs More Hype* - The beautiful capabilities that smart engineers made their own while everyone else missed it.
+* *Disappointing Hype* - Great capabilities that unfortunate carried hype.
+* *Reasonable Hype* - Solid capabilities that came with some tolerable extra hype.
+* *Just the Right Hype* - The rare times the capability and energy matched.
+* *Needs More Hype* - Secret capabilities that make others wonder how you do it.
 
 ---
 == Too Much Hype
