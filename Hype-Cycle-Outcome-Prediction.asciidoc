@@ -70,20 +70,41 @@ Two departments in the company I was in were considering an EAV solution.  I was
 
 *The Clues* 
 
-Almost every flexible design trades off against performance.  If extremely high flexibility is being promised, worry about extremely bad performance.  Most technologies serve some broader purpose.  Even if it works in a silo, ask how it works in an enterprise context, particularly with other technologies that don't share the same traits.
+* *Bad Performance* (CON) - Almost every flexible design trades off against performance.  If extremely high flexibility is being promised, worry about extremely bad performance.  
+
+* *Ecosystem Impedance Mismatch* (CON) - Most technologies serve some broader purpose.  Even if it works in a silo, ask how it works in an enterprise context, particularly with other technologies that don't share the same traits.
 
 === Blockchain (90% hype)
 
 === AI in the LLM Era (80% hype)
 
+*The Clues* 
+
+* *History Repeats Itself* (CON) - AI was hyped in the past for all the same reasons.
+
+* *Algorithm Analysis* (CON) - Hallucinations. 
+
 === Big Data (80% hype)
+
+*Algorithm Analysis* (CON) - Map/reduce is limited.
+
+*Fails the Steve Jobs Test* (CON) - Would I want to use it.
 
 === Data Mesh (70% hype)
 
+*The Clues* 
+
+*Repackaging* (CON) - If you do data well, you already do all this.
+
 === Data Vault (70% hype)
+
+*Unicorn Staffing* - 
 
 === Self-Driving Cars (60% hype)
 
+*Reverse Paredo*
+
+---
 == Disappointing Hype
 These are the events that really were game changers, and if they had been allowed to run and succeed without any hype, it would have made things much better.  Thus I don't want to criticize the event because of the hype.  But the event then got hyped.  The hype was a problem.  But the event itself was really solid.
 
@@ -91,6 +112,9 @@ These are the events that really were game changers, and if they had been allowe
 
 === Agile Methodologies (50% hype)
 
+
+
+---
 == Reasonable Hype
 
 === SOA (40% hype)
