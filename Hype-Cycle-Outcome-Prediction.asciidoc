@@ -34,6 +34,25 @@ The items below are organized into these categories:
 * *Needs More Hype* - Secret capabilities that make others wonder how you do it.
 
 ---
+== Recurring Clues
+A "clue" is something you can sense or see during a hype cycle that let you know which parts are real and which are hype.  Some clues will be unique in the sections that follow.  But some clues are recurring patterns, and they are summarized here:
+
+=== Cult Following of Experienced Engineers
+Cynical engineers with a proven track record hate hype.  They tend to hate ANYTHING new, so that part doesn't help.  But if they LIKE a new technology, that's a very positive indicator.  Keep an eye on the things they have a positive view toward.
+
+=== History Repeats Itself
+Something already has a proven track record.  If a new technology uses it and admits it, that's a strengths.  If a new technology uses it and rebrands it as something new, it's hype.  Just use the proven part.
+
+=== Invest in the Future
+Hype tends to promise something easy in the short term.  Life just isn't like that.  Watch for things that look too good to be true and reject them.  Look for effort that takes time to pay off and make the steady investment.
+
+=== Mountain out of a Mole Hill
+The technology really does do something useful, but not more than that.  Yet the hype seems to be promising much more than what can be concretely demonstrated.
+
+=== No Means of Monetization
+TODO.
+
+---
 == Too Much Hype
 
 === EAV Databases (95% hype)
@@ -150,24 +169,5 @@ See next: Event-Driven Architecture.
 
 === Event-Driven Architecture
 TODO.  I might just mash this one into SOA.
-
----
-== Summary of Clues
-The list of clues given above, stated in generalized form.
-
-=== Cult Following of Experienced Engineers
-Cynical engineers with a proven track record hate hype.  They tend to hate ANYTHING new, so that part doesn't help.  But if they LIKE a new technology, that's a very positive indicator.  Keep an eye on the things they have a positive view toward.
-
-=== History Repeats Itself
-Something already has a proven track record.  If a new technology uses it and admits it, that's a strengths.  If a new technology uses it and rebrands it as something new, it's hype.  Just use the proven part.
-
-=== Invest in the Future
-Hype tends to promise something easy in the short term.  Life just isn't like that.  Watch for things that look too good to be true and reject them.  Look for effort that takes time to pay off and make the steady investment.
-
-=== Mountain out of a Mole Hill
-The technology really does do something useful, but not more than that.  Yet the hype seems to be promising much more than what can be concretely demonstrated.
-
-=== No Means of Monetization
-TODO.
 
 ---
