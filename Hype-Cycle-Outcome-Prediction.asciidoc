@@ -18,19 +18,40 @@ toc::[]
 
 ---
 == Context
-I have lived through many hype cycles in my 30+ years in technology.  I decided after the first dozen or so to start getting good at reading hype cycles while they're still happening.  Someone who can do this can embrace the parts that are real, and not waste time on the parts that are just hype.  If you can avoid the hype portion in cycle after cycle, year after year, decade after decade, you come out with the best of each new technology that gets hyped; you can cover more technologies since you're only taking the parts that work; and best of all, you have time to constantly reinforce fundamentals that never go away.
+
+*Value Proposition*
+
+I have lived through many hype cycles in my 30+ years in technology.  I decided after the first dozen or so to start getting good at reading hype cycles while they're still happening.  Someone who can do this can embrace the parts that are real, and not waste time on the parts that are just hype.  If you can avoid the hyped portion in cycle after cycle, year after year, decade after decade, you come out with the best of each new technology that gets hyped; you can cover more technologies since you're only taking the parts that work; and best of all, you have time to constantly reinforce fundamentals that never go away.
+
+*Categories*
+
+The items below are organized into these categories:
+
+* *Too Much Hype* - Given far more attention than the capability deserved.
+* *Disappointing Hype* - The capability really was great, it was just unfortunate to deal with the hype too.
+* *Reasonable Hype* - The capability was solid, and a little extra hype helps adoption, so it's not so bad.
+* *Just the Right Hype* - The rare sweet spot where the capability came with just the right energy.
+* *Needs More Hype* - The beautiful capabilities that smart engineers made their own while everyone else missed it.
 
 ---
 == Too Much Hype
 
 === EAV Databases (95% hype)
-*The Hype* - Entity/Attribute/Value databases essentially transpose all the columns you can think of into rows.  Conceptually, it's one big table with three columns: the name of the entity, the name of the attribute on that entity, and the value for that attribute on that entity.  Long story short, you can represent the entire universe and everything in it in one table.  It's a little more complicated than that, but not much.  If you do this, you have an infinitely flexible model.  No more structure changes in your database, it's all just rows, so all your change is just INSERT, UPDATE, and DELETE statements.  
+*The Hype* 
 
-*The Balance* - Two problems.  First problem is performance.  While there are very few tables (it comes out closer to a dozen than one, but close enough), they are extremely long.  You then have to impose some type of schema over them--think views over tables.  Trouble is, every time you query those views, it has to grab data from those very long tables.  You can materialize the views, but that mostly just punts the problem.  Second problem is that while the EAV database is, yes, super flexible, the ecosystem around it is not.  Once you publish those views, your enterprise bolts itself to them.  So could you change them or publish new ones super-fast.  Absolutely.  But that's not the longest pole in the tent.  If the enterprise around the EAV database is brittle (and it is), then all that flexibility doesn't matter.  At best, if you have a small environment with a lot of control of the things around the database, EAV could work.
+Entity/Attribute/Value databases essentially transpose all the columns you can think of into rows.  Conceptually, it's one big table with three columns: the name of the entity, the name of the attribute on that entity, and the value for that attribute on that entity.  Long story short, you can represent the entire universe and everything in it in one table.  It's a little more complicated than that, but not much.  If you do this, you have an infinitely flexible model.  No more structure changes in your database, it's all just rows, so all your change is just INSERT, UPDATE, and DELETE statements.  
 
-*My Experience* - Two departments in the company I was in were considering an EAV solution.  I was responsible for one of those departments.  I fought it successfully, so my department didn't do it.  The other department did it.  Within eight years, they brought it in, watched if fail, and ran it off.
+*The Balance* 
 
-*The Clues* - Almost every flexible design trades off against performance.  If extremely high flexibility is being promised, worry about extremely bad performance.  Most technologies serve some broader purpose.  Even if it works in a silo, ask how it works in an enterprise context, particularly with other technologies that don't share the same traits.
+Two problems.  First problem is performance.  While there are very few tables (it comes out closer to a dozen than one, but close enough), they are extremely long.  You then have to impose some type of schema over them--think views over tables.  Trouble is, every time you query those views, it has to grab data from those very long tables.  You can materialize the views, but that mostly just punts the problem.  Second problem is that while the EAV database is, yes, super flexible, the ecosystem around it is not.  Once you publish those views, your enterprise bolts itself to them.  So could you change them or publish new ones super-fast.  Absolutely.  But that's not the longest pole in the tent.  If the enterprise around the EAV database is brittle (and it is), then all that flexibility doesn't matter.  At best, if you have a small environment with a lot of control of the things around the database, EAV could work.
+
+*My Experience* 
+
+Two departments in the company I was in were considering an EAV solution.  I was responsible for one of those departments.  I fought it successfully, so my department didn't do it.  The other department did it.  Within eight years, they brought it in, watched if fail, and ran it off.
+
+*The Clues* 
+
+Almost every flexible design trades off against performance.  If extremely high flexibility is being promised, worry about extremely bad performance.  Most technologies serve some broader purpose.  Even if it works in a silo, ask how it works in an enterprise context, particularly with other technologies that don't share the same traits.
 
 === Blockchain (90% hype)
 
