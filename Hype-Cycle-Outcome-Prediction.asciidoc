@@ -68,7 +68,11 @@ Two problems.  First problem is performance.  While there are very few tables (i
 
 Two departments in the company I was in were considering an EAV solution.  I was responsible for one of those departments.  I fought it successfully, so my department didn't do it.  The other department did it.  Within eight years, they brought it in, watched if fail, and ran it off.
 
-*The Clues* 
+*Value Clues*
+
+* *TODO*.
+
+*Hype Clues* 
 
 * *Bad Performance* (CON) - Almost every flexible design trades off against performance.  If extremely high flexibility is being promised, worry about extremely bad performance.  
 
